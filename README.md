@@ -25,15 +25,45 @@ For each model:
 
 - `model/levers.xlsx` defines user-facing "levers" which together define specific values for the model parameters.
 
-The various other Jupyter notebooks in `model/` can be used to set up the models and test them using interactive Sankey diagrams and graphs.
+The various other Jupyter notebooks in `model/` can be used to set up the models and test them using interactive Sankey diagrams and graphs (see below).
 
 Documentation for the levers is in the `docs/` folder.
 
 ## Setting up the development environment
 
-Install the conda environment with `conda env create` and then `conda activate cthru-calculator`.
+All the dependencies to run the model are listed in `environment.yml`. Install the conda environment with `conda env create`, which should take a few minutes to create an isolated conda environment. Then activate it by running `conda activate cthru-calculator`.
+
+The code has been tested on macOS 14 and Ubuntu 22.04.
 
 Once the conda environment is installed and activated, run `jupyter lab` to open the Jupyter notebooks.
+
+## Calculating enumerated model outputs
+
+To calculate the results -- can be run in parallel to use multiple cores:
+
+``` shell
+mkdir -p outputs
+cd model
+python enumerate_solutions.py 0
+python enumerate_solutions.py 1
+python enumerate_solutions.py 2
+python enumerate_solutions.py 3
+python enumerate_solutions.py 4
+python enumerate_solutions.py 5
+python enumerate_solutions.py 6
+```
+
+This creates the output files `outputs/enumerated_results_{t}.parquet`.  Calculation time is approximately 1.5 h per time index.
+
+## Notebooks
+
+`model/Enumerate solution space.ipynb`: Reads previously-calculated output files `outputs/enumerated_results_{t}.parquet` to generate various results used in the paper.
+
+`model/Historical validation - Levi.ipynb`: Compare model results to data from Levi and Cullen for the year 2013.
+
+`model/Interactive model with levers.ipynb`: Interactively explore model results with Sankey diagrams and lists of flows, based on lever level settings.
+
+`model/Convert to JS.ipynb`: Converts the model logic into Javascript code, for embedding in the interactive frontend interface.
 
 ## Developing the models
 

@@ -2,7 +2,7 @@ name: cthru-calculator
 channels: [conda-forge, nodefaults]
 dependencies:
   - python=3.10
-  - pandas=1.5.*
+  - pandas=2.2.*
   - sympy=1.11.*
   - openpyxl=3.*
   - rdflib=6.*

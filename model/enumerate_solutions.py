@@ -73,5 +73,5 @@ if __name__ == "__main__":
     df = pd.DataFrame(results)
     # df.to_csv(f"enumerated_results_{time_index}.csv", index=False)
     df.set_index(list(df.columns[: len(levers.levers)])).to_parquet(
-        f"enumerated_results_{time_index}.parquet"
+        f"../outputs/enumerated_results_{time_index}.parquet"
     )
