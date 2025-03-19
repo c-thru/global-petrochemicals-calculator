@@ -994,7 +994,12 @@ def calc_emissions(model, utility_reqs, processes_with_direct_emissions):
     #
     # Units: emissions factors for utilities are in "kgCO2e/kWh" and
     # "kgCO2e/MJ". Utility requirements are in kWh and MJ already. Emissions
-    # should be reported in kgCO2e. So all works out neatly
+    # should be reported in kgCO2e. So all works out neatly.
+    #
+    # To include the upstream (Scope 3 / WTT) emissions for the natural gas
+    # burned as a utility, we convert the MJ utility into t by dividing by the
+    # energy content 50.4 GJ/t, then multiply by the EF_Feedstock_NaturalGas
+    # (423 kgCO2e/t)
     for k, v in list(utility_reqs.items()):
         if k.startswith("ElecReq"):
             # Special case for green hydrogen: always use green low-carbon electricity
@@ -1009,7 +1014,11 @@ def calc_emissions(model, utility_reqs, processes_with_direct_emissions):
         if k.startswith("NGReq"):
             original_emissions = v * sy.Symbol("EF_Utility_NaturalGas")
             abated_emissions = original_emissions * (1 - a_ccs_utility_combustion)
-            results["Emissions_" + k] = abated_emissions
+            # Convert MJ to tonnes: gross CV of natural gas is 50.4 GJ/t (DEFRA data)
+            wtt_emissions = v / 50400 * sy.Symbol("EF_Feedstock_NaturalGas")
+            results["Emissions_NGCombustion_" + k] = abated_emissions
+            results["Emissions_NGWTT_" + k] = wtt_emissions
+            results["Emissions_" + k] = abated_emissions + wtt_emissions
             results["CCS"] += original_emissions - abated_emissions
 
     # Direct process emissions
@@ -1079,15 +1088,13 @@ def calc_emissions(model, utility_reqs, processes_with_direct_emissions):
             pid = model._lookup_process(process_id)
             assert object_id in model.processes[pid].produces
 
-            emissions = model._values[model.Y[pid]] * sy.Symbol(
-                f"EF_Feedstock_{object_id}"
-            )
+            feedstock_used = model._values[model.Y[pid]]
         else:
             # Emissions factor refers to quantity of object production deficit
-            emissions = model.object_production_deficit(object_id) * sy.Symbol(
-                f"EF_Feedstock_{object_id}"
-            )
+            feedstock_used = model.object_production_deficit(object_id)
+        emissions = feedstock_used * sy.Symbol(f"EF_Feedstock_{object_id}")
 
+        results[f"FeedstockInput_{object_id}"] = feedstock_used
         results[f"FeedstockEmissionsByObject_{object_id}"] = emissions
         results[group_key] += emissions
 
@@ -1100,7 +1107,9 @@ def calc_emissions(model, utility_reqs, processes_with_direct_emissions):
         )
 
     results[f"EmissionsBySource_Elec"] = add_sources("ElecReq")
-    results[f"EmissionsBySource_NG"] = add_sources("NGReq")
+    results[f"EmissionsBySource_NG"] = add_sources("NGReq")  # combustion and WTT
+    results[f"EmissionsBySource_NGCombustion"] = add_sources("NGCombustion")
+    results[f"EmissionsBySource_NGWTT"] = add_sources("NGWTT")
     results[f"EmissionsBySource_Feedstock"] = add_sources("Feedstock")
     results[f"EmissionsBySource_Direct"] = add_sources("DirectProcess_GWP")
 
@@ -1109,7 +1118,7 @@ def calc_emissions(model, utility_reqs, processes_with_direct_emissions):
         return sum(
             results[k]
             for k in [
-                f"Emissions_NGReq_{stage}",
+                f"Emissions_NGReq_{stage}",  # combustion and WTT
                 f"Emissions_ElecReq_{stage}",
                 f"Emissions_DirectProcess_GWP_{stage}",
             ]
