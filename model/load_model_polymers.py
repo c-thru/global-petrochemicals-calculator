@@ -911,12 +911,6 @@ def calc_flow_summaries(model):
 
     # Total polymer production -- make sure to distinguish production from
     # recycling vs from new polymerisation.
-    print(polymer_objects)
-    print(polymerisation_processes)
-    for polymer_name, polymerisation_name in zip(
-        polymer_objects, polymerisation_processes
-    ):
-        print(polymer_name, polymerisation_name)
     expr_virgin = sum(
         model.expr(
             "ProcessOutput", process_id=polymerisation_name, object_id=polymer_name
@@ -957,6 +951,13 @@ def calc_flow_summaries(model):
         "Production_polymers_virgin": subs_values(expr_virgin),
         "Production_polymers_recycled": subs_values(expr_recycling),
     }
+    
+    # Add in process capacity for every process
+    for p in model.processes:
+        j = model._lookup_process(p.id)
+        expr = sy.Max(model.X[j], model.Y[j])
+        results[f"ProcessThroughput_{p.id}"] = subs_values(expr)
+    
     return results
 
 

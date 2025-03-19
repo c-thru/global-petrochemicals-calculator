@@ -27,6 +27,10 @@ def define_fertiliser_model(model):
         use_process = (
             f"UseOf{name}Fertiliser" if "Fertiliser" not in name else f"UseOf{name}"
         )
+        # Z_fertiliser is measured in ktN. FIXME: if future changes include
+        # showing fertiliser flows in the same Sankey diagram as the other
+        # chemical flows, this will need to be converted to consistent units.
+        # The emissions calculations below are correct.
         model.add(
             model.pull_production(name, Z_fertiliser[i]),
             model.push_consumption(name, Z_fertiliser[i]),
