@@ -97,6 +97,7 @@ feedstock_emissions_params = [
     ("biomass", "SugarCaneBagasse", None),
     ("biomass", "WheatStraw", None),
     ("biomass", "RiceStraw", None),
+    ("co2", "CapturedCarbonDioxide", None),
 ]
 
 ##

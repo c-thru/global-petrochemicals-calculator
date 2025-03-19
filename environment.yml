@@ -25,6 +25,6 @@ dependencies:
       - git+https://github.com/ricklupton/floweaver.git@38215850519d08cd791145cde3c1e8fa0cfe928b#egg=floweaver
       - sphinx_probs_rdf==0.4.3
       - https://github.com/ukfires/probs-runner/archive/e13f5510ff59236827900d3185f0bd32594f4554.zip
-      - git+https://github.com/probs-lab/flowprog.git@30f5d55fe550d140040411a639e76403a3f4d75b#egg=flowprog
+      - git+https://github.com/probs-lab/flowprog.git@3e707d899150c99bf5f06b7acc9820cbc7d4a8ff#egg=flowprog
       - oxrdflib==0.3.*
       - lxml_html_clean==0.1.*

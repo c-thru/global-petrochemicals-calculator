@@ -28,7 +28,7 @@ def flow_table(lever_settings, time_index=0):
     flows = flows_sym.copy().set_index("id")
     del flows["metric"]
     for k, row in flows.iterrows():
-        # Units in the model are tonnes, data in flows table is in kt. FIXME:
+        # Units in the model are tonnes, data in flows table is in Mt. FIXME:
         # the units for the fertilier model are different, currently not a
         # problem as they are not included in any Sankey diagrams.
         flows.loc[k, "value"] = np.round(new_values[k] / 1e6, 1)
@@ -127,6 +127,17 @@ def worker_initializer(model_data):
 
     print("***** DONE", os.getpid())
 
+FIXED_LEVERS = {
+    'fertiliser_demand': 0,
+    'fertiliser_use_phase': 0,
+    'fertiliser_production': 0,
+    'electricity_emission_factor': 0,
+    'natural_gas_emission_factor': 0,
+    'ccs_incineration': 0,
+    'ccs_process_emissions': 0,
+    'ccs_utility_combustion': 0,
+}
+    
 from multiprocessing import Pool
 
 if __name__ == "__main__":
@@ -137,20 +148,8 @@ if __name__ == "__main__":
     # Load data from RDF (slow)
     model_data = load_model.load_model()
 
-    # from itertools import islice
-    # N_stop = 1000
-    # Skip first 3 levers ()
-    fixed_levers = {
-        'fertiliser_demand': 0,
-        'fertiliser_use_phase': 0,
-        'fertiliser_production': 0,
-        'electricity_emission_factor': 0,
-        'natural_gas_emission_factor': 0,
-        'ccs_incineration': 0,
-        'ccs_process_emissions': 0,
-        'ccs_utility_combustion': 0,
-    }
-    print("** Skipping enumerating levers: ", list(fixed_levers.keys()))
+    
+    print("** Skipping enumerating levers: ", list(FIXED_LEVERS.keys()))
     # levers_to_enumerate = levers.levers[3:]
     # skipped_settings = next(enumerate_lever_settings(levers.levers[:3]))
     # settings = enumerate_lever_settings(levers_to_enumerate)
@@ -158,14 +157,14 @@ if __name__ == "__main__":
     # N_total = N_stop
 
     N_total = np.prod([
-        (1 if lever.lever_id in fixed_levers else min(2, len(lever.levels)))
+        (1 if lever.lever_id in FIXED_LEVERS else min(2, len(lever.levels)))
         for lever in levers.levers
     ])
 
     with Pool(initializer=worker_initializer, initargs=(model_data,)) as p:
         data = list(tqdm(p.imap_unordered(
             task,
-            enumerate_lever_settings(levers.levers, fixed_levers),
+            enumerate_lever_settings(levers.levers, FIXED_LEVERS),
             chunksize=20,
         ), total=N_total))
 
