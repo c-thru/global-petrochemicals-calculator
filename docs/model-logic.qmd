@@ -65,7 +65,7 @@ Utility requirements (natural gas and electricity) are calculated for each proce
 
 Emissions from electricity use are based on the parameter `EF_Utility_Electricity` (see [@sec-electricity-emission-factor]), with one exception: electricity used for green hydrogen production is assumed to be always supplied by low-carbon electricity at an emissions factor of 7 gCO~2e~/kWh [@meys_achieving_2021].
 
-Emissions from natural gas use are based on the parameter `EF_Utility_NaturalGas` (see [@sec-natural-gas-emission-factor]), reduced by a combustion emissions abatement factor (see [@sec-ccs-utility-combustion]).
+Emissions from natural gas use are based on the parameter `EF_Utility_NaturalGas` (see [@sec-natural-gas-emission-factor]), reduced by a combustion emissions abatement factor (see [@sec-ccs-utility-combustion]).  Additional WTT (well-to-tank) emissions are included by converting the natural gas used to tonnes, and multiplying by the upstream emissions factor used for natural gas as a feedstock (see [@sec-feedstock-emission-factor]).
 
 Emissions from process reactions are based on emissions factors for CO~2~, CH~4~ and N~2~O (see [@sec-direct-process-emissions;@sec-final-treatment-emission-factor]), converted to GWP using IPCC AR5 factors of 1, 28 and 265 respectively.  Emissions are reduced by a direct process emissions abatement factor (see [@sec-ccs-process-emissions]), with two exceptions: end-of-life incineration emissions abatement is controlled by a separate lever (@sec-ccs-incineration), and emissions from end-of-life 'mismanagement' are never abated.
 
