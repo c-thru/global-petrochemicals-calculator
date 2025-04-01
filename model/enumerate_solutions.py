@@ -64,7 +64,7 @@ if __name__ == "__main__":
     #     ))
 
     time_index = int(sys.argv[1])
-    n_combinations = np.product([min(2, len(lever.levels)) for lever in levers.levers])
+    n_combinations = np.prod([min(2, len(lever.levels)) for lever in levers.levers])
     results = [
         task(x, time_index=time_index)
         for x in tqdm(enumerate_lever_settings(levers.levers), total=n_combinations)
