@@ -60,7 +60,7 @@ if __name__ == "__main__":
     seed = int(sys.argv[1])
     rng = np.random.default_rng(seed=seed)
 
-    num_samples = 10000
+    num_samples = 50000
     lever_settings = (
         sample_lever_settings(levers.levers, rng)
         for _ in range(num_samples)
