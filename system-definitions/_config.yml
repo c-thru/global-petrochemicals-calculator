@@ -1,6 +1,6 @@
 # Book settings
-title: C-THRU Calculator system
-author: Rick Lupton
+title: "Supplementary Methods Part 2/2: System definitions and process recipes"
+author: Rick Lupton, Stephen Doliente
 copyright: "2023"
 # logo: logo.png
 
@@ -34,6 +34,8 @@ sphinx:
     probs_rdf_extra_prefixes:
       ukf: "http://ukfires.org/probs/system/"
     bibtex_reference_style: author_year
+    latex_elements:
+      papersize: a4paper
 
 # We are not using executable notebooks at the moment, so turn off to save time
 execute:

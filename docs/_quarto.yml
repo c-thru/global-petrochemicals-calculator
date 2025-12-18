@@ -1,24 +1,19 @@
 project:
   type: book
 
-  # Include the Jupyter Book "system definitions" within this build
-  post-render:
-    - "cp -vr ../system-definitions/_build/html _book/system-definitions"
-
 execute:
   echo: false
   cache: true
 
 book:
-  title: "Petrochemicals Calculator model documentation"
+  title: "Supplementary Methods Part 1/2: Levers and parameters"
   author:
   - Rick Lupton
   - Stephen Doliente
   - Yunhu Gao
-  date: "1 July 2024"
+  date: "1 November 2025"
   chapters:
   - index.md
-  - system-definitions.md
   - model-logic.qmd
   - part: "Fertilisers"
     chapters:
