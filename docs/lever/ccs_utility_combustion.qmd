@@ -20,6 +20,8 @@ Currently practically no CCS is in use [@meng_planet_2023], so the baseline leve
 
 To allow exploring different levels of CCS applied to combustion emissions specifically, hypothetical higher levels are included.
 
+Note that the model does not include detailed technical representation of how this emissions abatement is achieved. Thus, from the point of view of emissions only, abatement of emissions from current combustion of natural gas for process heat, described by this lever, can represent actual deployment of CCS with continued combustion of natural gas, but at the level of system emissions can also serve to approximate the effect of process electrification as a means to avoid utility emissions from processes.  However, these two technical measures have very different effects on energy carriers and energy efficiency.
+
 ## Parameter data
 
 @fig-ccs-utility-combustion shows the value over time of each parameter affected by this lever.

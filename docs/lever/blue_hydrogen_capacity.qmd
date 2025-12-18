@@ -3,7 +3,7 @@ execute:
   echo: false
 ---
 
-# blue_hydrogen_capacity
+# blue_hydrogen_capacity {#sec-blue-hydrogen-capacity}
 
 ```{python}
 #| output: false

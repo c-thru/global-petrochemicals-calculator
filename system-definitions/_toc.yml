@@ -4,6 +4,7 @@ options:
   caption: System structure
   numbered: true
 chapters:
+- file: choice-of-processes
 - file: fertilisers
 - file: upstream
 - file: primary-chemicals

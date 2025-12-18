@@ -10,50 +10,64 @@ The model first calculates the operation of each process based on balancing mass
 Model structure and logic steps
 :::
 
-The processes described in @sec-system-definitions need to be deployed in suitable combinations to meet demand within the available supply and/or capacity constraints. Generally, there are multiple ways that this could plausibly happen, especially when there are multiple technologies available to produce the same chemical. The model "logic" sets out the mass-flow solutions corresponding to particular choices of model parameters (such as capacities or feedstock shares). This builds up the final pattern of process operation and mass flows step by step, as illustrated in @fig-logic-steps and described below:
+The processes in the model (see Supplementary Methods Part 2) need to be deployed in suitable combinations to meet demand within the available supply and/or capacity constraints. Generally, there are multiple ways that this could plausibly happen, especially when there are multiple technologies available to produce the same chemical. The model "logic" sets out the mass-flow solutions corresponding to particular choices of model parameters (such as capacities or feedstock shares). This builds up the final pattern of process operation and mass flows step by step, as illustrated in @fig-logic-steps and described below:
 
-1. Determine demand and end-of-life flows of polymers from the stock model (see [@sec-product-demand]).
+1. Determine demand and end-of-life flows of polymers from the stock model (step `stock_model_flows`).
 
-2. Allocate end-of-life polymers to mechanical recycling or chemical recycling based on the recycling rate parameters, with the residual allocated to final treatment options (see [@sec-recycling;@sec-final-treatment]).
+   The demand for each polymer type is defined by a vector parameter $\boldsymbol{Z}_\text{polymer}$ (i.e. with a different value for each polymer type), and the amount of end-of-life polymer becoming available is defined by a vector parameter $\boldsymbol{Z}_\text{EOL}$ (see [@sec-product-demand] for how the data for these parameters is determined, in different demand scenarios).
 
-3. Determine required primary chemicals to satisfy the remaining demand for polymers that is not already covered by mechanical recycling. Mechanical recycling is assumed to perfectly substitute virgin polymer production. 
+2. Allocate end-of-life polymers to recycling or final treatment options (step `eol_polymer_treatment`).
 
-4. Add in additional demand for primary chemicals to non-polymer applications (see [@sec-extra-demand]).
+   For each polymer type, end-of-life flows are allocated to mechanical recycling or chemical recycling based on the recycling rate parameters $\boldsymbol{RR}_M$ and $\boldsymbol{RR}_C$ respectively (see [@sec-recycling] for data).  Any residual is allocated to final treatments in proportion to the shares $\boldsymbol{FF}_j$, corresponding to incineration, landfilling, and mismanagement respectively (see [@sec-final-treatment] for data).
 
-5. Produce primary chemicals in turn using preferred routes first, until their capacity has been exhausted. First, ethylene demand is satisfied:
+3. Determine required primary chemicals to satisfy the remaining demand for polymers that is not already covered by mechanical recycling (step `polymer_from_primary_chemicals`).
 
-   - Ethylene is produced from biomass via ethyl alcohol, where capacity is available (see [@sec-bioethanol-capacity]).
-   - Ethylene is produced from methyl alcohol (methanol), where MTO capacity is available (see [@sec-ethylene-methanol-capacity]).
-   - Any residual demand for ethylene is produced from steam cracking of fossil naphtha and ethane (see [@sec-olefins-paraffins-mix]).
+   Mechanical recycling is assumed to perfectly substitute virgin polymer production.  This step propagates upstream as far as the balancing nodes for primary chemicals, including hydrogen cyanide, which will be produced later in step 5 once all sources of demand for primary chemicals have been accounted for.
+
+4. Add in additional demand for primary chemicals to non-polymer applications $\boldsymbol{Z}_\text{extra}$ (step `add_other_consumption`; see [@sec-extra-demand] for data).
+
+   Balance demand for hydrogen cyanide at this stage, to account for its availability as a byproduct of acrylonitrile synthesis.
+
+5. Produce primary chemicals in turn using preferred routes first, until their capacity has been exhausted. 
+
+   First, ethylene demand is satisfied:
+
+   - Ethylene is produced from biomass via ethyl alcohol, where capacity is available, based on a variable mix of first-generation and second-generation feedstocks (step `ethylene_from_biomass`, see [@sec-bioethanol-capacity]).
+   - Ethylene is produced from methyl alcohol (methanol), where MTO capacity is available (step `ethylene_from_methyl_alcohol`, see [@sec-ethylene-methanol-capacity]).
+   - Any residual demand for ethylene is produced from steam cracking of fossil naphtha and ethane (step `ethylene_from_paraffins`, see [@sec-olefins-paraffins-mix]).
 
    These processes produce benzene, toluene, and xylenes (BTX) as by-products; if further demand for BTX remains, then it is satisfied as follows:
    
-   - Demand for xylenes is satisfied from methyl alcohol, where MTA capacity is available (see [@sec-xylenes-methyl-alcohol-capacity]).
-   - Excess toluene production is converted to xylenes by disproportionation.
-   - Remaining demand for BTX is produced via catalytic reforming of naphtha, with dealkylation and disproportionation used to balance the mix of BTX as far as possible.
+   - By-product pyrolysis gasoline from ethylene production is converted to BTX, as far as available (step `btx_from_spare_pyrolysis_gasoline`).
+   - Demand for xylenes is satisfied from methyl alcohol, where MTA capacity is available (step `btx_from_methyl_alcohol`, see [@sec-xylenes-methyl-alcohol-capacity]).
+   - Excess toluene production is converted to xylenes by disproportionation (step `btx_from_spare_toluene`).
+   - Remaining demand for BTX is met via a series of processes (step `btx_from_naphtha`).  First, since capacity for xylene production via catalytic reforming of naphtha is generally available, any remaining demand for xylenes are met through this route, which also produces benzene as a coproduct.  Then, remaining demand for toluene is met via catalytic reforming of naphtha, again producing benzene as a coproduct.  Finally, any remaining demand for benzene is met via dealkylation of toluene from further reforming of naphtha.
    
    Finally, on-purpose production of propylene and butadiene is deployed if insufficient supply has already been produced as by-products above:
 
-   - Propylene is produced from methanol (MTP) is additional capacity is still available (see [@sec-ethylene-methanol-capacity]), falling back on dehydrogenation of propane.
-   - Butadiene is produced from distillation of excess butylenes supply as co-product of previous processes, if available, falling back on dehydrogenation of butane.
+   - Propylene (step `on_purpose_propylene`) is produced from methanol (MTP), if additional capacity for MTO is still available after producing ethylene in the previous step `ethylene_from_methyl_alcohol`, falling back on dehydrogenation of propane for residual demand for propylene.
+   - Butadiene (step `on_purpose_butadiene`) is produced from distillation of excess butylenes supply as co-product of previous processes, as far as an excess supply is available, falling back on dehydrogenation of butane.
 
-6. Now upstream production is determined, starting with supply of methyl alcohol:
+6. Now upstream production is determined.
 
-   - Methyl alcohol is produced from green hydrogen when capacity is available (see [@sec-green-hydrogen-capacity]).
-   - Any remaining demand for methyl alcohol is produced from syngas, as below.
+   First, methyl alcohol is produced (step `methyl_alcohol_production`):
+
+   - Methyl alcohol is produced from CO~2~ hydrogenation using green hydrogen when capacity is available (see [@sec-green-hydrogen-capacity]); this assumes the use of low-carbon electricity.
+   - Methyl alcohol is produced from CO~2~ hydrogenation using blue hydrogen when capacity is available (see [@sec-blue-hydrogen-capacity]); this assumes the use of CCS.
+   - Any remaining demand for methyl alcohol is produced from syngas, as determined below (based on the assumption that there is no reason to produce methyl alcohol from CO~2~ hydrogenation using high-carbon [grey] hydrogen).
    
    Syngas is produced from biomass or fossil feedstocks:
    
    - Syngas is produced from gasification of crop residues where capacity is available (see [@sec-biosyngas-capacity]).
    - Any remaining demand for syngas is produced from natural gas and coal.
    
-   Remaining demand for hydrogen is produced via green ([@sec-green-hydrogen-capacity]), blue ([@sec-green-hydrogen-capacity]), and grey routes in order of preference, up to capacity limits. 
+   Remaining demand for hydrogen is then satisfied (step `hydrogen_production`) via green ([@sec-green-hydrogen-capacity]), blue ([@sec-blue-hydrogen-capacity]), and grey routes in order of preference, up to capacity limits. 
    
-   Fossil paraffins are sourced from oil refining.
+   Fossil paraffins are sourced from oil refining (step `fossil_paraffins_production`).
 
 7. Separately, fertiliser use is determined according to the scenarios of @gao_greenhouse_2023 (see [@sec-fertiliser-demand;@sec-fertiliser-production;@sec-fertiliser-use-phase]).
 
-Overall, this model logic ensures that any setting of the demand and production capacity parameters results in a pattern of process deployment that is mass balanced and broadly technically plausible, considering the mix of process co-products and routes, even when demand patterns change dramatically and assumptions about allocation factors of chemicals to applications are no longer valid.
+Overall, this model logic aims to ensure that any setting of the demand and production capacity parameters results in a pattern of process deployment that is mass balanced and broadly technically plausible, considering the mix of process co-products and routes, even when demand patterns change dramatically and assumptions about allocation factors of chemicals to applications are no longer valid.
 
 
 ## Utility requirements {#sec-model-logic-utility-requirements}
