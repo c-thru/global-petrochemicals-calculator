@@ -1,0 +1,20 @@
+﻿lever_id,RTS,CTS
+fertiliser_demand,1,1
+fertiliser_use_phase,1,1
+fertiliser_production,1,1
+product_demand,1,1
+extra_demand,1,1
+recycling,1,"3, 4"
+final_treatment,1,"3, 4"
+olefins_paraffins_mix,1,1
+ethylene_methanol_capacity,2,2
+xylenes_methyl_alcohol_capacity,1,1
+bioethanol_capacity,2,2
+biosyngas_capacity,1,1
+green_hydrogen_capacity,1,2
+blue_hydrogen_capacity,1,3
+frac_of_biomass_feedstock,"1, 4","1, 4"
+ccs_incineration,1,4
+ccs_process_emissions,1,4
+ccs_utility_combustion,1,4
+electricity_emission_factor,"2, 3",4
