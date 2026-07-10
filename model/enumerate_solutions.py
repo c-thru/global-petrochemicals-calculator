@@ -16,12 +16,17 @@ levers = read_levers("levers.xlsx")
 import load_model
 
 model_data = load_model.load_model()
-model, recipe_data = load_model.build_model(model_data)
-other_results = load_model.define_model(model, recipe_data, levers)
+model_builder, recipe_data = load_model.build_model(model_data)
+other_results = load_model.define_model(model_builder, recipe_data, levers)
 
-flows_sym = model.to_flows(recipe_data, flow_ids=True)
-func = model.lambdify(recipe_data)
-func_other = model.lambdify(data=recipe_data, expressions=other_results)
+model = model_builder.build(recipe_data)
+flows_sym = model.to_flows(flow_ids=True)
+# 'math' avoids sympy's numpy printer, which is pathologically slow (and per
+# flowprog's own docs, occasionally incorrect) printing the nested Piecewise
+# expressions this model produces. We only ever evaluate one scalar scenario
+# at a time, so there's no vectorisation to lose.
+func = model.lambdify(modules="math")
+func_other = model.lambdify(expressions=other_results, modules="math")
 
 
 def get_model_output(lever_settings, time_index):

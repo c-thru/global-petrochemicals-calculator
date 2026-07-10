@@ -1,4 +1,5 @@
 import sympy as sy
+from flowprog import merge_activities
 
 from utils import (
     def_scalar_param,
@@ -658,48 +659,72 @@ def eol_polymer_treatment(model):
     for i, eol_polymer in enumerate(eol_polymers):
         # eol_polymer is, for example, "HDPEPolyethyleneAtEOL"
         quantity = model.object_consumption_deficit(eol_polymer)
-        model.add(
-            model.push_consumption(
-                eol_polymer,
-                quantity * RR_M[i],
-                allocate_forwards={
-                    eol_polymer: {
-                        f"MechanicalRecyclingOf{eol_polymer}": 1,
-                        f"Mixing{eol_polymer}": 0,
-                    },
-                    # XXX this shouldn't be needed here as the value above is zero
-                    "MixedPolymersAtEOL": {
-                        "ChemicalRecyclingOfMixedPolymersAtEOL": 1,
-                        "Incineration": 0,
-                        "Landfilling": 0,
-                        "Mismanagement": 0,
-                    },
+
+        # A few polymers (Polyurethane, SyntheticRubbers, OtherPolymers) have no
+        # mechanical recycling process modelled -- Mixing is their only
+        # consumer, so no allocation coefficients are needed (or accepted) for
+        # them here.
+        has_mechanical_recycling = (
+            f"MechanicalRecyclingOf{eol_polymer}" in model.consumers_of(eol_polymer)
+        )
+        if has_mechanical_recycling:
+            mechanical_first = {
+                eol_polymer: {
+                    f"MechanicalRecyclingOf{eol_polymer}": 1,
+                    f"Mixing{eol_polymer}": 0,
+                }
+            }
+            mixing_first = {
+                eol_polymer: {
+                    f"MechanicalRecyclingOf{eol_polymer}": 0,
+                    f"Mixing{eol_polymer}": 1,
+                }
+            }
+        else:
+            mechanical_first = {}
+            mixing_first = {}
+
+        # The 5 shares below (mechanical/chemical/3x final treatment) all
+        # divide up the *same* `quantity`. object_consumption_deficit()
+        # returns a placeholder that the compiler resolves against
+        # accumulated state at the point of each model.add() -- if these were
+        # added as 5 separate steps, each later share would see a smaller
+        # "remaining" deficit (since earlier shares' own consumption would
+        # already be part of the accumulated state), shrinking them
+        # incorrectly. Merging them into one AdditionalActivity before
+        # calling model.add() makes them resolve atomically, against the same
+        # snapshot, so the 5 shares add back up to the original `quantity`.
+        mechanical_activity = model.push_consumption(
+            eol_polymer,
+            quantity * RR_M[i],
+            allocate_forwards={
+                **mechanical_first,
+                # XXX this shouldn't be needed here as the value above is zero
+                "MixedPolymersAtEOL": {
+                    "ChemicalRecyclingOfMixedPolymersAtEOL": 1,
+                    "Incineration": 0,
+                    "Landfilling": 0,
+                    "Mismanagement": 0,
                 },
-                until_objects=polymer_objects,
-            ),
-            label=f"Mechanical recycling of {eol_polymer}",
+            },
+            until_objects=polymer_objects,
         )
         # Chemical recycling -- first through mixing, then chemical recycling
-        model.add(
-            model.push_consumption(
-                eol_polymer,
-                quantity * RR_C[i],
-                allocate_forwards={
-                    eol_polymer: {
-                        f"MechanicalRecyclingOf{eol_polymer}": 0,
-                        f"Mixing{eol_polymer}": 1,
-                    },
-                    "MixedPolymersAtEOL": {
-                        "ChemicalRecyclingOfMixedPolymersAtEOL": 1,
-                        "Incineration": 0,
-                        "Landfilling": 0,
-                        "Mismanagement": 0,
-                    },
+        chemical_activity = model.push_consumption(
+            eol_polymer,
+            quantity * RR_C[i],
+            allocate_forwards={
+                **mixing_first,
+                "MixedPolymersAtEOL": {
+                    "ChemicalRecyclingOfMixedPolymersAtEOL": 1,
+                    "Incineration": 0,
+                    "Landfilling": 0,
+                    "Mismanagement": 0,
                 },
-            ),
-            label=f"Chemical recycling of {eol_polymer}",
+            },
         )
         # Final treatment options
+        final_treatment_activities = []
         for j, treatment_label in enumerate(
             ["Incineration", "Landfilling", "Mismanagement"]
         ):
@@ -710,20 +735,22 @@ def eol_polymer_treatment(model):
                 "Mismanagement": 0,
             }
             destination[treatment_label] = 1
-            model.add(
+            final_treatment_activities.append(
                 model.push_consumption(
                     eol_polymer,
                     quantity * (1 - RR_M[i] - RR_C[i]) * FT[j],
                     allocate_forwards={
-                        eol_polymer: {
-                            f"MechanicalRecyclingOf{eol_polymer}": 0,
-                            f"Mixing{eol_polymer}": 1,
-                        },
+                        **mixing_first,
                         "MixedPolymersAtEOL": destination,
                     },
-                ),
-                label=f"Final treatment of {eol_polymer} by {treatment_label}",
+                )
             )
+        model.add(
+            merge_activities(
+                mechanical_activity, chemical_activity, *final_treatment_activities
+            ),
+            label=f"EOL treatment of {eol_polymer} (mechanical/chemical recycling and final treatment)",
+        )
 
 
 def polymer_from_primary_chemicals(model, object_id, amount=None):
@@ -735,12 +762,7 @@ def polymer_from_primary_chemicals(model, object_id, amount=None):
 
     """
 
-    # XXX this is messy -- should have a method
-    # `model.get_processes_producing_object(object_id)`?
-    i = model._lookup_object(object_id)
-    processes = [
-        model.processes[j].id for j in model._processes_producing_object.get(i, [])
-    ]
+    processes = model.producers_of(object_id)
 
     # Filter out the EOLProcessing processes, we want to use the other remaining
     # process that's available to balance production of each polymer.
@@ -894,12 +916,12 @@ def group_intersection(process_ids):
     return groups
 
 
-def process_factor_sum(model, factor_prefix, process_ids, extra_factors=None):
+def process_factor_sum(model, values, factor_prefix, process_ids, extra_factors=None):
     if extra_factors is None:
         extra_factors = {}
     return sy.S(
         sum(
-            model._values[model.Y[model._lookup_process(k)]]
+            values[model.Y[model._lookup_process(k)]]
             * sy.Symbol(f"{factor_prefix}{k}")
             * extra_factors.get(k, sy.S.One)
             for k in process_ids
@@ -907,8 +929,12 @@ def process_factor_sum(model, factor_prefix, process_ids, extra_factors=None):
     )
 
 
-def calc_flow_summaries(model):
-    """Calculate summary metrics based on mass flows."""
+def calc_flow_summaries(model, values):
+    """Calculate summary metrics based on mass flows.
+
+    `values` is the accumulated symbolic X[j]/Y[j] state, from
+    `model.build()._values`, at this point in the imperative build sequence.
+    """
 
     # Total polymer production -- make sure to distinguish production from
     # recycling vs from new polymerisation.
@@ -943,9 +969,9 @@ def calc_flow_summaries(model):
     def subs_values(expr):
         # This should be hidden inside the model code somewhere, not here
         return expr.subs(
-            {model.X[j]: model._values[model.X[j]] for j in range(len(model.processes))}
+            {model.X[j]: values[model.X[j]] for j in range(len(model.processes))}
         ).subs(
-            {model.Y[j]: model._values[model.Y[j]] for j in range(len(model.processes))}
+            {model.Y[j]: values[model.Y[j]] for j in range(len(model.processes))}
         )
 
     results = {
@@ -962,7 +988,7 @@ def calc_flow_summaries(model):
     return results
 
 
-def calc_utility_requirements(model, processes_with_elec_req):
+def calc_utility_requirements(model, values, processes_with_elec_req):
     # Find the ones in the groups that are relevant for utility requirements
     # only -- intersection of groups and `processes_with_elec_req`.
     groups = group_intersection(processes_with_elec_req)
@@ -971,8 +997,8 @@ def calc_utility_requirements(model, processes_with_elec_req):
 
     other_results = {}
     for k, v in groups.items():
-        other_results[f"ElecReq_{k}"] = process_factor_sum(model, "ElecReq_", v)
-        other_results[f"NGReq_{k}"] = process_factor_sum(model, "NGReq_", v)
+        other_results[f"ElecReq_{k}"] = process_factor_sum(model, values, "ElecReq_", v)
+        other_results[f"NGReq_{k}"] = process_factor_sum(model, values, "NGReq_", v)
 
     other_results["ElecReq"] = sum(
         v for k, v in other_results.items() if k.startswith("ElecReq_")
@@ -984,7 +1010,7 @@ def calc_utility_requirements(model, processes_with_elec_req):
     return other_results
 
 
-def calc_emissions(model, utility_reqs, processes_with_direct_emissions):
+def calc_emissions(model, values, utility_reqs, processes_with_direct_emissions):
 
     results = {}
 
@@ -1059,10 +1085,10 @@ def calc_emissions(model, utility_reqs, processes_with_direct_emissions):
                 for process_id in group_process_ids
             }
             original_emissions = 1000 * process_factor_sum(
-                model, f"DirProcEmis_{ghg}_", group_process_ids
+                model, values, f"DirProcEmis_{ghg}_", group_process_ids
             )
             abated_emissions = 1000 * process_factor_sum(
-                model, f"DirProcEmis_{ghg}_", group_process_ids, extra_factors=abatement
+                model, values, f"DirProcEmis_{ghg}_", group_process_ids, extra_factors=abatement
             )
             results[f"Emissions_DirectProcess_{ghg}_{group_id}"] = abated_emissions
             results["CCS"] += original_emissions - abated_emissions
@@ -1089,10 +1115,15 @@ def calc_emissions(model, utility_reqs, processes_with_direct_emissions):
             pid = model._lookup_process(process_id)
             assert object_id in model.processes[pid].produces
 
-            feedstock_used = model._values[model.Y[pid]]
+            feedstock_used = values[model.Y[pid]]
         else:
-            # Emissions factor refers to quantity of object production deficit
-            feedstock_used = model.object_production_deficit(object_id)
+            # Emissions factor refers to quantity of object production deficit.
+            # object_production_deficit() returns a structural placeholder that
+            # is normally resolved when a step is compiled; since this isn't
+            # part of a model step, resolve it explicitly against `values`.
+            feedstock_used = model.structure.resolve_structural_symbols(
+                model.object_production_deficit(object_id), values
+            )
         emissions = feedstock_used * sy.Symbol(f"EF_Feedstock_{object_id}")
 
         results[f"FeedstockInput_{object_id}"] = feedstock_used
@@ -1261,9 +1292,13 @@ def define_polymer_model(
     if processes_with_direct_emissions is None:
         processes_with_direct_emissions = []
 
-    flow_results = calc_flow_summaries(model)
-    utility_reqs = calc_utility_requirements(model, processes_with_elec_req)
-    emissions = calc_emissions(model, utility_reqs, processes_with_direct_emissions)
+    # Compile the steps added so far to get the accumulated X[j]/Y[j] state,
+    # needed to compute the summary/emissions expressions below.
+    values = model.build()._values
+
+    flow_results = calc_flow_summaries(model, values)
+    utility_reqs = calc_utility_requirements(model, values, processes_with_elec_req)
+    emissions = calc_emissions(model, values, utility_reqs, processes_with_direct_emissions)
     other_results = {**flow_results, **utility_reqs, **emissions}
 
     return other_results

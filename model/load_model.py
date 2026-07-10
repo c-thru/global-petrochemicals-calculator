@@ -1,4 +1,4 @@
-from flowprog import load_from_rdf
+from flowprog import load_from_rdf, ModelBuilder
 from rdflib import Namespace, Graph
 
 rdf_data_path = "../system-definitions/_build/html/output.ttl"
@@ -30,7 +30,12 @@ def load_model():
 
 
 def build_model(model_data, **kwargs):
-    return load_from_rdf.build_model(*model_data, **kwargs)
+    """Return a (ModelBuilder, recipe_data) pair ready for the build-time steps
+    in define_model(). Call `builder.build(recipe_data)` afterwards to get an
+    evaluable model for `.to_flows()` / `.lambdify()`.
+    """
+    structure, recipe_data = load_from_rdf.build_model_structure(*model_data, **kwargs)
+    return ModelBuilder.from_structure(structure), recipe_data
 
 
 # def solution_to_flows(flows_sym, values):

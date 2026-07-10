@@ -1,5 +1,4 @@
 import pandas as pd
-from flowprog.imperative_model import *
 import sympy as sy
 
 

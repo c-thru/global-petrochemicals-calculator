@@ -31,11 +31,11 @@ Documentation for the levers is in the `docs/` folder.
 
 ## Setting up the development environment
 
-All the dependencies to run the model are listed in `environment.yml`. Install the conda environment with `conda env create`, which should take a few minutes to create an isolated conda environment. Then activate it by running `conda activate cthru-calculator`.
+Dependencies are managed with [uv](https://docs.astral.sh/uv/). Run `uv sync` in the repository root to create an isolated `.venv` with everything needed to run the model. Optional extras (Jupyter Book docs, visualisation notebooks) are in separate dependency groups -- see `pyproject.toml`; install them with e.g. `uv sync --group docs --group viz` (`pygraphviz` in the `viz` group needs a system Graphviz install to build).
 
 The code has been tested on macOS 14 and Ubuntu 22.04.
 
-Once the conda environment is installed and activated, run `jupyter lab` to open the Jupyter notebooks.
+Prefix commands with `uv run` to run them inside the environment, e.g. `uv run jupyter lab` to open the Jupyter notebooks.
 
 ## Calculating enumerated model outputs
 
@@ -44,13 +44,13 @@ To calculate the results -- can be run in parallel to use multiple cores:
 ``` shell
 mkdir -p outputs
 cd model
-python enumerate_solutions.py 0
-python enumerate_solutions.py 1
-python enumerate_solutions.py 2
-python enumerate_solutions.py 3
-python enumerate_solutions.py 4
-python enumerate_solutions.py 5
-python enumerate_solutions.py 6
+uv run --project .. python enumerate_solutions.py 0
+uv run --project .. python enumerate_solutions.py 1
+uv run --project .. python enumerate_solutions.py 2
+uv run --project .. python enumerate_solutions.py 3
+uv run --project .. python enumerate_solutions.py 4
+uv run --project .. python enumerate_solutions.py 5
+uv run --project .. python enumerate_solutions.py 6
 ```
 
 This creates the output files `outputs/enumerated_results_{t}.parquet`.  Calculation time is approximately 1.5 h per time index.

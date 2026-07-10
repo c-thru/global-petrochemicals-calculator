@@ -1,0 +1,42 @@
+[project]
+name = "cthru-calculator"
+version = "0.1.0"
+description = "Global petrochemicals calculator"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "pandas>=2.2,<2.3",
+    "sympy>=1.11,<1.12",
+    "openpyxl>=3,<4",
+    "rdflib>=6,<7",
+    "oxrdflib>=0.3,<0.4",
+    "lxml-html-clean>=0.1,<0.2",
+    "attrs>=23",
+    "tqdm>=4",
+    "pyarrow>=16,<17",
+    "tabulate>=0.9,<1",
+    "flowprog",
+    "floweaver",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=6.2,<7",
+    "jupyterlab>=3,<4",
+    "jupytext>=1.14,<1.15",
+    "notebook>=6,<7",
+    "matplotlib>=3,<4",
+    "seaborn>=0.13,<0.14",
+    "bqplot>=0.12,<0.13",
+]
+docs = [
+    "jupyter-book>=0.15,<1.0",
+    "sphinx-probs-rdf>=0.5.0,<0.6",
+]
+viz = [
+    "pygraphviz",
+    "ipysankeywidget>=0.5,<0.6",
+    "voila>=0.3,<0.4",
+]
+
+[tool.uv.sources]
+floweaver = { git = "https://github.com/ricklupton/floweaver.git", rev = "38215850519d08cd791145cde3c1e8fa0cfe928b" }
