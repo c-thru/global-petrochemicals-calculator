@@ -16,7 +16,7 @@ levers = read_levers("levers.xlsx")
 import load_model
 
 model_data = load_model.load_model()
-model_builder, recipe_data = load_model.build_model(model_data)
+model_builder, recipe_data = load_model.build_model(model_data, levers)
 other_results = load_model.define_model(model_builder, recipe_data, levers)
 
 model = model_builder.build(recipe_data)
