@@ -1,7 +1,6 @@
 """Elementary exchanges and feedstock/utility boundary-process definitions
 shared between load_model.py (which builds the model structure) and
-load_model_polymers.py (which reports on it). Kept in its own module -- with
-no dependency on either -- to avoid a circular import between the two.
+load_model_polymers.py (which reports on it).
 """
 
 import logging
@@ -14,30 +13,28 @@ from rdflib import URIRef
 MASS = URIRef("http://qudt.org/vocab/quantitykind/Mass")
 ENERGY = URIRef("http://qudt.org/vocab/quantitykind/Energy")
 
-# Elementary exchanges used by the B-based part of the emissions calculation in
+# Elementary exchanges used by the emissions calculation in
 # load_model_polymers.py:
+#
 # - Speciated direct process emissions (CO2/CH4/N2O, GWP-characterisable).
+#
 # - GHG_upstream_Feedstock: one pre-characterised aggregate for the
 #   cradle-to-gate burden of every feedstock crossing the model boundary
-#   (fossil paraffins via their existing OilRefining* processes, plus every
-#   other feedstock -- NaturalGas, Coal, biomass, CapturedCarbonDioxide --
-#   via a generated Source boundary process; see FEEDSTOCK_BOUNDARY_OBJECTS
-#   / load_model.build_model()'s use of add_boundary_processes()).
+#   (fossil paraffins, NaturalGas, Coal, biomass, CapturedCarbonDioxide).
+#
 # - GHG_upstream_Electricity: cradle-to-gate carbon intensity of electricity
-#   supply. Electricity and LowCarbonElectricity (a distinct quality feeding
-#   WaterElectrolysisForHydrogen, the green-hydrogen route) are distinct
-#   objects with distinct Source processes, so each carries its own B value
-#   on this one exchange.
+#   supply (Electricity and LowCarbonElectricity).
+#
 # - GHG_ProcessHeat_Combustion / GHG_upstream_ProcessHeat: process heat (from
 #   natural gas combustion) is modelled as its own boundary-supplied object
 #   rather than mixed into NaturalGas-the-feedstock's technosphere flow, so
 #   that combustion (abatable via CCS) and well-to-tank upstream burdens stay
-#   two distinct, separately-reportable exchanges.
+#   two distinct exchanges.
+#
 # - CO2_captured: the CCS counterpart of the abated exchanges above. Every
-#   process with an abated B entry (direct process emissions; process heat
-#   combustion below) also gets a captured B entry for the same raw quantity
-#   times the complementary (captured) fraction, so "total CCS" is just an
-#   aggregate over this one exchange.
+#   process with an abated emissions value also gets a captured B entry for the
+#   same raw quantity times the complementary (captured) fraction, so "total
+#   CCS" is just an aggregate over this one exchange.
 FEEDSTOCK_EXCHANGE_ID = "GHG_upstream_Feedstock"
 ELECTRICITY_EXCHANGE_ID = "GHG_upstream_Electricity"
 PROCESS_HEAT_COMBUSTION_EXCHANGE_ID = "GHG_ProcessHeat_Combustion"
