@@ -1,0 +1,80 @@
+source,via,target,material,value
+(elsewhere),Feedstocks: Biomass,Ethanol,Ethyl alcohol,243158.916
+Ethanol,,Dehydration,Ethyl alcohol,243158.916
+(elsewhere),Feedstocks: Biomass,Methanol,Syngas / methyl alcohol,1284192
+(elsewhere),Feedstocks: Natural gas,Methanol,Syngas / methyl alcohol,84845728.9444
+(elsewhere),Feedstocks: Coal,Methanol,Syngas / methyl alcohol,84845728.9444
+Methanol,,MTX: MTO,Syngas / methyl alcohol,18828378.5463
+Methanol,,MTX: MTA,Syngas / methyl alcohol,13360427.4542
+Methanol,,Ammonia,Syngas / methyl alcohol,24359684.0062
+Methanol,Misc,(elsewhere),Syngas / methyl alcohol,598813.348381
+Methanol,Other demand,(elsewhere),Syngas / methyl alcohol,64956357.9062
+(elsewhere),Fossil paraffins: Ethane,Paraffins: Ethane,Fossil feedstocks,77107617.5178
+Paraffins: Ethane,,Steam cracking,Fossil feedstocks,77282765.2252
+(elsewhere),Fossil paraffins: Naphtha,Paraffins: Naphtha,Fossil feedstocks,459322349.889
+Paraffins: Naphtha,,Steam cracking,Fossil feedstocks,190967861.552
+Paraffins: Naphtha,,Reforming to BTX: to toluene,Fossil feedstocks,182582745.124
+Paraffins: Naphtha,,Reforming to BTX: to xylenes,Fossil feedstocks,85771743.2135
+(elsewhere),Fossil paraffins: Propane,Paraffins: Propane,Fossil feedstocks,59364697.0315
+Paraffins: Propane,,Dehydrogenation,Fossil feedstocks,59496057.8121
+(elsewhere),Fossil paraffins: Butane,Paraffins: Butane,Fossil feedstocks,49629445.1199
+Paraffins: Butane,,Dehydrogenation,Fossil feedstocks,49629445.1199
+Dehydration,,Ethylene,Ethylene,137377.918644
+Dehydration,Other outputs,(elsewhere),Fossil feedstocks,2747.55837288
+(elsewhere),Other inputs,MTX: MTO,Other,437869.268518
+MTX: MTO,,Paraffins: Ethane,Fossil feedstocks,175147.707407
+MTX: MTO,,Paraffins: Propane,Fossil feedstocks,131360.780555
+MTX: MTO,,Ethylene,Ethylene,4378692.68518
+MTX: MTO,,Propylene,Propylene,2189346.34259
+MTX: MTO,,Butylenes,Organic chemicals,1007099.31759
+MTX: MTO,Other outputs,(elsewhere),Fossil feedstocks,131360.780555
+MTX: MTA,,BTX: Benzene,BTX,201819.145834
+MTX: MTA,,BTX: Toluene,BTX,659275.87639
+MTX: MTA,,BTX: Xylenes,BTX,1345460.97223
+MTX: MTA,Other outputs,(elsewhere),Other,4184383.62362
+MTX: MTA,Waste,(elsewhere),Other,6969487.83613
+Ammonia,,Ammonia,Inorganic chemicals,15130238.5132
+Ammonia,Other outputs,(elsewhere),Other,9093273.3464
+Steam cracking,,Ethylene,Ethylene,133082876.939
+Steam cracking,,Propylene,Propylene,36057985.4494
+Steam cracking,,Butadiene,Organic chemicals,2473048.48721
+Steam cracking,,Butylenes,Organic chemicals,14963899.5992
+Steam cracking,,BTX: Benzene,BTX,16389032.8944
+Steam cracking,,BTX: Toluene,BTX,8194516.4472
+Steam cracking,,BTX: Xylenes,BTX,5736161.51304
+Steam cracking,Other outputs,(elsewhere),Fossil feedstocks,46757050.5715
+Steam cracking,Other outputs,(elsewhere),Other,2137699.94275
+Steam cracking,Waste,(elsewhere),Other,2458354.93416
+Dehydrogenation,,Propylene,Propylene,49580048.1767
+Dehydrogenation,,Butadiene,Organic chemicals,29193791.247
+Dehydrogenation,Other outputs,(elsewhere),Fossil feedstocks,7932807.70828
+Distillation,,Butadiene,Organic chemicals,5538738.23323
+Distillation,Waste,(elsewhere),Other,7200359.7032
+(elsewhere),Other inputs,Reforming to BTX: to benzene,(other),551990.95141
+Reforming to BTX: to benzene,,BTX: Benzene,BTX,18399698.3803
+Reforming to BTX: to benzene,Other outputs,(elsewhere),Fossil feedstocks,4047933.64367
+Reforming to BTX: to toluene,,BTX: Benzene,BTX,6762323.89346
+Reforming to BTX: to toluene,,BTX: Toluene,BTX,27049295.5739
+Reforming to BTX: to toluene,Other outputs,(elsewhere),Fossil feedstocks,2704929.55739
+Reforming to BTX: to toluene,Other outputs,(elsewhere),Other,121721830.082
+Reforming to BTX: to toluene,Waste,(elsewhere),Other,13524647.7869
+(elsewhere),Other inputs,Reforming to BTX: to xylenes,(other),2318155.22199
+Reforming to BTX: to xylenes,,BTX: Benzene,BTX,10199882.9767
+Reforming to BTX: to xylenes,,BTX: Xylenes,BTX,46363104.4397
+Reforming to BTX: to xylenes,Other outputs,(elsewhere),Fossil feedstocks,1390893.13319
+Reforming to BTX: to xylenes,Other outputs,(elsewhere),Other,9272620.88794
+Reforming to BTX: to xylenes,Waste,(elsewhere),Other,11127145.0655
+Ethylene,Organic chemical synthesis,(elsewhere),Ethylene,137598947.542
+Propylene,Organic chemical synthesis,(elsewhere),Propylene,87827379.9687
+Butadiene,Organic chemical synthesis,(elsewhere),Organic chemicals,37205577.9674
+Butylenes,,Distillation,Organic chemicals,12739097.9364
+Butylenes,Organic chemical synthesis,(elsewhere),Organic chemicals,3231900.98039
+Ammonia,Organic chemical synthesis,(elsewhere),Inorganic chemicals,15128841.9125
+Ammonia,Misc,(elsewhere),Inorganic chemicals,1396.60059856
+BTX: Benzene,Organic chemical synthesis,(elsewhere),BTX,31378148.6848
+BTX: Benzene,Other demand,(elsewhere),BTX,20332300.8319
+BTX: Toluene,,Reforming to BTX: to benzene,BTX,21895641.0726
+BTX: Toluene,Organic chemical synthesis,(elsewhere),BTX,1692185.99384
+BTX: Toluene,Other demand,(elsewhere),BTX,12315260.831
+BTX: Xylenes,Organic chemical synthesis,(elsewhere),BTX,44283101.8759
+BTX: Xylenes,Other demand,(elsewhere),BTX,9161625.04911

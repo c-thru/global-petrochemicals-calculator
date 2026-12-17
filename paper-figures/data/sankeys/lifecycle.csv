@@ -1,0 +1,125 @@
+source,via,target,material,value
+(elsewhere),Other inputs,Organic chemicals,Inorganic chemicals,15128841.9125
+(elsewhere),Other inputs,Organic chemicals,Other,67190921.5412
+(elsewhere),Other inputs,Organic chemicals,(other),63853965.3129
+(elsewhere),Methyl alcohol,Organic chemicals,Syngas / methyl alcohol,598813.348381
+(elsewhere),Natural gas,Organic chemicals,Fossil feedstocks,10927927.191
+(elsewhere),Hydrogen,Organic chemicals,(other),312784.105733
+(elsewhere),Ethylene,Organic chemicals,Ethylene,37628514.1962
+(elsewhere),Propylene,Organic chemicals,Propylene,14328204.8198
+(elsewhere),Butadiene,Organic chemicals,Organic chemicals,16986288.2075
+(elsewhere),Butylenes,Organic chemicals,Organic chemicals,78617.1944315
+(elsewhere),Benzene,Organic chemicals,BTX,31378148.6848
+(elsewhere),Toluene,Organic chemicals,BTX,1692185.99384
+(elsewhere),Xylenes,Organic chemicals,BTX,44283101.8759
+Organic chemicals,,Polymerisation: PS,Organic chemicals,10413460.1338
+Organic chemicals,,Polymerisation: PVC,Organic chemicals,42646106.4116
+Organic chemicals,,Polymerisation: PET,Organic chemicals,36189992.7065
+Organic chemicals,,Polymerisation: PUR,Organic chemicals,7973813.18125
+Organic chemicals,,Polymerisation: Rubber,Organic chemicals,4084825.64725
+Organic chemicals,,Polymerisation: FibrePPA,Organic chemicals,75340895.1393
+Organic chemicals,,Polymerisation: Other,Organic chemicals,31315909.7422
+Organic chemicals,Other outputs,(elsewhere),Other,37497739.3685
+Organic chemicals,Other outputs,(elsewhere),(other),33106962.6917
+(elsewhere),Ethylene,Polymerisation: HDPE,Ethylene,45648475.6464
+Polymerisation: HDPE,,Polymers: HDPE,Polyethylenes,43474738.7108
+Polymerisation: HDPE,Waste,(elsewhere),Other,1304242.16132
+(elsewhere),Ethylene,Polymerisation: LDPE,Ethylene,16088391.7949
+Polymerisation: LDPE,,Polymers: LDPE,Polyethylenes,15619797.8592
+Polymerisation: LDPE,Waste,(elsewhere),Other,468593.935775
+(elsewhere),Ethylene,Polymerisation: LLDPE,Ethylene,38233565.9048
+(elsewhere),Butylenes,Polymerisation: LLDPE,Organic chemicals,3153283.78596
+Polymerisation: LLDPE,,Polymers: LLDPE,Polyethylenes,39416047.3246
+(elsewhere),Propylene,Polymerisation: PP,Propylene,73499175.1489
+Polymerisation: PP,,Polymers: PP,Polypropylene,72058014.8519
+Polymerisation: PP,Waste,(elsewhere),Other,1441160.29704
+Polymerisation: PS,,Polymers: PS,Other polymers,10209274.641
+Polymerisation: PS,Waste,(elsewhere),Other,204185.49282
+Polymerisation: PVC,,Polymers: PVC,Other polymers,41403986.8073
+Polymerisation: PVC,Waste,(elsewhere),Other,1242119.60422
+Polymerisation: PET,,Polymers: PET,Other polymers,29909084.8814
+Polymerisation: PET,Waste,(elsewhere),Other,6280907.82509
+Polymerisation: PUR,,Polymers: PUR,Other polymers,7522465.26534
+(elsewhere),Butadiene,Polymerisation: Rubber,Organic chemicals,12581262.9935
+Polymerisation: Rubber,,Polymers: Rubber,Other polymers,16339302.589
+Polymerisation: Rubber,Waste,(elsewhere),Other,326786.05178
+(elsewhere),Other inputs,Polymerisation: FibrePPA,Other,30136358.0558
+Polymerisation: FibrePPA,,Polymers: FibrePPA,Other polymers,65230212.2419
+(elsewhere),Butadiene,Polymerisation: Other,Organic chemicals,7638026.76639
+Polymerisation: Other,,Polymers: Other,Other polymers,38190133.8319
+Polymers: HDPE,,Production: Packaging,Polyethylenes,27828452.8896
+Polymers: HDPE,,Production: Transportation,Polyethylenes,1980990.88639
+Polymers: HDPE,,Production: Buildings / construction,Polyethylenes,10540979.851
+Polymers: HDPE,,Production: Electrical / electronic,Polyethylenes,223508.467506
+Polymers: HDPE,,Production: Consumer / institutional,Polyethylenes,9682835.46221
+Polymers: HDPE,,Production: Industrial machinery,Polyethylenes,847149.389379
+Polymers: HDPE,,Production: Other,Polyethylenes,262584.514076
+Polymers: LDPE,,Production: Packaging,Polyethylenes,12613831.45
+Polymers: LDPE,,Production: Buildings / construction,Polyethylenes,1457795.08578
+Polymers: LDPE,,Production: Electrical / electronic,Polyethylenes,351227.591795
+Polymers: LDPE,,Production: Consumer / institutional,Polyethylenes,2801323.46705
+Polymers: LDPE,,Production: Industrial machinery,Polyethylenes,620078.41903
+Polymers: LDPE,,Production: Other,Polyethylenes,1012825.98286
+Polymers: LLDPE,,Production: Packaging,Polyethylenes,23927267.9051
+Polymers: LLDPE,,Production: Transportation,Polyethylenes,39619.8177277
+Polymers: LLDPE,,Production: Buildings / construction,Polyethylenes,1794209.33635
+Polymers: LLDPE,,Production: Electrical / electronic,Polyethylenes,670525.402518
+Polymers: LLDPE,,Production: Consumer / institutional,Polyethylenes,12849548.9467
+Polymers: LLDPE,,Production: Industrial machinery,Polyethylenes,218337.47149
+Polymers: LLDPE,,Production: Other,Polyethylenes,150048.293758
+Polymers: PP,,Production: Packaging,Polypropylene,27828452.8896
+Polymers: PP,,Production: Transportation,Polypropylene,8755979.71783
+Polymers: PP,,Production: Buildings / construction,Polypropylene,2915590.17156
+Polymers: PP,,Production: Electrical / electronic,Polypropylene,1851927.30219
+Polymers: PP,,Production: Consumer / institutional,Polypropylene,22288791.064
+Polymers: PP,,Production: Industrial machinery,Polypropylene,1327491.82666
+Polymers: PP,,Production: Other,Polypropylene,7089781.88005
+Polymers: PS,,Production: Packaging,Other polymers,3250987.48711
+Polymers: PS,,Production: Buildings / construction,Other polymers,280345.208804
+Polymers: PS,,Production: Electrical / electronic,Other polymers,957893.432168
+Polymers: PS,,Production: Consumer / institutional,Other polymers,5419951.92539
+Polymers: PS,,Production: Other,Other polymers,300096.587516
+Polymers: PVC,,Production: Packaging,Other polymers,3381026.98659
+Polymers: PVC,,Production: Transportation,Other polymers,1069735.07865
+Polymers: PVC,,Production: Buildings / construction,Other polymers,31454732.4278
+Polymers: PVC,,Production: Electrical / electronic,Other polymers,2251049.5656
+Polymers: PVC,,Production: Consumer / institutional,Other polymers,4141086.86434
+Polymers: PVC,,Production: Industrial machinery,Other polymers,314405.958945
+Polymers: PVC,,Production: Other,Other polymers,2738381.36108
+Polymers: PET,,Production: Packaging,Other polymers,29909084.8814
+Polymers: PUR,,Production: Packaging,Other polymers,260078.998969
+Polymers: PUR,,Production: Transportation,Other polymers,1307453.98502
+Polymers: PUR,,Production: Buildings / construction,Other polymers,3252004.42213
+Polymers: PUR,,Production: Electrical / electronic,Other polymers,542806.278229
+Polymers: PUR,,Production: Industrial machinery,Other polymers,576410.924732
+Polymers: PUR,,Production: Textiles,Other polymers,45715.6452457
+Polymers: PUR,,Production: Other,Other polymers,1537995.01102
+Polymers: Rubber,,Production: Transportation,Other polymers,10103053.5206
+Polymers: Rubber,,Production: Electrical / electronic,Other polymers,1612453.94415
+Polymers: Rubber,,Production: Consumer / institutional,Other polymers,1278865.06105
+Polymers: Rubber,,Production: Industrial machinery,Other polymers,3344930.06322
+Polymers: FibrePPA,,Production: Transportation,Other polymers,6656129.37826
+Polymers: FibrePPA,,Production: Textiles,Other polymers,45669929.6005
+Polymers: FibrePPA,,Production: Other,Other polymers,12904153.2632
+Polymers: Other,,Production: Packaging,Other polymers,1170355.49536
+Polymers: Other,,Production: Transportation,Other polymers,9667235.52557
+Polymers: Other,,Production: Buildings / construction,Other polymers,4373385.25734
+Polymers: Other,,Production: Electrical / electronic,Other polymers,7519463.44252
+Polymers: Other,,Production: Consumer / institutional,Other polymers,2375035.11337
+Polymers: Other,,Production: Industrial machinery,Other polymers,1493428.30499
+Polymers: Other,,Production: Other,Other polymers,11591230.6928
+Production: Packaging,,Stock in use,Products,130039499.484
+Production: Transportation,,Stock in use,Products,39619817.7277
+Production: Buildings / construction,,Stock in use,Products,56069041.7608
+Production: Electrical / electronic,,Stock in use,Products,15964890.5361
+Production: Consumer / institutional,,Stock in use,Products,60898336.2403
+Production: Industrial machinery,,Stock in use,Products,8733498.85958
+Production: Textiles,,Stock in use,Products,45715645.2457
+Production: Other,,Stock in use,Products,37512073.4394
+Stock in use,,Mech. recycling,(other),24494381.0745
+Stock in use,,Final treatment,(other),303788157.432
+Mech. recycling,,Polymers: HDPE,Polyethylenes,7891762.74942
+Mech. recycling,,Polymers: LDPE,Polyethylenes,3237284.13735
+Mech. recycling,,Polymers: LLDPE,Polyethylenes,233509.849105
+Mech. recycling,,Polymers: PVC,Other polymers,3946431.43568
+Mech. recycling,,(elsewhere),Other,9185392.90293

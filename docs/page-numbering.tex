@@ -1,0 +1,16 @@
+% Optionally number pages continuously from a given page (LuaLaTeX only).
+%
+% When the environment variable SI_FIRST_PAGE is set (by
+% supplementary-information/build_si.py), the title page is numbered
+% SI_FIRST_PAGE and the numbering carries on from there.  That way this
+% document can sit inside the combined Supplementary Information with page
+% numbers that match its place there.  Without SI_FIRST_PAGE nothing changes.
+\edef\SIfirstpage{\directlua{tex.sprint(os.getenv("SI_FIRST_PAGE") or "")}}
+\ifx\SIfirstpage\empty\else
+  % KOMA-Script's \maketitle takes the number of the title page as an
+  % optional argument; Quarto calls it without one.
+  \AtBeginDocument{%
+    \let\SIoriginalmaketitle\maketitle
+    \renewcommand\maketitle{\SIoriginalmaketitle[\SIfirstpage]}%
+  }
+\fi

@@ -1,5 +1,5 @@
 # Book settings
-title: "Supplementary Methods Part 2/2: System definitions and process recipes"
+title: "Supplementary Methods 2: System definitions and process recipes"
 author: Rick Lupton, Stephen Doliente
 copyright: "2023"
 # logo: logo.png
@@ -26,6 +26,10 @@ latex:
     targetname: book.tex
 
 sphinx:
+  # _ext/si_pdf.py: restores anchors for the process/object indexes, and
+  # numbers PDF pages from $SI_FIRST_PAGE when building the combined SI.
+  local_extensions:
+    si_pdf: _ext
   extra_extensions:
     - sphinx_probs_rdf
     - sphinx.ext.intersphinx
@@ -36,6 +40,8 @@ sphinx:
     bibtex_reference_style: author_year
     latex_elements:
       papersize: a4paper
+      # No blank pages before chapters (this is read on screen, not printed as a book)
+      extraclassoptions: openany,oneside
 
 # We are not using executable notebooks at the moment, so turn off to save time
 execute:

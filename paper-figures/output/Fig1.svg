@@ -1,0 +1,1269 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="183.00mm" height="135.69mm" viewBox="0 0 183.000 135.686">
+  <rect x="0" y="0" width="183.000" height="135.686" style="fill:#ffffff"/>
+  <svg xmlns:serif="http://www.serif.com/" width="112.000" height="56.462" viewBox="69.500 61.500 2059.000 1038.000" version="1.1" xml:space="preserve" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;" x="35.500" y="0.000" overflow="visible">
+    <g id="p0_system-diagram" transform="matrix(0.979839,0,0,1,-94.5016,0)">
+        <rect x="96.446" y="0" width="2243.48" height="1182.09" style="fill:none;"/>
+        <g transform="matrix(0.603196,0,0,1.28513,41.0375,-81.7813)">
+            <rect x="216.764" y="207.628" width="547.085" height="162.536" style="fill:rgb(235,235,235);stroke:black;stroke-width:1px;"/>
+        </g>
+        <g transform="matrix(0.603196,0,0,1.28513,41.0375,158.924)">
+            <rect x="216.764" y="207.628" width="547.085" height="162.536" style="fill:rgb(235,235,235);stroke:black;stroke-width:1px;"/>
+        </g>
+        <g transform="matrix(0.603196,0,0,1.28513,395.509,22.6589)">
+            <rect x="216.764" y="207.628" width="547.085" height="162.536" style="fill:rgb(235,235,235);stroke:black;stroke-width:1px;"/>
+        </g>
+        <g transform="matrix(0.603196,0,0,1.28513,745.994,22.6589)">
+            <rect x="216.764" y="207.628" width="547.085" height="162.536" style="fill:rgb(235,235,235);stroke:black;stroke-width:1px;"/>
+        </g>
+        <g transform="matrix(0.603196,0,0,1.28513,745.994,562.198)">
+            <rect x="216.764" y="207.628" width="547.085" height="162.536" style="fill:rgb(235,235,235);stroke:black;stroke-width:1px;"/>
+        </g>
+        <g transform="matrix(0.603196,0,0,1.28513,1450.95,562.198)">
+            <rect x="216.764" y="207.628" width="547.085" height="162.536" style="fill:rgb(235,235,235);stroke:black;stroke-width:1px;"/>
+        </g>
+        <g transform="matrix(0.603196,0,0,1.28513,1450.95,22.6589)">
+            <rect x="216.764" y="207.628" width="547.085" height="162.536" style="fill:rgb(235,235,235);stroke:black;stroke-width:1px;"/>
+        </g>
+        <g transform="matrix(0.603196,0,0,1.28513,1098.47,22.6589)">
+            <rect x="216.764" y="207.628" width="547.085" height="162.536" style="fill:rgb(235,235,235);stroke:black;stroke-width:1px;"/>
+        </g>
+        <g transform="matrix(0.603196,0,0,1.28513,1803.43,22.6589)">
+            <rect x="216.764" y="207.628" width="547.085" height="162.536" style="fill:rgb(235,235,235);stroke:black;stroke-width:1px;"/>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,-163.004,-21.0707)">
+            <text x="398.296px" y="276.866px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">Biomass</text>
+            <text x="381.747px" y="322.7px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">feedstock</text>
+            <g transform="matrix(45.8333,0,0,45.8333,611.35,368.533)">
+            </g>
+            <text x="367.838px" y="368.533px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">production</text>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,-163.004,219.635)">
+            <text x="426.618px" y="276.866px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">Fossil</text>
+            <text x="381.747px" y="322.7px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">feedstock</text>
+            <g transform="matrix(45.8333,0,0,45.8333,611.35,368.533)">
+            </g>
+            <text x="367.838px" y="368.533px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">production</text>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,191.467,107.394)">
+            <text x="381.624px" y="276.866px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">Hydrogen</text>
+            <g transform="matrix(45.8333,0,0,45.8333,611.35,322.7)">
+            </g>
+            <text x="367.838px" y="322.7px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">production</text>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,541.952,83.3696)">
+            <text x="405.525px" y="276.866px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">Primary</text>
+            <text x="391.829px" y="322.7px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">chemical</text>
+            <g transform="matrix(45.8333,0,0,45.8333,611.35,368.533)">
+            </g>
+            <text x="367.838px" y="368.533px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">production</text>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,541.952,646.933)">
+            <text x="392.892px" y="276.866px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">Fertiliser</text>
+            <g transform="matrix(45.8333,0,0,45.8333,611.35,322.7)">
+            </g>
+            <text x="367.838px" y="322.7px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">production</text>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,1246.91,646.933)">
+            <text x="392.892px" y="276.866px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">Fertiliser</text>
+            <g transform="matrix(45.8333,0,0,45.8333,528.266,322.7)">
+            </g>
+            <text x="450.922px" y="322.7px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">use</text>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,894.431,83.3696)">
+            <text x="337.167px" y="276.866px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">Intermediates</text>
+            <text x="375.727px" y="322.7px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">&amp; polymer</text>
+            <g transform="matrix(45.8333,0,0,45.8333,611.35,368.533)">
+            </g>
+            <text x="367.838px" y="368.533px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">production</text>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,1245.32,111.534)">
+            <text x="400.713px" y="276.866px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">Polymer</text>
+            <g transform="matrix(45.8333,0,0,45.8333,528.266,322.7)">
+            </g>
+            <text x="450.922px" y="322.7px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">use</text>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,1599.03,110.426)">
+            <text x="418.774px" y="276.866px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">End of</text>
+            <g transform="matrix(45.8333,0,0,45.8333,524.036,322.7)">
+            </g>
+            <text x="455.152px" y="322.7px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:45.833px">life</text>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,314.483,113.928)">
+            <g transform="matrix(1,0,0,1,18.2383,25.2147)">
+                <ellipse cx="274.936" cy="94.789" rx="75.058" ry="41.023" style="fill:rgb(250,239,139);"/>
+                <g transform="matrix(1,0,0,1,-21.6061,14.8203)">
+                    <g transform="matrix(41.6667,0,0,41.6667,326.846,95.0245)">
+                    </g>
+                    <text x="265.953px" y="95.024px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:41.667px;fill:rgb(91,83,12)">NG</text>
+                </g>
+            </g>
+            <g transform="matrix(1,0,0,1,93.2962,-45.8309)">
+                <ellipse cx="274.936" cy="94.789" rx="75.058" ry="41.023" style="fill:rgb(200,173,152);"/>
+                <g transform="matrix(1,0,0,1,-52.3678,14.566)">
+                    <g transform="matrix(41.6667,0,0,41.6667,386.396,95.0245)">
+                    </g>
+                    <text x="265.953px" y="95.024px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:41.667px;fill:rgb(91,83,12);stroke:rgb(113,77,47);stroke-width:1px;stroke-linecap:butt;stroke-miterlimit:2">Direct</text>
+                </g>
+            </g>
+            <g transform="matrix(1,0,0,1,-10,0)">
+                <g transform="matrix(1,0,0,1,177.915,25.2147)">
+                    <ellipse cx="274.936" cy="94.789" rx="75.058" ry="41.023" style="fill:rgb(177,212,244);"/>
+                </g>
+                <g transform="matrix(1,0,0,1,146.36,40.2792)">
+                    <g transform="matrix(41.6667,0,0,41.6667,345.136,95.0245)">
+                    </g>
+                    <text x="265.953px" y="95.024px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:41.667px;fill:rgb(61,89,114)">Elec</text>
+                </g>
+            </g>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,664.957,113.928)">
+            <g transform="matrix(1,0,0,1,18.2383,25.2147)">
+                <ellipse cx="274.936" cy="94.789" rx="75.058" ry="41.023" style="fill:rgb(250,239,139);"/>
+                <g transform="matrix(1,0,0,1,-21.6061,14.8203)">
+                    <g transform="matrix(41.6667,0,0,41.6667,326.846,95.0245)">
+                    </g>
+                    <text x="265.953px" y="95.024px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:41.667px;fill:rgb(91,83,12)">NG</text>
+                </g>
+            </g>
+            <g transform="matrix(1,0,0,1,93.2962,-45.8309)">
+                <ellipse cx="274.936" cy="94.789" rx="75.058" ry="41.023" style="fill:rgb(200,173,152);"/>
+                <g transform="matrix(1,0,0,1,-52.3678,14.566)">
+                    <g transform="matrix(41.6667,0,0,41.6667,386.396,95.0245)">
+                    </g>
+                    <text x="265.953px" y="95.024px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:41.667px;fill:rgb(91,83,12);stroke:rgb(113,77,47);stroke-width:1px;stroke-linecap:butt;stroke-miterlimit:2">Direct</text>
+                </g>
+            </g>
+            <g transform="matrix(1,0,0,1,-10,0)">
+                <g transform="matrix(1,0,0,1,177.915,25.2147)">
+                    <ellipse cx="274.936" cy="94.789" rx="75.058" ry="41.023" style="fill:rgb(177,212,244);"/>
+                </g>
+                <g transform="matrix(1,0,0,1,146.36,40.2792)">
+                    <g transform="matrix(41.6667,0,0,41.6667,345.136,95.0245)">
+                    </g>
+                    <text x="265.953px" y="95.024px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:41.667px;fill:rgb(61,89,114)">Elec</text>
+                </g>
+            </g>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,661.313,720.202)">
+            <g transform="matrix(1,0,0,1,93.2962,-45.8309)">
+                <g transform="matrix(1.4733,0,0,1,-130.127,0)">
+                    <ellipse cx="274.936" cy="94.789" rx="75.058" ry="41.023" style="fill:rgb(255,184,229);"/>
+                </g>
+                <g transform="matrix(1,0,0,1,-62.8557,11.8093)">
+                    <g transform="matrix(41.6667,0,0,41.6667,409.752,95.0245)">
+                    </g>
+                    <text x="265.953px" y="95.024px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:41.667px;fill:rgb(125,59,101)">F. prod</text>
+                </g>
+            </g>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,1017.3,113.928)">
+            <g transform="matrix(1,0,0,1,18.2383,25.2147)">
+                <ellipse cx="274.936" cy="94.789" rx="75.058" ry="41.023" style="fill:rgb(250,239,139);"/>
+                <g transform="matrix(1,0,0,1,-21.6061,14.8203)">
+                    <g transform="matrix(41.6667,0,0,41.6667,326.846,95.0245)">
+                    </g>
+                    <text x="265.953px" y="95.024px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:41.667px;fill:rgb(91,83,12)">NG</text>
+                </g>
+            </g>
+            <g transform="matrix(1,0,0,1,93.2962,-45.8309)">
+                <ellipse cx="274.936" cy="94.789" rx="75.058" ry="41.023" style="fill:rgb(200,173,152);"/>
+                <g transform="matrix(1,0,0,1,-52.3678,14.566)">
+                    <g transform="matrix(41.6667,0,0,41.6667,386.396,95.0245)">
+                    </g>
+                    <text x="265.953px" y="95.024px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:41.667px;fill:rgb(91,83,12);stroke:rgb(113,77,47);stroke-width:1px;stroke-linecap:butt;stroke-miterlimit:2">Direct</text>
+                </g>
+            </g>
+            <g transform="matrix(1,0,0,1,-10,0)">
+                <g transform="matrix(1,0,0,1,177.915,25.2147)">
+                    <ellipse cx="274.936" cy="94.789" rx="75.058" ry="41.023" style="fill:rgb(177,212,244);"/>
+                </g>
+                <g transform="matrix(1,0,0,1,146.36,40.2792)">
+                    <g transform="matrix(41.6667,0,0,41.6667,345.136,95.0245)">
+                    </g>
+                    <text x="265.953px" y="95.024px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:41.667px;fill:rgb(61,89,114)">Elec</text>
+                </g>
+            </g>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,1724.34,113.928)">
+            <g transform="matrix(1,0,0,1,18.2383,25.2147)">
+                <ellipse cx="274.936" cy="94.789" rx="75.058" ry="41.023" style="fill:rgb(250,239,139);"/>
+                <g transform="matrix(1,0,0,1,-21.6061,14.8203)">
+                    <g transform="matrix(41.6667,0,0,41.6667,326.846,95.0245)">
+                    </g>
+                    <text x="265.953px" y="95.024px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:41.667px;fill:rgb(91,83,12)">NG</text>
+                </g>
+            </g>
+            <g transform="matrix(1,0,0,1,93.2962,-45.8309)">
+                <ellipse cx="274.936" cy="94.789" rx="75.058" ry="41.023" style="fill:rgb(200,173,152);"/>
+                <g transform="matrix(1,0,0,1,-52.3678,14.566)">
+                    <g transform="matrix(41.6667,0,0,41.6667,386.396,95.0245)">
+                    </g>
+                    <text x="265.953px" y="95.024px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:41.667px;fill:rgb(91,83,12);stroke:rgb(113,77,47);stroke-width:1px;stroke-linecap:butt;stroke-miterlimit:2">Direct</text>
+                </g>
+            </g>
+            <g transform="matrix(1,0,0,1,-10,0)">
+                <g transform="matrix(1,0,0,1,177.915,25.2147)">
+                    <ellipse cx="274.936" cy="94.789" rx="75.058" ry="41.023" style="fill:rgb(177,212,244);"/>
+                </g>
+                <g transform="matrix(1,0,0,1,146.36,40.2792)">
+                    <g transform="matrix(41.6667,0,0,41.6667,345.136,95.0245)">
+                    </g>
+                    <text x="265.953px" y="95.024px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:41.667px;fill:rgb(61,89,114)">Elec</text>
+                </g>
+            </g>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,1466.6,676.459)">
+            <g>
+                <ellipse cx="274.936" cy="94.789" rx="75.058" ry="41.023" style="fill:rgb(255,184,229);"/>
+                <g transform="matrix(1,0,0,1,-52.3678,14.566)">
+                    <g transform="matrix(41.6667,0,0,41.6667,384.972,95.0245)">
+                    </g>
+                    <text x="265.953px" y="95.024px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:41.667px;fill:rgb(125,59,101)">F. use</text>
+                </g>
+            </g>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,57.4765,27.0745)">
+            <g>
+                <g transform="matrix(1.68946,0,0,1,-200.15,0)">
+                    <ellipse cx="274.936" cy="94.789" rx="75.058" ry="41.023" style="fill:rgb(221,243,214);"/>
+                </g>
+                <g transform="matrix(1,0,0,1,-98.5942,10.8022)">
+                    <g transform="matrix(41.6667,0,0,41.6667,460.045,95.0245)">
+                    </g>
+                    <text x="265.953px" y="95.024px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:41.667px;fill:rgb(91,83,12);stroke:rgb(117,147,107);stroke-width:1px;stroke-linecap:butt;stroke-miterlimit:2">Upstream</text>
+                </g>
+            </g>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,737.008,9.10658)">
+            <g transform="matrix(41.6667,0,0,41.6667,1138.08,86.5356)">
+            </g>
+            <text x="768.614px" y="86.536px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:500;font-size:41.667px;fill:rgb(113,113,113)">Emissions sources</text>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,-47.6899,0)">
+            <path d="M1488.62,140.937L1529.09,100.473" style="fill:none;stroke:rgb(1,4,0);stroke-width:2.29px;"/>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,-47.6899,90)">
+            <g transform="matrix(1,-0,-0,1,141.23,-90)">
+                <path d="M1440.16,925.89L1455.31,933.467L1440.16,941.044L1440.16,925.89Z" style="fill:rgb(1,4,0);"/>
+                <path d="M1087.91,933.467L1443.19,933.467" style="fill:none;stroke:rgb(1,4,0);stroke-width:2.29px;"/>
+            </g>
+        </g>
+        <g transform="matrix(0.538794,0,0,1,845.985,31.4766)">
+            <g transform="matrix(1.89419,-0,-0,1,-1391.14,-31.4766)">
+                <path d="M1762.94,552.577L1787.94,565.077L1762.94,577.577L1762.94,552.577Z" style="fill:rgb(255,140,111);"/>
+                <path d="M1663.47,565.077L1767.94,565.077" style="fill:none;stroke:rgb(255,140,111);stroke-width:8.33px;"/>
+            </g>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,193.374,32.4766)">
+            <g transform="matrix(1,-0,-0,1,-94.9735,-32.4766)">
+                <path d="M2065.53,553.577L2090.53,566.077L2065.53,578.577L2065.53,553.577Z" style="fill:rgb(255,140,111);"/>
+                <path d="M1854.75,566.077L2070.53,566.077" style="fill:none;stroke:rgb(255,140,111);stroke-width:8.33px;"/>
+            </g>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,193.374,51.4766)">
+            <g transform="matrix(1,-0,-0,1,-94.9735,-51.4766)">
+                <path d="M1425.93,552.577L1450.93,565.077L1425.93,577.577L1425.93,552.577Z" style="fill:rgb(255,140,111);"/>
+                <path d="M1854.75,565.077L2031.83,565.077L2032.34,625.102L1397.72,625.102L1397.44,565.077L1430.93,565.077" style="fill:none;stroke:rgb(255,140,111);stroke-width:8.33px;"/>
+            </g>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,193.374,51.4766)">
+            <g transform="matrix(1,-0,-0,1,-94.9735,-51.4766)">
+                <path d="M735.928,552.577L760.928,565.077L735.928,577.577L735.928,552.577Z" style="fill:rgb(255,140,111);"/>
+                <path d="M1854.75,565.077L2031.83,565.077L2032.34,625.102L707.717,625.102L707.443,565.077L740.928,565.077" style="fill:none;stroke:rgb(255,140,111);stroke-width:8.33px;"/>
+            </g>
+        </g>
+        <g transform="matrix(-0.562447,0,0,1,2712.25,31.4766)">
+            <g transform="matrix(-1.81453,0,0,1,4650.76,-31.4766)">
+                <path d="M1488.31,577.577L1463.31,565.077L1488.31,552.577L1488.31,577.577Z" style="fill:rgb(255,140,111);"/>
+                <path d="M1593.25,565.077L1483.31,565.077" style="fill:none;stroke:rgb(255,140,111);stroke-width:8.33px;"/>
+            </g>
+        </g>
+        <g transform="matrix(-1.02058,0,0,1,3234.67,28.4766)">
+            <g transform="matrix(-1,0,0,1,3074.96,-28.4766)">
+                <path d="M1104.41,574.577L1079.41,562.077L1104.41,549.577L1104.41,574.577Z" style="fill:rgb(255,140,111);"/>
+                <path d="M1315.19,562.077L1099.41,562.077" style="fill:none;stroke:rgb(255,140,111);stroke-width:8.33px;"/>
+            </g>
+        </g>
+        <g transform="matrix(-1.02058,0,0,1,2918.3,28.4766)">
+            <g transform="matrix(-1,0,0,1,2764.96,-28.4766)">
+                <path d="M794.408,574.577L769.408,562.077L794.408,549.577L794.408,574.577Z" style="fill:rgb(255,140,111);"/>
+                <path d="M1005.19,562.077L789.408,562.077" style="fill:none;stroke:rgb(255,140,111);stroke-width:8.33px;"/>
+            </g>
+        </g>
+        <g transform="matrix(-1.47007,0,0,1,3454.16,4.47664)">
+            <g transform="matrix(-0.694236,0,0,1,2284.05,-4.47664)">
+                <path d="M440.562,550.577L415.562,538.077L440.562,525.577L440.562,550.577Z" style="fill:rgb(255,140,111);"/>
+                <path d="M755.189,538.077L435.562,538.077" style="fill:none;stroke:rgb(255,140,111);stroke-width:8.33px;"/>
+            </g>
+        </g>
+        <g transform="matrix(-3.05065,0,0,1,7119.05,543.18)">
+            <g transform="matrix(-0.334544,0,0,1,2302,-543.18)">
+                <path d="M941.03,1089.28L916.03,1076.78L941.03,1064.28L941.03,1089.28Z" style="fill:rgb(255,140,111);"/>
+                <path d="M1620.81,1076.78L936.03,1076.78" style="fill:none;stroke:rgb(255,140,111);stroke-width:8.33px;"/>
+            </g>
+        </g>
+        <g transform="matrix(-1.02058,0,0,1,3234.67,58.4766)">
+            <g transform="matrix(-1,0,0,1,3074.96,-58.4766)">
+                <path d="M1104.41,604.577L1079.41,592.077L1104.41,579.577L1104.41,604.577Z" style="fill:rgb(255,140,111);"/>
+                <path d="M1145.72,592.077L1099.41,592.077" style="fill:none;stroke:rgb(255,140,111);stroke-width:8.33px;"/>
+            </g>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,-47.6899,-52.0652)">
+            <g transform="matrix(54.1667,0,0,54.1667,1784.6,638.608)">
+            </g>
+            <text x="1754.48px" y="638.608px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:700;font-size:54.167px;fill:rgb(255,143,111)">1</text>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,-331.469,-55.0652)">
+            <g transform="matrix(54.1667,0,0,54.1667,1784.6,638.608)">
+            </g>
+            <text x="1754.48px" y="638.608px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:700;font-size:54.167px;fill:rgb(255,143,111)">3</text>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,-647.847,-55.0652)">
+            <g transform="matrix(54.1667,0,0,54.1667,1784.6,638.608)">
+            </g>
+            <text x="1754.48px" y="638.608px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:700;font-size:54.167px;fill:rgb(255,143,111)">5</text>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,-1109.32,-48.0652)">
+            <g transform="matrix(54.1667,0,0,54.1667,1784.6,638.608)">
+            </g>
+            <text x="1754.48px" y="638.608px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:700;font-size:54.167px;fill:rgb(255,143,111)">6</text>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,-19.7882,457.164)">
+            <g transform="matrix(54.1667,0,0,54.1667,1784.6,638.608)">
+            </g>
+            <text x="1754.48px" y="638.608px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:700;font-size:54.167px;fill:rgb(255,143,111)">7</text>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,-512.651,-25.283)">
+            <g transform="matrix(54.1667,0,0,54.1667,1784.6,638.608)">
+            </g>
+            <text x="1754.48px" y="638.608px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:700;font-size:54.167px;fill:rgb(255,143,111)">4</text>
+        </g>
+        <g transform="matrix(1.02058,0,0,1,299.119,-84.8473)">
+            <g transform="matrix(54.1667,0,0,54.1667,1784.6,638.608)">
+            </g>
+            <text x="1754.48px" y="638.608px" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:700;font-size:54.167px;fill:rgb(255,143,111)">2</text>
+        </g>
+    </g>
+</svg>
+  <text x="0.000" y="2.117" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:bold;font-size:2.822px">a</text>
+  <svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" width="183.000" height="75.224" version="1.1" id="p1_svg205" viewBox="9.500 20.000 958.500 394.000" x="0.000" y="60.462" overflow="visible">
+  <defs id="p1_defs205"/>
+  <g class="sankey" transform="translate(0,0)" id="p1_g205">
+    <g class="groups" id="p1_g1"/>
+    <g class="links" id="p1_g97">
+      <g class="link" id="p1_g2">
+        <path d="M409.7142857142857,204.61968835000033 A44.916366047870106 44.916366047870106 0.6157950502700605 0 0 435.65832531001274,196.36920219613535 L501.16211997188645,150.02003377877298 A41.764667703045994 41.764667703045994 0.6157950502700605 0 1 525.2857142857142,142.34846898126654 L525.2857142857142,142.84846898126654 A41.264667703045994 41.264667703045994 0.6157950502700605 0 0 501.4509238297951,150.42819101766145 L435.9471291679214,196.7773594350238 A45.416366047870106 45.416366047870106 0.6157950502700605 0 1 409.7142857142857,205.11968835000033 Z" style="fill: rgb(249, 158, 154);" id="p1_path1"/>
+        <title id="p1_title1">Primary chemicals → Other demand: Inorganic chemicals (1396.600598564554)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="204.86968835000033" id="p1_text1" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g3">
+        <path d="M269.57142857142856,100.41385311196235 A50.99786628045334 50.99786628045334 1.336381332595426 0 1 319.1745230681577,139.56624002231183 L364.94320217228153,331.22316192976376 A45.00186708256426 45.00186708256426 1.336381332595426 0 0 408.7142857142857,365.7722644748637 L408.7142857142857,366.2722644748637 A45.50186708256426 45.50186708256426 1.336381332595426 0 1 364.4568769775768,331.33929893934925 L318.688197873453,139.68237703189732 A50.49786628045334 50.49786628045334 1.336381332595426 0 0 269.57142857142856,100.91385311196235 Z" style="fill: rgb(194, 154, 59);" id="p1_path2"/>
+        <title id="p1_title2">Dehydration → : Fossil feedstocks (2747.558372881369)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="100.66385311196235" id="p1_text2" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g4">
+        <path d="M269.57142857142856,157.22664249259273 A46.44399913644162 46.44399913644162 1.2265366750214581 0 1 313.2903529024679,187.9957983723173 L366.34185151962515,335.96247438343687 A45.013579982995005 45.013579982995005 1.2265366750214581 0 0 408.7142857142857,365.7839773752944 L408.7142857142857,366.2839773752944 A45.513579982995005 45.513579982995005 1.2265366750214581 0 1 365.87118873063275,336.1312243139787 L312.8196901134755,188.16454830285912 A45.94399913644162 45.94399913644162 1.2265366750214581 0 0 269.57142857142856,157.72664249259273 Z" style="fill: rgb(194, 154, 59);" id="p1_path3"/>
+        <title id="p1_title3">MTX → : Fossil feedstocks (131360.7805554992)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="157.47664249259273" id="p1_text3" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g5">
+        <path d="M269.57142857142856,100.40161468015994 A51.01010471225575 51.01010471225575 0.7659962877107283 0 1 304.9344570324523,114.64914330177538 L378.03710432245833,184.96878005190064 A44.250911281501544 44.250911281501544 0.7659962877107283 0 0 408.7142857142857,197.32841210073042 L408.7142857142857,197.82841210073042 A44.750911281501544 44.750911281501544 0.7659962877107283 0 1 377.69047664289855,185.32912606861652 L304.5878293528925,115.00948931849123 A50.51010471225575 50.51010471225575 0.7659962877107283 0 0 269.57142857142856,100.90161468015994 Z" style="fill: rgb(156, 89, 211);" id="p1_path4"/>
+        <title id="p1_title4">Dehydration → Primary chemicals: Ethylene (137377.91864406844)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="100.65161468015994" id="p1_text4" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g6">
+        <path d="M83,100.4108534963245 A0 0 0 0 0 83,100.4108534963245 L157.57142857142856,100.4108534963245 A0 0 0 0 0 157.57142857142856,100.4108534963245 L157.57142857142856,100.9108534963245 A0 0 0 0 0 157.57142857142856,100.9108534963245 L83,100.9108534963245 A0 0 0 0 0 83,100.9108534963245 Z" style="fill: rgb(27, 143, 142);" id="p1_path5"/>
+        <title id="p1_title5">Biomass → Ethanol: Ethyl alcohol (243158.91600000113)</title>
+        <text class="label" dy="0.35em" x="87" y="100.6608534963245" id="p1_text5" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g7">
+        <path d="M158.57142857142856,100.4108534963245 A0 0 0 0 0 158.57142857142856,100.4108534963245 L268.57142857142856,100.4108534963245 A0 0 0 0 0 268.57142857142856,100.4108534963245 L268.57142857142856,100.9108534963245 A0 0 0 0 0 268.57142857142856,100.9108534963245 L158.57142857142856,100.9108534963245 A0 0 0 0 0 158.57142857142856,100.9108534963245 Z" style="fill: rgb(27, 143, 142);" id="p1_path6"/>
+        <title id="p1_title6">Ethanol → Dehydration: Ethyl alcohol (243158.91600000113)</title>
+        <text class="label" dy="0.35em" x="162.57142857142856" y="100.6608534963245" id="p1_text6" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g8">
+        <path d="M158.57142857142856,334.52490968974695 A4.776770172752678 4.776770172752678 1.6045480834986368 0 1 153.79737894349861,329.58694574117845 L152.79737894349861,320.4164506249126 A4.776770172752678 4.776770172752678 1.6045480834986368 0 1 157.57142857142856,315.4616140019233 L157.57142857142856,314.9616140019233 A5.276770172752678 5.276770172752678 1.6045480834986368 0 0 152.2976637117337,320.4164506249126 L153.2976637117337,329.58694574117845 A5.276770172752678 5.276770172752678 1.6045480834986368 0 0 158.57142857142856,335.02490968974695 Z" style="fill: rgb(194, 154, 59);" id="p1_path7"/>
+        <title id="p1_title7"> → Paraffins: Fossil feedstocks (306508.48796283145)</title>
+        <text class="label" dy="0.35em" x="162.57142857142856" y="334.77490968974695" id="p1_text7" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g9">
+        <path d="M269.57142857142856,159.21322358757476 A5.276770172752678 5.276770172752678 1.5768473918740917 0 1 274.84810213898083,164.5219236451957 L273.84810213898083,329.71923514620215 A5.276770172752678 5.276770172752678 1.5768473918740917 0 1 268.57142857142856,335.02490968974695 L268.57142857142856,334.52490968974695 A4.776770172752678 4.776770172752678 1.5768473918740917 0 0 273.3481112928,329.716209632126 L274.3481112928,164.51889813111958 A4.776770172752678 4.776770172752678 1.5768473918740917 0 0 269.57142857142856,159.71322358757476 Z" style="fill: rgb(194, 154, 59);" id="p1_path8"/>
+        <title id="p1_title8">MTX → : Fossil feedstocks (306508.48796283145)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="159.46322358757476" id="p1_text8" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g10">
+        <path d="M157.57142857142856,334.52490968974695 A0 0 0 0 0 157.57142857142856,334.52490968974695 L269.57142857142856,334.52490968974695 A0 0 0 0 0 269.57142857142856,334.52490968974695 L269.57142857142856,335.02490968974695 A0 0 0 0 0 269.57142857142856,335.02490968974695 L157.57142857142856,335.02490968974695 A0 0 0 0 0 157.57142857142856,335.02490968974695 Z" style="fill: rgb(194, 154, 59);" id="p1_path9"/>
+        <title id="p1_title9"> → : Fossil feedstocks (306508.48796283145)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="334.77490968974695" id="p1_text9" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g11">
+        <path d="M158.57142857142856,67.47241389155732 A3621.5185109340214 3621.5185109340214 0.005584095865627026 0 1 178.7942300169187,67.52887706924929 L248.3569013365747,67.91732573212708 A3620.0367574260595 3620.0367574260595 0.005584095865627026 0 0 268.57142857142856,67.97376580776631 L268.57142857142856,68.47376580776631 A3620.5367574260595 3620.5367574260595 0.005584095865627026 0 1 248.3541093031522,68.41731793661567 L178.7914379834962,68.02886927373788 A3621.0185109340214 3621.0185109340214 0.005584095865627026 0 0 158.57142857142856,67.97241389155732 Z" style="fill: rgb(90, 205, 115);" id="p1_path10"/>
+        <title id="p1_title10"> → : _ (312784.1057326762)</title>
+        <text class="label" dy="0.35em" x="162.57142857142856" y="67.72241389155732" id="p1_text10" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g12">
+        <path d="M269.57142857142856,67.97376580776631 A9585.08402533254 9585.08402533254 0.0026677679629831808 0 0 295.1421783255765,67.93965737404562 L383.13689725798247,67.70490732506094 A9587.572513882546 9587.572513882546 0.0026677679629831808 0 1 408.7142857142857,67.67079003607654 L408.7142857142857,68.17079003607654 A9587.072513882546 9587.072513882546 0.0026677679629831808 0 0 383.1382311403818,68.20490554581552 L295.1435122079758,68.4396555948002 A9585.58402533254 9585.58402533254 0.0026677679629831808 0 1 269.57142857142856,68.47376580776631 Z" style="fill: rgb(90, 205, 115);" id="p1_path11"/>
+        <title id="p1_title11"> → : _ (312784.1057326762)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="68.22376580776631" id="p1_text11" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g13">
+        <path d="M409.7142857142857,67.67079003607654 A37.49238951831176 37.49238951831176 1.20484136660889 0 1 444.7240215392736,91.7468585513199 L475.5848991007345,172.27796469487 A53.22526087051757 53.22526087051757 1.20484136660889 0 0 525.2857142857142,206.4570352722309 L525.2857142857142,206.9570352722309 A53.72526087051757 53.72526087051757 1.20484136660889 0 1 475.1180078692768,172.45688528616117 L444.25713030781594,91.92577914261103 A36.99238951831176 36.99238951831176 1.20484136660889 0 0 409.7142857142857,68.17079003607654 Z" style="fill: rgb(90, 205, 115);" id="p1_path12"/>
+        <title id="p1_title12"> → Organic chemicals: _ (312784.1057326762)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="67.92079003607654" id="p1_text12" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g14">
+        <path d="M158.57142857142856,52.020513401624804 A33.310761602733145 33.310761602733145 0.9331780842420458 0 1 185.33715370061145,65.50193318817185 L242.20746137033495,142.26570261683622 A32.810761602733145 32.810761602733145 0.9331780842420458 0 0 268.57142857142856,155.54476407925776 L268.57142857142856,156.04476407925776 A33.310761602733145 33.310761602733145 0.9331780842420458 0 1 241.80570344224566,142.56334429271072 L184.93539577252216,65.79957486404635 A32.810761602733145 32.810761602733145 0.9331780842420458 0 0 158.57142857142856,52.520513401624804 Z" style="fill: rgb(170, 170, 170);" id="p1_path13"/>
+        <title id="p1_title13"> → MTX: Other (437869.26851833065)</title>
+        <text class="label" dy="0.35em" x="162.57142857142856" y="52.270513401624804" id="p1_text13" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g15">
+        <path d="M158.57142857142856,126.67381739439638 A40.26078976301249 40.26078976301249 0.5851544865684426 0 0 180.80859702716626,119.97549970083423 L246.05809602916108,76.74375866705728 A40.76078976301249 40.76078976301249 0.5851544865684426 0 1 268.57142857142856,69.96225435777062 L268.57142857142856,70.46225435777062 A40.26078976301249 40.26078976301249 0.5851544865684426 0 0 246.33426011569085,77.16057205133276 L181.08476111369603,120.39231308510972 A40.76078976301249 40.76078976301249 0.5851544865684426 0 1 158.57142857142856,127.17381739439638 Z" style="fill: rgb(88, 177, 176);" id="p1_path14"/>
+        <title id="p1_title14">Methanol → : Syngas / methyl alcohol (598813.348380783)</title>
+        <text class="label" dy="0.35em" x="162.57142857142856" y="126.92381739439638" id="p1_text14" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g16">
+        <path d="M269.57142857142856,69.96225435777062 A9587.072513882546 9587.072513882546 0.0026677679629831808 0 0 295.1474831453325,69.92813884803164 L383.14220207773855,69.69338879904696 A9585.58402533254 9585.58402533254 0.0026677679629831808 0 1 408.7142857142857,69.65927858608084 L408.7142857142857,70.15927858608084 A9585.08402533254 9585.08402533254 0.0026677679629831808 0 0 383.14353596013785,70.19338701980153 L295.1488170277318,70.42813706878621 A9587.572513882546 9587.572513882546 0.0026677679629831808 0 1 269.57142857142856,70.46225435777062 Z" style="fill: rgb(88, 177, 176);" id="p1_path15"/>
+        <title id="p1_title15"> → : Syngas / methyl alcohol (598813.348380783)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="70.21225435777062" id="p1_text15" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g17">
+        <path d="M409.7142857142857,69.65927858608084 A35.50390096830744 35.50390096830744 1.20484136660889 0 1 442.8672058035718,92.45842164560479 L473.72808336503266,172.9895277891549 A55.21374942052189 55.21374942052189 1.20484136660889 0 0 525.2857142857142,208.44552382223523 L525.2857142857142,208.94552382223523 A55.71374942052189 55.71374942052189 1.20484136660889 0 1 473.261192133575,173.16844838044605 L442.4003145721141,92.63734223689592 A35.00390096830744 35.00390096830744 1.20484136660889 0 0 409.7142857142857,70.15927858608084 Z" style="fill: rgb(88, 177, 176);" id="p1_path16"/>
+        <title id="p1_title16"> → Organic chemicals: Syngas / methyl alcohol (598813.348380783)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="69.90927858608084" id="p1_text16" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g18">
+        <path d="M269.57142857142856,156.74477938304452 A76.22429607772636 76.22429607772636 0.3591808738818114 0 1 296.3648401455626,161.60902775364033 L381.82724479140916,193.6974225258673 A76.49066123172568 76.49066123172568 0.3591808738818114 0 0 408.7142857142857,198.57866897100095 L408.7142857142857,199.07866897100095 A76.99066123172568 76.99066123172568 0.3591808738818114 0 1 381.65149104258603,194.16551505921365 L296.18908639673947,162.07712028698668 A75.72429607772636 75.72429607772636 0.3591808738818114 0 0 269.57142857142856,157.24477938304452 Z" style="fill: rgb(234, 112, 152);" id="p1_path17"/>
+        <title id="p1_title17">MTX → Primary chemicals: Organic chemicals (1007099.3175921604)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="156.99477938304452" id="p1_text17" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g19">
+        <path d="M83,100.54425093711654 A36.02846939106391 36.02846939106391 0.414478452290455 0 1 97.50911853746348,103.5949083035985 L143.26366633334013,123.72535713700098 A35.52846939106391 35.52846939106391 0.414478452290455 0 0 157.57142857142856,126.73367774288718 L157.57142857142856,127.23367774288718 A36.02846939106391 36.02846939106391 0.414478452290455 0 1 143.06231003396508,124.18302037640522 L97.30776223808843,104.05257154300274 A35.52846939106391 35.52846939106391 0.414478452290455 0 0 83,101.04425093711654 Z" style="fill: rgb(88, 177, 176);" id="p1_path18"/>
+        <title id="p1_title18">Biomass → Methanol: Syngas / methyl alcohol (1284192.0000000002)</title>
+        <text class="label" dy="0.35em" x="87" y="100.79425093711654" id="p1_text18" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g20">
+        <path d="M269.57142857142856,157.02395404175104 A75.94512141901987 75.94512141901987 0.3591808738818114 0 1 296.26670815987444,161.8703869001204 L381.729112805721,193.95878167234738 A76.76983589043218 76.76983589043218 0.3591808738818114 0 0 408.7142857142857,198.85784362970747 L408.7142857142857,199.35784362970747 A77.26983589043218 77.26983589043218 0.3591808738818114 0 1 381.5533590568979,194.42687420569374 L296.0909544110513,162.33847943346674 A75.44512141901987 75.44512141901987 0.3591808738818114 0 0 269.57142857142856,157.52395404175104 Z" style="fill: rgb(166, 137, 241);" id="p1_path19"/>
+        <title id="p1_title19">MTX → Primary chemicals: Propylene (2189346.342591653)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="157.27395404175104" id="p1_text19" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g21">
+        <path d="M269.57142857142856,155.69923957033873 A77.26983589043218 77.26983589043218 0.3591808738818114 0 1 296.7323552288164,160.63020899435247 L382.19475987466296,192.71860376657946 A75.44512141901987 75.44512141901987 0.3591808738818114 0 0 408.7142857142857,197.53312915829517 L408.7142857142857,198.03312915829517 A75.94512141901987 75.94512141901987 0.3591808738818114 0 1 382.01900612583984,193.1866962999258 L296.5566014799933,161.09830152769882 A76.76983589043218 76.76983589043218 0.3591808738818114 0 0 269.57142857142856,156.19923957033873 Z" style="fill: rgb(203, 59, 115);" id="p1_path20"/>
+        <title id="p1_title20">MTX → Primary chemicals: BTX (2206555.994449255)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="155.94923957033873" id="p1_text20" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g22">
+        <path d="M158.57142857142856,69.65860262797635 A33.81372740121148 33.81372740121148 1.0875298534015987 0 1 188.51286891145253,87.75996829938335 L239.07392623062054,184.10900272740113 A33.31237548500249 33.31237548500249 1.0875298534015987 0 0 268.57142857142856,201.94198170905693 L268.57142857142856,202.44333362526592 A33.81372740121148 33.81372740121148 1.0875298534015987 0 1 238.62998823140458,184.34196795385893 L188.06893091223657,87.99293352584117 A33.31237548500249 33.31237548500249 1.0875298534015987 0 0 158.57142857142856,70.15995454418534 Z" style="fill: rgb(90, 205, 115);" id="p1_path21"/>
+        <title id="p1_title21"> → : _ (2870146.1733957566)</title>
+        <text class="label" dy="0.35em" x="162.57142857142856" y="69.90927858608084" id="p1_text21" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g23">
+        <path d="M83,67.69509561205254 A0 0 0 0 0 83,67.69509561205254 L157.57142857142856,67.69509561205254 A0 0 0 0 0 157.57142857142856,67.69509561205254 L157.57142857142856,68.25108408727107 A0 0 0 0 0 157.57142857142856,68.25108408727107 L83,68.25108408727107 A0 0 0 0 0 83,68.25108408727107 Z" style="fill: rgb(90, 205, 115);" id="p1_path22"/>
+        <title id="p1_title22">Hydrogen → : _ (3182930.2791284327)</title>
+        <text class="label" dy="0.35em" x="87" y="67.9730898496618" id="p1_text22" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g24">
+        <path d="M779.4285714285714,290.334362980738 A5.992395377867084 5.992395377867084 1.588155851462488 0 1 773.4370789414818,284.2379476921283 L772.4370789414818,252.2067689506365 A5.992395377867084 5.992395377867084 1.588155851462488 0 1 778.4285714285714,246.09838737978566 L778.4285714285714,245.40903191043554 A6.6817508472172085 6.6817508472172085 1.588155851462488 0 0 771.747827339226,252.2067689506365 L772.747827339226,284.2379476921283 A6.6817508472172085 6.6817508472172085 1.588155851462488 0 0 779.4285714285714,291.02371845008815 Z" style="fill: rgb(165, 202, 251);" id="p1_path23"/>
+        <title id="p1_title23"> → Stock in use: Other polymers (3946431.4356783223)</title>
+        <text class="label" dy="0.35em" x="783.4285714285714" y="290.67904071541307" id="p1_text23" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g25">
+        <path d="M880,254.3199569989688 A6.6817508472172085 6.6817508472172085 1.613614564547188 0 1 886.6756266170238,261.28772122763996 L885.6756266170238,284.08546218921174 A6.6817508472172085 6.6817508472172085 1.613614564547188 0 1 879,291.02371845008815 L879,290.334362980738 A5.992395377867084 5.992395377867084 1.613614564547188 0 0 884.9869029838011,284.055954221417 L885.9869029838011,261.2582132598452 A5.992395377867084 5.992395377867084 1.613614564547188 0 0 880,255.0093124683189 Z" style="fill: rgb(165, 202, 251);" id="p1_path24"/>
+        <title id="p1_title24">Mech. recycling → : Other polymers (3946431.4356783223)</title>
+        <text class="label" dy="0.35em" x="884" y="254.66463473364385" id="p1_text24" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g26">
+        <path d="M778.4285714285714,290.334362980738 A0 0 0 0 0 778.4285714285714,290.334362980738 L880,290.334362980738 A0 0 0 0 0 880,290.334362980738 L880,291.02371845008815 A0 0 0 0 0 880,291.02371845008815 L778.4285714285714,291.02371845008815 A0 0 0 0 0 778.4285714285714,291.02371845008815 Z" style="fill: rgb(165, 202, 251);" id="p1_path25"/>
+        <title id="p1_title25"> → : Other polymers (3946431.4356783223)</title>
+        <text class="label" dy="0.35em" x="884" y="290.67904071541307" id="p1_text25" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g27">
+        <path d="M269.57142857142856,156.14195816535207 A76.82711729541883 76.82711729541883 0.3591808738818114 0 1 296.5767363233218,161.04467553175112 L382.0391409691684,193.1330703039781 A75.88784001403322 75.88784001403322 0.3591808738818114 0 0 408.7142857142857,197.9758477533085 L408.7142857142857,198.74070983195642 A76.65270209268117 76.65270209268117 0.3591808738818114 0 1 381.77028621385824,193.84912276008785 L296.3078815680117,161.7607279878609 A76.06225521677088 76.06225521677088 0.3591808738818114 0 0 269.57142857142856,156.906820244 Z" style="fill: rgb(156, 89, 211);" id="p1_path26"/>
+        <title id="p1_title26">MTX → Primary chemicals: Ethylene (4378692.685183306)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="156.52438920467603" id="p1_text26" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g28">
+        <path d="M269.57142857142856,184.39736238657719 A44.15156374257472 44.15156374257472 1.1645460741313918 0 1 310.1294548597346,211.1016603115026 L365.3344511760549,339.4315496617425 A47.223390905224335 47.223390905224335 1.1645460741313918 0 0 408.7142857142857,367.99378829752374 L408.7142857142857,369.58218475589587 A48.81178736359651 48.81178736359651 1.1645460741313918 0 1 363.8753358049545,340.0592324182268 L308.67033948863417,211.72934306798692 A42.56316728420255 42.56316728420255 1.1645460741313918 0 0 269.57142857142856,185.98575884494937 Z" style="fill: rgb(170, 170, 170);" id="p1_path27"/>
+        <title id="p1_title27">Ammonia → : Other (9093273.34640512)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="185.19156061576328" id="p1_text27" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g29">
+        <path d="M83,125.18696744804902 A22.236368848852727 22.236368848852727 0.8040478841763657 0 0 99.01397451943467,118.37812982337876 L140.18274206256294,75.64442312384026 A24.145239305766978 24.145239305766978 0.8040478841763657 0 1 157.57142857142856,68.25108408727108 L157.57142857142856,70.15995454418534 A22.236368848852727 22.236368848852727 0.8040478841763657 0 0 141.55745405199386,76.9687921688556 L100.38868650886562,119.7024988683941 A24.145239305766978 24.145239305766978 0.8040478841763657 0 1 83,127.09583790496328 Z" style="fill: rgb(194, 154, 59);" id="p1_path28"/>
+        <title id="p1_title28">Natural gas → : Fossil feedstocks (10927927.191040989)</title>
+        <text class="label" dy="0.35em" x="87" y="126.14140267650615" id="p1_text28" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g30">
+        <path d="M158.57142857142856,67.74973217106209 A3621.2411926545165 3621.2411926545165 0.005584095865627026 0 1 178.7926814531086,67.80619102507845 L248.3553527727646,68.19463968795624 A3620.3140757055644 3620.3140757055644 0.005584095865627026 0 0 268.57142857142856,68.25108408727108 L268.57142857142856,70.15995454418534 A3622.2229461624784 3622.2229461624784 0.005584095865627026 0 1 248.34469351253472,70.10348038362766 L178.7820221928787,69.71503172074986 A3619.3323221976025 3619.3323221976025 0.005584095865627026 0 0 158.57142857142856,69.65860262797635 Z" style="fill: rgb(194, 154, 59);" id="p1_path29"/>
+        <title id="p1_title29"> → : Fossil feedstocks (10927927.191040989)</title>
+        <text class="label" dy="0.35em" x="162.57142857142856" y="68.70416739951922" id="p1_text29" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g31">
+        <path d="M269.57142857142856,68.25108408727108 A9585.361343612045 9585.361343612045 0.0026677679629831808 0 0 295.1429181455205,68.21697466671584 L383.1376370779265,67.98222461773115 A9587.295195603041 9587.295195603041 0.0026677679629831808 0 1 408.7142857142857,67.94810831558131 L408.7142857142857,69.85697877249557 A9585.386325146126 9585.386325146126 0.0026677679629831808 0 0 383.1427294953365,69.89108828194738 L295.1480105629305,70.12583833093207 A9587.27021406896 9587.27021406896 0.0026677679629831808 0 1 269.57142857142856,70.15995454418534 Z" style="fill: rgb(194, 154, 59);" id="p1_path30"/>
+        <title id="p1_title30"> → : Fossil feedstocks (10927927.191040989)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="69.20551931572821" id="p1_text30" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g32">
+        <path d="M409.7142857142857,67.94810831558131 A37.215071238806985 37.215071238806985 1.20484136660889 0 1 444.4650665932262,91.84609445240959 L475.3259441546871,172.3772005959597 A53.50257915002235 53.50257915002235 1.20484136660889 0 0 525.2857142857142,206.7343535517357 L525.2857142857142,208.64322400864995 A55.41144960693661 55.41144960693661 1.20484136660889 0 1 473.54347439804354,173.0602730576583 L442.68259683658266,92.52916691410816 A35.30620078189273 35.30620078189273 1.20484136660889 0 0 409.7142857142857,69.85697877249557 Z" style="fill: rgb(194, 154, 59);" id="p1_path31"/>
+        <title id="p1_title31"> → Organic chemicals: Fossil feedstocks (10927927.191040989)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="68.90254354403844" id="p1_text31" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g33">
+        <path d="M269.57142857142856,157.48811542377246 A46.1825262052619 46.1825262052619 1.226536675021458 0 1 313.0442217443977,188.08404545026755 L366.095720361555,336.0507214613871 A45.27505291417472 45.27505291417472 1.226536675021458 0 0 408.7142857142857,366.04545030647415 L408.7142857142857,367.99378829752374 A47.223390905224335 47.223390905224335 1.226536675021458 0 1 364.2616999760204,336.7082852627104 L311.2102013588631,188.74160925159075 A44.23418821421229 44.23418821421229 1.226536675021458 0 0 269.57142857142856,159.43645341482204 Z" style="fill: rgb(170, 170, 170);" id="p1_path32"/>
+        <title id="p1_title32">MTX → : Other (11153871.45974654)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="158.46228441929725" id="p1_text32" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g34">
+        <path d="M680.8571428571429,245.40903191043554 A30.363348545467254 30.363348545467254 1.0255209340638651 0 1 706.8173349213517,260.02432143636275 L754.1512222064714,338.05278218461376 A28.39507559757019 28.39507559757019 1.0255209340638651 0 0 778.4285714285714,351.720650547276 L778.4285714285714,353.68892349517307 A30.363348545467254 30.363348545467254 1.0255209340638651 0 1 752.4683793643626,339.07363396924586 L705.1344920792429,261.04517322099485 A28.39507559757019 28.39507559757019 1.0255209340638651 0 0 680.8571428571429,247.3773048583326 Z" style="fill: rgb(170, 170, 170);" id="p1_path33"/>
+        <title id="p1_title33">Polymerisation → Other outputs: Other (11267995.36804865)</title>
+        <text class="label" dy="0.35em" x="684.8571428571429" y="246.39316838438407" id="p1_text33" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g35">
+        <path d="M779.4285714285714,291.0237184500881 A5.344677734675062 5.344677734675062 1.588155851462488 0 1 774.0846989912659,285.58626431034423 L773.0846989912659,253.55508556885255 A5.344677734675062 5.344677734675062 1.588155851462488 0 1 778.4285714285714,248.08317813551986 L778.4285714285714,246.09838737978566 A7.329468490409231 7.329468490409231 1.588155851462488 0 0 771.1002072894419,253.55508556885255 L772.1002072894419,285.58626431034423 A7.329468490409231 7.329468490409231 1.588155851462488 0 0 779.4285714285714,293.00850920582224 Z" style="fill: rgb(82, 115, 221);" id="p1_path34"/>
+        <title id="p1_title34"> → Stock in use: Polyethylenes (11362556.73586996)</title>
+        <text class="label" dy="0.35em" x="783.4285714285714" y="292.01611382795517" id="p1_text34" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g36">
+        <path d="M880,255.00931246831888 A7.329468490409231 7.329468490409231 1.6136145645471882 0 1 887.3227505876833,262.6525199943696 L886.3227505876833,285.45026095594136 A7.329468490409231 7.329468490409231 1.6136145645471882 0 1 879,293.00850920582224 L879,291.0237184500881 A5.344677734675062 5.344677734675062 1.6136145645471882 0 0 884.3397790131415,285.36530167977156 L885.3397790131415,262.5675607181998 A5.344677734675062 5.344677734675062 1.6136145645471882 0 0 880,256.99410322405305 Z" style="fill: rgb(82, 115, 221);" id="p1_path35"/>
+        <title id="p1_title35">Mech. recycling → : Polyethylenes (11362556.73586996)</title>
+        <text class="label" dy="0.35em" x="884" y="256.001707846186" id="p1_text35" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g37">
+        <path d="M778.4285714285714,291.0237184500881 A0 0 0 0 0 778.4285714285714,291.0237184500881 L880,291.0237184500881 A0 0 0 0 0 880,291.0237184500881 L880,293.00850920582224 A0 0 0 0 0 880,293.00850920582224 L778.4285714285714,293.00850920582224 A0 0 0 0 0 778.4285714285714,293.00850920582224 Z" style="fill: rgb(82, 115, 221);" id="p1_path36"/>
+        <title id="p1_title36"> → : Polyethylenes (11362556.73586996)</title>
+        <text class="label" dy="0.35em" x="884" y="292.01611382795517" id="p1_text36" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g38">
+        <path d="M269.57142857142856,346.4711602483875 A6.912345390301725 6.912345390301725 1.5938029799260538 0 1 262.6609124736865,339.399798954249 L261.6609124736865,328.41086958521635 A6.912345390301725 6.912345390301725 1.5938029799260538 0 1 268.57142857142856,321.2883174256477 L268.57142857142856,319.06307495527943 A9.137587860670001 9.137587860670001 1.5938029799260538 0 0 259.43625889453597,328.41086958521635 L260.43625889453597,339.399798954249 A9.137587860670001 9.137587860670001 1.5938029799260538 0 0 269.57142857142856,348.69640271875573 Z" style="fill: rgb(234, 112, 152);" id="p1_path37"/>
+        <title id="p1_title37"> → : Organic chemicals (12739097.93643427)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="347.5837814835716" id="p1_text37" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g61">
+        <path d="M269.57142857142856,273.55731217264645 A70.2469943024886 70.2469943024886 0.8409612615073153 0 1 321.92541631876855,296.96735337733804 L372.33562292687355,353.31549655375096 A48.81178736359651 48.81178736359651 0.8409612615073153 0 0 408.7142857142857,369.5821847558959 L408.7142857142857,380.5578463375656 A59.78744894526615 59.78744894526615 0.8409612615073153 0 1 364.1556337661796,360.63348292202664 L313.7454271580746,304.2853397456137 A59.27133272081896 59.27133272081896 0.8409612615073153 0 0 269.57142857142856,284.5329737543161 Z" style="fill: rgb(194, 154, 59);" id="p1_path60"/>
+        <title id="p1_title60"> → : Fossil feedstocks (62833614.61410026)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="279.0451429634813" id="p1_text60" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g88">
+        <path d="M269.57142857142856,284.5329737543161 A59.27133272081896 59.27133272081896 0.8409612615073153 0 1 313.7454271580747,304.2853397456137 L364.1556337661797,360.6334829220267 A59.78744894526615 59.78744894526615 0.8409612615073153 0 0 408.7142857142857,380.5578463375656 L408.7142857142857,409.8064255296397 A89.03602813734024 89.03602813734024 0.8409612615073153 0 1 342.3571244939516,380.13487718663293 L291.9469178858466,323.78673401021996 A30.02275352874487 30.02275352874487 0.8409612615073153 0 0 269.57142857142856,313.7815529463902 Z" style="fill: rgb(170, 170, 170);" id="p1_path87"/>
+        <title id="p1_title87"> → : Other (167442658.40284818)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="299.15726335035316" id="p1_text87" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g39">
+        <path d="M409.7142857142857,271.28974382075285 A9.137587860670001 9.137587860670001 1.587706179720796 0 1 418.8505671908671,280.5818395845865 L417.8505671908671,339.44193368457655 A9.137587860670001 9.137587860670001 1.587706179720796 0 1 408.7142857142857,348.69640271875573 L408.7142857142857,346.4711602483875 A6.912345390301725 6.912345390301725 1.587706179720796 0 0 415.62564285931194,339.4043069549221 L416.62564285931194,280.544212854932 A6.912345390301725 6.912345390301725 1.587706179720796 0 0 409.7142857142857,273.5149862911211 Z" style="fill: rgb(234, 112, 152);" id="p1_path38"/>
+        <title id="p1_title38">Primary chemicals → : Organic chemicals (12739097.93643427)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="272.40236505593697" id="p1_text38" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g40">
+        <path d="M268.57142857142856,346.4711602483875 A0 0 0 0 0 268.57142857142856,346.4711602483875 L409.7142857142857,346.4711602483875 A0 0 0 0 0 409.7142857142857,346.4711602483875 L409.7142857142857,348.69640271875573 A0 0 0 0 0 409.7142857142857,348.69640271875573 L268.57142857142856,348.69640271875573 A0 0 0 0 0 268.57142857142856,348.69640271875573 Z" style="fill: rgb(234, 112, 152);" id="p1_path39"/>
+        <title id="p1_title39"> → : Organic chemicals (12739097.93643427)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="347.5837814835716" id="p1_text39" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g41">
+        <path d="M409.7142857142857,230.578193729447 A518.4670468075118 518.4670468075118 0.04133157444450908 0 1 431.13724437060955,231.02097907065252 L503.1313540372443,233.99830455444626 A536.1680389810812 536.1680389810812 0.04133157444450908 0 0 525.2857142857142,234.45620703744027 L525.2857142857142,236.95903180950847 A538.6708637531493 538.6708637531493 0.04133157444450908 0 1 503.02793779903556,236.49899184424342 L431.0338281324008,233.52166636044967 A515.9642220354436 515.9642220354436 0.04133157444450908 0 0 409.7142857142857,233.08101850151522 Z" style="fill: rgb(166, 137, 241);" id="p1_path40"/>
+        <title id="p1_title40">Primary chemicals → Organic chemicals: Propylene (14328204.819780264)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="231.8296061154811" id="p1_text40" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g42">
+        <path d="M409.7142857142857,224.9546484704307 A524.0905920665281 524.0905920665281 0.04133157444450908 0 1 431.36960817912484,225.40223647637958 L503.3637178457596,228.37956196017333 A530.5444937220649 530.5444937220649 0.04133157444450908 0 0 525.2857142857142,228.83266177842395 L525.2857142857142,231.47534038245763 A533.1871723260984 533.1871723260984 0.04133157444450908 0 1 503.2545228741124,231.01998364285666 L431.26041320747765,228.0426581590629 A521.4479134624945 521.4479134624945 0.04133157444450908 0 0 409.7142857142857,227.59732707446437 Z" style="fill: rgb(249, 158, 154);" id="p1_path41"/>
+        <title id="p1_title41">Primary chemicals → Organic chemicals: Inorganic chemicals (15128841.912554719)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="226.27598777244754" id="p1_text41" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g43">
+        <path d="M269.57142857142856,181.7544398268897 A169.48026825817902 169.48026825817902 0.15370402498938907 0 1 295.5187782827671,183.75248105240166 L383.17156620928915,197.3321759358453 A166.83734569849156 166.83734569849156 0.15370402498938907 0 0 408.7142857142857,199.29905914936944 L408.7142857142857,201.9419817090569 A169.48026825817902 169.48026825817902 0.15370402498938907 0 1 382.7669360029472,199.94394048354494 L295.1141480764251,186.3642456001013 A166.83734569849156 166.83734569849156 0.15370402498938907 0 0 269.57142857142856,184.39736238657716 Z" style="fill: rgb(249, 158, 154);" id="p1_path42"/>
+        <title id="p1_title42">Ammonia → Primary chemicals: Inorganic chemicals (15130238.513153283)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="183.07590110673343" id="p1_text42" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g44">
+        <path d="M409.7142857142857,227.59732707446437 A521.4479134624945 521.4479134624945 0.04133157444450908 0 1 431.26041320747765,228.0426581590629 L503.2545228741124,231.01998364285663 A533.1871723260984 533.1871723260984 0.04133157444450908 0 0 525.2857142857142,231.47534038245763 L525.2857142857142,234.45620703744024 A536.1680389810812 536.1680389810812 0.04133157444450908 0 1 503.1313540372443,233.99830455444624 L431.13724437060955,231.02097907065252 A518.4670468075118 518.4670468075118 0.04133157444450908 0 0 409.7142857142857,230.57819372944698 Z" style="fill: rgb(234, 112, 152);" id="p1_path43"/>
+        <title id="p1_title43">Primary chemicals → Organic chemicals: Organic chemicals (17064905.40196744)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="229.08776040195568" id="p1_text43" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g45">
+        <path d="M269.57142857142856,342.646469467784 A6.112621235184138 6.112621235184138 1.5938029799260538 0 1 263.4604249887074,336.3932296819284 L262.4604249887074,325.40430031289577 A6.112621235184138 6.112621235184138 1.5938029799260538 0 1 268.57142857142856,319.0630749552794 L268.57142857142856,315.23838417467596 A9.937312015787588 9.937312015787588 1.5938029799260538 0 0 258.63674637951505,325.40430031289577 L259.63674637951505,336.3932296819284 A9.937312015787588 9.937312015787588 1.5938029799260538 0 0 269.57142857142856,346.47116024838743 Z" style="fill: rgb(203, 59, 115);" id="p1_path44"/>
+        <title id="p1_title44"> → : BTX (21895641.072597794)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="344.5588148580857" id="p1_text44" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g46">
+        <path d="M409.7142857142857,267.46505304014937 A9.937312015787588 9.937312015787588 1.587706179720796 0 1 419.65017701089675,277.57039553247563 L418.65017701089675,336.4304896324657 A9.937312015787588 9.937312015787588 1.587706179720796 0 1 408.7142857142857,346.47116024838743 L408.7142857142857,342.646469467784 A6.112621235184138 6.112621235184138 1.587706179720796 0 0 414.82603303928227,336.3658177560612 L415.82603303928227,277.5057236560711 A6.112621235184138 6.112621235184138 1.587706179720796 0 0 409.7142857142857,271.2897438207528 Z" style="fill: rgb(203, 59, 115);" id="p1_path45"/>
+        <title id="p1_title45">Primary chemicals → : BTX (21895641.072597794)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="269.3773984304511" id="p1_text45" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g48">
+        <path d="M409.7142857142857,250.5436720718777 A83.20156187801277 83.20156187801277 0.3177383844006336 0 1 435.7080305083107,254.70837463397456 L499.8451706769213,275.8018804715192 A81.43085884892652 81.43085884892652 0.3177383844006336 0 0 525.2857142857142,279.8779494638189 L525.2857142857142,283.9606281240826 A85.51353750919021 85.51353750919021 0.3177383844006336 0 1 498.5696644871877,279.6801982773371 L434.43252431857707,258.58669243979244 A79.11888321774907 79.11888321774907 0.3177383844006336 0 0 409.7142857142857,254.6263507321414 Z" style="fill: rgb(234, 112, 152);" id="p1_path47"/>
+        <title id="p1_title47">Primary chemicals → : Organic chemicals (23372573.545876052)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="252.58501140200954" id="p1_text47" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g55">
+        <path d="M526.2857142857142,220.11598304885058 A55.578635974035706 55.578635974035706 0.9022313459940495 0 1 569.898936063098,241.24361522138403 L645.6209268500481,337.1038112448235 A43.62902140775815 43.62902140775815 0.9022313459940495 0 0 679.8571428571429,353.68892349517307 L679.8571428571429,359.4719875562257 A49.41208546881078 49.41208546881078 0.9022313459940495 0 1 641.0828871693814,340.6885045079818 L565.3608963824312,244.82830848454236 A49.79557191298308 49.79557191298308 0.9022313459940495 0 0 526.2857142857142,225.89904710990322 Z" style="fill: rgb(90, 205, 115);" id="p1_path54"/>
+        <title id="p1_title54">Organic chemicals → : _ (33106962.69167927)</title>
+        <text class="label" dy="0.35em" x="530.2857142857142" y="223.0075150793769" id="p1_text54" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g57">
+        <path d="M526.2857142857142,225.89904710990322 A49.79557191298308 49.79557191298308 0.9022313459940494 0 1 565.3608963824312,244.8283084845424 L641.0828871693814,340.6885045079818 A49.41208546881079 49.41208546881079 0.9022313459940494 0 0 679.8571428571429,359.4719875562257 L679.8571428571429,366.0220245056229 A55.96212241820798 55.96212241820798 0.9022313459940494 0 1 635.9429946708037,344.74861400669425 L560.2210038838535,248.88841798325484 A43.24553496358587 43.24553496358587 0.9022313459940494 0 0 526.2857142857142,232.44908405930045 Z" style="fill: rgb(170, 170, 170);" id="p1_path56"/>
+        <title id="p1_title56">Organic chemicals → : Other (37497739.36852131)</title>
+        <text class="label" dy="0.35em" x="530.2857142857142" y="229.17406558460183" id="p1_text56" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g49">
+        <path d="M526.2857142857142,279.8779494638189 A99.85291386552214 99.85291386552214 0.3358294020248396 0 0 559.1924769566498,274.2998963934955 L646.3668408373472,243.87157139767652 A101.62361689460845 101.62361689460845 0.3358294020248396 0 1 679.8571428571429,238.19460208058914 L679.8571428571429,242.27728074085283 A97.54093823434475 97.54093823434475 0.3358294020248396 0 0 647.712297194444,247.72618061705543 L560.5379333137465,278.15450561287435 A103.93559252578584 103.93559252578584 0.3358294020248396 0 1 526.2857142857142,283.9606281240826 Z" style="fill: rgb(234, 112, 152);" id="p1_path48"/>
+        <title id="p1_title48"> → Polymerisation: Organic chemicals (23372573.545876052)</title>
+        <text class="label" dy="0.35em" x="530.2857142857142" y="281.9192887939507" id="p1_text48" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g50">
+        <path d="M158.57142857142856,143.94525784844905 A55.80314229480809 55.80314229480809 0.4062616565137973 0 1 180.62360485741237,148.48737975713436 L248.20077645769527,177.55866413291412 A51.54803697371124 51.54803697371124 0.4062616565137973 0 0 268.57142857142856,181.7544398268897 L268.57142857142856,186.00954514798653 A55.80314229480809 55.80314229480809 0.4062616565137973 0 1 246.51925228544474,181.4674232393012 L178.94208068516184,152.39613886352146 A51.54803697371124 51.54803697371124 0.4062616565137973 0 0 158.57142857142856,148.20036316954588 Z" style="fill: rgb(88, 177, 176);" id="p1_path49"/>
+        <title id="p1_title49">Methanol → Ammonia: Syngas / methyl alcohol (24359684.006176785)</title>
+        <text class="label" dy="0.35em" x="162.57142857142856" y="146.07281050899746" id="p1_text49" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g51">
+        <path d="M779.4285714285714,232.20599870233696 A72.70671427559012 72.70671427559012 0.2679358749812035 0 1 798.6770579354228,234.80021717334267 L860.8842455780734,251.8784027125662 A68.42808031545525 68.42808031545525 0.2679358749812035 0 0 879,254.31995699896882 L879,258.5985909591037 A72.70671427559012 72.70671427559012 0.2679358749812035 0 1 859.7515134931487,256.004372488098 L797.544325850498,238.92618694887443 A68.42808031545525 68.42808031545525 0.2679358749812035 0 0 779.4285714285714,236.48463266247182 Z" style="fill: rgb(90, 205, 115);" id="p1_path50"/>
+        <title id="p1_title50">Stock in use → Mech. recycling: _ (24494381.074477255)</title>
+        <text class="label" dy="0.35em" x="783.4285714285714" y="234.3453156824044" id="p1_text50" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g52">
+        <path d="M409.7142857142857,24.153909640428935 A4501.525325051063 4501.525325051063 0.0047209465294550945 0 1 430.96566713518763,24.204073051278847 L504.05918461041335,24.549146202520895 A4496.261160807839 4496.261160807839 0.0047209465294550945 0 0 525.2857142857142,24.59925095138078 L525.2857142857142,29.863415194605352 A4501.525325051063 4501.525325051063 0.0047209465294550945 0 1 504.0343328648123,29.81325178375544 L430.9408153895866,29.468178632513393 A4496.261160807839 4496.261160807839 0.0047209465294550945 0 0 409.7142857142857,29.418073883653506 Z" style="fill: rgb(170, 170, 170);" id="p1_path51"/>
+        <title id="p1_title51"> → : Other (30136358.05576489)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="26.78599176204122" id="p1_text51" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g53">
+        <path d="M526.2857142857142,24.59925095138078 A48.70442423627417 48.70442423627417 0.9753517180072595 0 1 566.6080686284427,45.98648864792478 L643.8929859320431,160.06521400757612 A43.4402599930496 43.4402599930496 0.9753517180072595 0 0 679.8571428571429,179.14083558897386 L679.8571428571429,184.40499983219843 A48.70442423627417 48.70442423627417 0.9753517180072595 0 1 639.5347885144145,163.01776213565444 L562.249871210814,48.939036776003086 A43.4402599930496 43.4402599930496 0.9753517180072595 0 0 526.2857142857142,29.863415194605352 Z" style="fill: rgb(170, 170, 170);" id="p1_path52"/>
+        <title id="p1_title52"> → Polymerisation: Other (30136358.05576489)</title>
+        <text class="label" dy="0.35em" x="530.2857142857142" y="27.231333072993067" id="p1_text52" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g54">
+        <path d="M158.57142857142856,138.32257572918658 A109.09040598982776 109.09040598982776 0.19347363184482536 0 1 179.54611764843955,140.35795335907147 L248.67780623131645,153.9025359499921 A103.4677238705653 103.4677238705653 0.19347363184482536 0 0 268.57142857142856,155.83300718319018 L268.57142857142856,161.4556893024526 A109.09040598982776 109.09040598982776 0.19347363184482536 0 1 247.59673949441756,159.42031167256772 L178.46505091154066,145.87572908164708 A103.4677238705653 103.4677238705653 0.19347363184482536 0 0 158.57142857142856,143.94525784844902 Z" style="fill: rgb(88, 177, 176);" id="p1_path53"/>
+        <title id="p1_title53">Methanol → MTX: Syngas / methyl alcohol (32188806.000484012)</title>
+        <text class="label" dy="0.35em" x="162.57142857142856" y="141.1339167888178" id="p1_text53" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g56">
+        <path d="M680.8571428571429,353.68892349517307 A0 0 0 0 0 680.8571428571429,353.68892349517307 L778.4285714285714,353.68892349517307 A0 0 0 0 0 778.4285714285714,353.68892349517307 L778.4285714285714,359.4719875562257 A0 0 0 0 0 778.4285714285714,359.4719875562257 L680.8571428571429,359.4719875562257 A0 0 0 0 0 680.8571428571429,359.4719875562257 Z" style="fill: rgb(90, 205, 115);" id="p1_path55"/>
+        <title id="p1_title55"> → Other outputs: _ (33106962.69167927)</title>
+        <text class="label" dy="0.35em" x="684.8571428571429" y="356.5804555256994" id="p1_text55" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g58">
+        <path d="M409.7142857142857,218.38176801185995 A530.6634725250989 530.6634725250989 0.04133157444450908 0 1 431.6411983354983,218.83496944133202 L503.63530800213306,221.81229492512574 A523.9716132634941 523.9716132634941 0.04133157444450908 0 0 525.2857142857142,222.2597813198532 L525.2857142857142,228.83266177842395 A530.5444937220649 530.5444937220649 0.04133157444450908 0 1 503.3637178457596,228.3795619601733 L431.36960817912484,225.40223647637958 A524.0905920665281 524.0905920665281 0.04133157444450908 0 0 409.7142857142857,224.9546484704307 Z" style="fill: rgb(156, 89, 211);" id="p1_path57"/>
+        <title id="p1_title57">Primary chemicals → Organic chemicals: Ethylene (37628514.19618565)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="221.66820824114532" id="p1_text57" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g60">
+        <path d="M269.57142857142856,249.48534662436862 A0 0 0 0 0 269.57142857142856,249.48534662436862 L408.7142857142857,249.48534662436862 A0 0 0 0 0 408.7142857142857,249.48534662436862 L408.7142857142857,258.5982161318942 A0 0 0 0 0 408.7142857142857,258.5982161318942 L269.57142857142856,258.5982161318942 A0 0 0 0 0 269.57142857142856,258.5982161318942 Z" style="fill: rgb(234, 112, 152);" id="p1_path59"/>
+        <title id="p1_title59"> → Primary chemicals: Organic chemicals (52169477.56668561)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="254.04178137813142" id="p1_text59" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g62">
+        <path d="M409.7142857142857,366.02202450561265 A0 0 0 0 0 409.7142857142857,366.02202450561265 L525.2857142857142,366.02202450561265 A0 0 0 0 0 525.2857142857142,366.02202450561265 L525.2857142857142,377.02111188814376 A0 0 0 0 0 525.2857142857142,377.02111188814376 L409.7142857142857,377.02111188814376 A0 0 0 0 0 409.7142857142857,377.02111188814376 Z" style="fill: rgb(194, 154, 59);" id="p1_path61"/>
+        <title id="p1_title61"> → : Fossil feedstocks (62967722.95302864)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="371.5215681968782" id="p1_text61" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g63">
+        <path d="M526.2857142857142,366.02202450561265 A0 0 0 0 1 526.2857142857142,366.02202450561265 L679.8571428571429,366.02202450562294 A0 0 0 0 0 679.8571428571429,366.02202450562294 L679.8571428571429,377.02111188815405 A0 0 0 0 1 679.8571428571429,377.02111188815405 L526.2857142857142,377.02111188814376 A0 0 0 0 0 526.2857142857142,377.02111188814376 Z" style="fill: rgb(194, 154, 59);" id="p1_path62"/>
+        <title id="p1_title62"> → : Fossil feedstocks (62967722.95302864)</title>
+        <text class="label" dy="0.35em" x="530.2857142857142" y="371.5215681968782" id="p1_text62" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g64">
+        <path d="M680.8571428571429,359.4719875562257 A0 0 0 0 0 680.8571428571429,359.4719875562257 L778.4285714285714,359.4719875562257 A0 0 0 0 0 778.4285714285714,359.4719875562257 L778.4285714285714,370.47107493875683 A0 0 0 0 0 778.4285714285714,370.47107493875683 L680.8571428571429,370.47107493875683 A0 0 0 0 0 680.8571428571429,370.47107493875683 Z" style="fill: rgb(194, 154, 59);" id="p1_path63"/>
+        <title id="p1_title63"> → Other outputs: Fossil feedstocks (62967722.95302864)</title>
+        <text class="label" dy="0.35em" x="684.8571428571429" y="364.97153124749127" id="p1_text63" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g65">
+        <path d="M83,24.11566653649652 A0 0 0 0 0 83,24.11566653649652 L157.57142857142856,24.07742343256413 A0 0 0 0 1 157.57142857142856,24.07742343256413 L157.57142857142856,35.23131801949131 A0 0 0 0 0 157.57142857142856,35.23131801949131 L83,35.2695611234237 A0 0 0 0 1 83,35.2695611234237 Z" style="fill: rgb(90, 205, 115);" id="p1_path64"/>
+        <title id="p1_title64">Other inputs → : _ (63853965.312828824)</title>
+        <text class="label" dy="0.35em" x="87" y="29.69261382996011" id="p1_text64" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g66">
+        <path d="M158.57142857142856,24.07742343256413 A0 0 0 0 1 158.57142857142856,24.07742343256413 L268.57142857142856,24.153909640428935 A0 0 0 0 0 268.57142857142856,24.153909640428935 L268.57142857142856,35.307804227356115 A0 0 0 0 1 268.57142857142856,35.307804227356115 L158.57142857142856,35.23131801949131 A0 0 0 0 0 158.57142857142856,35.23131801949131 Z" style="fill: rgb(90, 205, 115);" id="p1_path65"/>
+        <title id="p1_title65"> → : _ (63853965.312828824)</title>
+        <text class="label" dy="0.35em" x="162.57142857142856" y="29.65437072602772" id="p1_text65" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g67">
+        <path d="M269.57142857142856,24.153909640428935 A0 0 0 0 0 269.57142857142856,24.153909640428935 L408.7142857142857,24.153909640428935 A0 0 0 0 0 408.7142857142857,24.153909640428935 L408.7142857142857,35.307804227356115 A0 0 0 0 0 408.7142857142857,35.307804227356115 L269.57142857142856,35.307804227356115 A0 0 0 0 0 269.57142857142856,35.307804227356115 Z" style="fill: rgb(90, 205, 115);" id="p1_path66"/>
+        <title id="p1_title66"> → : _ (63853965.312828824)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="29.730856933892525" id="p1_text66" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g68">
+        <path d="M409.7142857142857,29.418073883653506 A53.15649586698813 53.15649586698813 1.214935669065233 0 1 459.5403668616321,64.05499388197833 L496.64295877618594,163.87783910380423 A30.55725996910909 30.55725996910909 1.214935669065233 0 0 525.2857142857142,183.7890343708224 L525.2857142857142,194.94292895774961 A41.71115455603627 41.71115455603627 1.214935669065233 0 1 486.1878893113396,167.76382507155037 L449.08529739678573,67.94097984972447 A42.00260128006095 42.00260128006095 1.214935669065233 0 0 409.7142857142857,40.571968470580686 Z" style="fill: rgb(90, 205, 115);" id="p1_path67"/>
+        <title id="p1_title67"> → Organic chemicals: _ (63853965.312828824)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="34.995021177117096" id="p1_text67" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g69">
+        <path d="M158.57142857142856,126.97611720798167 A891.9299932769632 891.9299932769632 0.02252621341691019 0 0 178.66153479759782,126.74983062896914 L248.225751214453,125.18254713910898 A903.2764517981682 903.2764517981682 0.02252621341691019 0 1 268.57142857142856,124.9533819134515 L268.57142857142856,136.2998404346564 A891.9299932769632 891.9299932769632 0.02252621341691019 0 0 248.4813223452593,136.52612701366894 L178.9171059284041,138.0934105035291 A903.2764517981682 903.2764517981682 0.02252621341691019 0 1 158.57142857142856,138.32257572918658 Z" style="fill: rgb(88, 177, 176);" id="p1_path68"/>
+        <title id="p1_title68">Methanol → : Syngas / methyl alcohol (64956357.90620005)</title>
+        <text class="label" dy="0.35em" x="162.57142857142856" y="132.64934646858413" id="p1_text68" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g70">
+        <path d="M269.57142857142856,124.9533819134515 A0 0 0 0 0 269.57142857142856,124.9533819134515 L408.7142857142857,124.9533819134515 A0 0 0 0 0 408.7142857142857,124.9533819134515 L408.7142857142857,136.2998404346564 A0 0 0 0 0 408.7142857142857,136.2998404346564 L269.57142857142856,136.2998404346564 A0 0 0 0 0 269.57142857142856,136.2998404346564 Z" style="fill: rgb(88, 177, 176);" id="p1_path69"/>
+        <title id="p1_title69"> → : Syngas / methyl alcohol (64956357.90620005)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="130.62661117405395" id="p1_text69" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g72">
+        <path d="M409.7142857142857,40.571968470580686 A42.00260128006095 42.00260128006095 1.214935669065233 0 1 449.08529739678573,67.94097984972447 L486.1878893113396,167.76382507155037 A41.71115455603627 41.71115455603627 1.214935669065233 0 0 525.2857142857142,194.9429289577496 L525.2857142857142,206.67971699272613 A53.4479425910128 53.4479425910128 1.214935669065233 0 1 475.1864464302425,171.85288950145676 L438.08385451568864,72.03004427963086 A30.265813245084423 30.265813245084423 1.214935669065233 0 0 409.7142857142857,52.30875650555721 Z" style="fill: rgb(170, 170, 170);" id="p1_path71"/>
+        <title id="p1_title71"> → Organic chemicals: Other (67190921.5412337)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="46.44036248806895" id="p1_text71" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g73">
+        <path d="M680.8571428571429,232.82206886336888 A0 0 0 0 0 680.8571428571429,232.82206886336888 L778.4285714285714,232.82206886336888 A0 0 0 0 0 778.4285714285714,232.82206886336888 L778.4285714285714,245.40903191043554 A0 0 0 0 0 778.4285714285714,245.40903191043554 L680.8571428571429,245.40903191043554 A0 0 0 0 0 680.8571428571429,245.40903191043554 Z" style="fill: rgb(110, 147, 237);" id="p1_path72"/>
+        <title id="p1_title72">Polymerisation → Stock in use: Polypropylene (72058014.85189341)</title>
+        <text class="label" dy="0.35em" x="684.8571428571429" y="239.1155503869022" id="p1_text72" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g74">
+        <path d="M409.7142857142857,254.62635073214136 A79.11888321774907 79.11888321774907 0.31773838440063384 0 1 434.4325243185771,258.5866924397924 L498.5696644871877,279.6801982773371 A85.51353750919021 85.51353750919021 0.31773838440063384 0 0 525.2857142857142,283.9606281240826 L525.2857142857142,296.7993304320906 A98.3522398171982 98.3522398171982 0.31773838440063384 0 1 494.55861056286216,291.87625187552214 L430.42147039425157,270.7827460379774 A66.28018090974109 66.28018090974109 0.31773838440063384 0 0 409.7142857142857,267.46505304014937 Z" style="fill: rgb(166, 137, 241);" id="p1_path73"/>
+        <title id="p1_title73">Primary chemicals → : Propylene (73499175.14893128)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="261.04570188614537" id="p1_text73" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g75">
+        <path d="M526.2857142857142,283.9606281240826 A103.93559252578584 103.93559252578584 0.3358294020248396 0 0 560.5379333137465,278.1545056128744 L647.712297194444,247.72618061705543 A97.54093823434475 97.54093823434475 0.3358294020248396 0 1 679.8571428571429,242.27728074085283 L679.8571428571429,255.11598304886084 A84.70223592633677 84.70223592633677 0.3358294020248396 0 0 651.943321743426,259.84767838835256 L564.7689578627286,290.2760033841715 A116.77429483379382 116.77429483379382 0.3358294020248396 0 1 526.2857142857142,296.7993304320906 Z" style="fill: rgb(166, 137, 241);" id="p1_path74"/>
+        <title id="p1_title74"> → Polymerisation: Propylene (73499175.14893128)</title>
+        <text class="label" dy="0.35em" x="530.2857142857142" y="290.3799792780866" id="p1_text74" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g76">
+        <path d="M409.7142857142857,204.86981032782725 A544.1754302091316 544.1754302091316 0.04133157444450908 0 1 432.1995098282217,205.33455134661426 L504.1936194948565,208.311876830408 A510.45965557946136 510.45965557946136 0.04133157444450908 0 0 525.2857142857142,208.7478236358205 L525.2857142857142,222.25978131985323 A523.9716132634941 523.9716132634941 0.04133157444450908 0 1 503.63530800213306,221.81229492512577 L431.6411983354983,218.83496944133202 A530.6634725250989 530.6634725250989 0.04133157444450908 0 0 409.7142857142857,218.38176801185998 Z" style="fill: rgb(203, 59, 115);" id="p1_path75"/>
+        <title id="p1_title75">Primary chemicals → Organic chemicals: BTX (77353436.55442671)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="211.6257891698436" id="p1_text75" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g77">
+        <path d="M83,127.09583790496326 A0 0 0 0 0 83,127.09583790496326 L157.57142857142856,127.09583790496326 A0 0 0 0 0 157.57142857142856,127.09583790496326 L157.57142857142856,141.91653560416404 A0 0 0 0 0 157.57142857142856,141.91653560416404 L83,141.91653560416404 A0 0 0 0 0 83,141.91653560416404 Z" style="fill: rgb(88, 177, 176);" id="p1_path76"/>
+        <title id="p1_title76">Natural gas → Methanol: Syngas / methyl alcohol (84845728.94438702)</title>
+        <text class="label" dy="0.35em" x="87" y="134.50618675456366" id="p1_text76" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g78">
+        <path d="M83,161.2391531910011 A38.65686861916553 38.65686861916553 0.3109154238985261 0 0 94.82630731364802,159.3857076023443 L141.21102080282216,144.48057565514057 A53.47756631836632 53.47756631836632 0.3109154238985261 0 1 157.57142857142856,141.91653560416407 L157.57142857142856,156.73723330336483 A38.65686861916553 38.65686861916553 0.3109154238985261 0 0 145.74512125778054,158.59067889202163 L99.3604077686064,173.49581083922536 A53.47756631836632 53.47756631836632 0.3109154238985261 0 1 83,176.05985089020186 Z" style="fill: rgb(88, 177, 176);" id="p1_path77"/>
+        <title id="p1_title77">Coal → Methanol: Syngas / methyl alcohol (84845728.94438702)</title>
+        <text class="label" dy="0.35em" x="87" y="168.64950204060148" id="p1_text77" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g79">
+        <path d="M269.57142857142856,258.5982161318942 A0 0 0 0 0 269.57142857142856,258.5982161318942 L408.7142857142857,258.5982161318942 A0 0 0 0 0 408.7142857142857,258.5982161318942 L408.7142857142857,273.55731217264645 A0 0 0 0 0 408.7142857142857,273.55731217264645 L269.57142857142856,273.55731217264645 A0 0 0 0 0 269.57142857142856,273.55731217264645 Z" style="fill: rgb(166, 137, 241);" id="p1_path78"/>
+        <title id="p1_title78"> → Primary chemicals: Propylene (85638033.6261199)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="266.07776415227033" id="p1_text78" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g80">
+        <path d="M158.57142857142856,35.23131801949131 A0 0 0 0 1 158.57142857142856,35.23131801949131 L268.57142857142856,35.307804227356115 A0 0 0 0 0 268.57142857142856,35.307804227356115 L268.57142857142856,52.30875650555721 A0 0 0 0 1 268.57142857142856,52.30875650555721 L158.57142857142856,52.23227029769241 A0 0 0 0 0 158.57142857142856,52.23227029769241 Z" style="fill: rgb(170, 170, 170);" id="p1_path79"/>
+        <title id="p1_title79"> → : Other (97327279.5969986)</title>
+        <text class="label" dy="0.35em" x="162.57142857142856" y="43.73179415859186" id="p1_text79" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g81">
+        <path d="M269.57142857142856,35.307804227356115 A0 0 0 0 0 269.57142857142856,35.307804227356115 L408.7142857142857,35.307804227356115 A0 0 0 0 0 408.7142857142857,35.307804227356115 L408.7142857142857,52.30875650555721 A0 0 0 0 0 408.7142857142857,52.30875650555721 L269.57142857142856,52.30875650555721 A0 0 0 0 0 269.57142857142856,52.30875650555721 Z" style="fill: rgb(170, 170, 170);" id="p1_path80"/>
+        <title id="p1_title80"> → : Other (97327279.5969986)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="43.808280366456664" id="p1_text80" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g82">
+        <path d="M83,35.2695611234237 A0 0 0 0 0 83,35.2695611234237 L157.57142857142856,35.23131801949131 A0 0 0 0 1 157.57142857142856,35.23131801949131 L157.57142857142856,52.3087565055572 A0 0 0 0 0 157.57142857142856,52.3087565055572 L83,52.346999609489586 A0 0 0 0 1 83,52.346999609489586 Z" style="fill: rgb(170, 170, 170);" id="p1_path81"/>
+        <title id="p1_title81">Other inputs → : Other (97765148.86551693)</title>
+        <text class="label" dy="0.35em" x="87" y="43.80828036645664" id="p1_text81" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g83">
+        <path d="M680.8571428571429,215.61441914148975 A0 0 0 0 0 680.8571428571429,215.61441914148975 L778.4285714285714,215.61441914148975 A0 0 0 0 0 778.4285714285714,215.61441914148975 L778.4285714285714,232.82206886336888 A0 0 0 0 0 778.4285714285714,232.82206886336888 L680.8571428571429,232.82206886336888 A0 0 0 0 0 680.8571428571429,232.82206886336888 Z" style="fill: rgb(82, 115, 221);" id="p1_path82"/>
+        <title id="p1_title82">Polymerisation → Stock in use: Polyethylenes (98510583.89452507)</title>
+        <text class="label" dy="0.35em" x="684.8571428571429" y="224.21824400242932" id="p1_text82" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g84">
+        <path d="M409.7142857142857,233.0810185015152 A100.66421544837527 100.66421544837527 0.31773838440063273 0 1 441.16369444163905,238.11982434273224 L505.3008346102498,259.2133301802769 A63.96820527856401 63.96820527856401 0.31773838440063273 0 0 525.2857142857142,262.41529589345635 L525.2857142857142,279.8779494638188 A81.43085884892652 81.43085884892652 0.31773838440063273 0 1 499.8451706769214,275.8018804715192 L435.7080305083106,254.7083746339745 A83.20156187801277 83.20156187801277 0.31773838440063273 0 0 409.7142857142857,250.54367207187772 Z" style="fill: rgb(156, 89, 211);" id="p1_path83"/>
+        <title id="p1_title83">Primary chemicals → : Ethylene (99970433.34610404)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="241.81234528669646" id="p1_text83" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g85">
+        <path d="M526.2857142857142,262.41529589345635 A82.39026029515964 82.39026029515964 0.3358294020248389 0 0 553.4376183911944,257.8127537480854 L640.611982271892,227.38442875226647 A119.08627046497095 119.08627046497095 0.3358294020248389 0 1 679.8571428571429,220.73194851022663 L679.8571428571429,238.19460208058916 A101.62361689460845 101.62361689460845 0.3358294020248389 0 0 646.3668408373474,243.87157139767655 L559.1924769566498,274.29989639349543 A99.85291386552214 99.85291386552214 0.3358294020248389 0 1 526.2857142857142,279.8779494638188 Z" style="fill: rgb(156, 89, 211);" id="p1_path84"/>
+        <title id="p1_title84"> → Polymerisation: Ethylene (99970433.34610404)</title>
+        <text class="label" dy="0.35em" x="530.2857142857142" y="271.1466226786376" id="p1_text84" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g86">
+        <path d="M269.57142857142856,226.23867159918606 A0 0 0 0 0 269.57142857142856,226.23867159918606 L408.7142857142857,226.23867159918606 A0 0 0 0 0 408.7142857142857,226.23867159918606 L408.7142857142857,249.48534662436865 A0 0 0 0 0 408.7142857142857,249.48534662436865 L269.57142857142856,249.48534662436865 A0 0 0 0 0 269.57142857142856,249.48534662436865 Z" style="fill: rgb(156, 89, 211);" id="p1_path85"/>
+        <title id="p1_title85"> → Primary chemicals: Ethylene (133082876.93846232)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="237.86200911177735" id="p1_text85" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g87">
+        <path d="M269.57142857142856,201.94198170905693 A0 0 0 0 0 269.57142857142856,201.94198170905693 L408.7142857142857,201.94198170905693 A0 0 0 0 0 408.7142857142857,201.94198170905693 L408.7142857142857,226.23867159918606 A0 0 0 0 0 408.7142857142857,226.23867159918606 L269.57142857142856,226.23867159918606 A0 0 0 0 0 269.57142857142856,226.23867159918606 Z" style="fill: rgb(203, 59, 115);" id="p1_path86"/>
+        <title id="p1_title86"> → Primary chemicals: BTX (139094016.1187479)</title>
+        <text class="label" dy="0.35em" x="273.57142857142856" y="214.0903266541215" id="p1_text86" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g89">
+        <path d="M409.7142857142857,377.02111188814376 A0 0 0 0 0 409.7142857142857,377.02111188814376 L525.2857142857142,377.02111188814376 A0 0 0 0 0 525.2857142857142,377.02111188814376 L525.2857142857142,409.8064255296397 A0 0 0 0 0 525.2857142857142,409.8064255296397 L409.7142857142857,409.8064255296397 A0 0 0 0 0 409.7142857142857,409.8064255296397 Z" style="fill: rgb(170, 170, 170);" id="p1_path88"/>
+        <title id="p1_title88"> → : Other (187689803.20899984)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="393.4137687088917" id="p1_text88" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g90">
+        <path d="M526.2857142857142,377.02111188814376 A0 0 0 0 1 526.2857142857142,377.02111188814376 L679.8571428571429,377.02111188815405 A0 0 0 0 0 679.8571428571429,377.02111188815405 L679.8571428571429,409.80642552964997 A0 0 0 0 1 679.8571428571429,409.80642552964997 L526.2857142857142,409.8064255296397 A0 0 0 0 0 526.2857142857142,409.8064255296397 Z" style="fill: rgb(170, 170, 170);" id="p1_path89"/>
+        <title id="p1_title89"> → : Other (187689803.20899984)</title>
+        <text class="label" dy="0.35em" x="530.2857142857142" y="393.4137687088917" id="p1_text89" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g91">
+        <path d="M526.2857142857142,183.7890343708224 A5761.479755636556 5761.479755636556 0.0049139682383767536 0 1 554.5973288701533,183.85859569822054 L651.7240370262917,184.33587709885558 A5725.152806958527 5725.152806958527 0.0049139682383767536 0 0 679.8571428571429,184.40499983219843 L679.8571428571429,220.73194851022663 A5761.479755636556 5761.479755636556 0.0049139682383767536 0 1 651.5455282727038,220.66238718282847 L554.4188201165654,220.1851057821935 A5725.152806958527 5725.152806958527 0.0049139682383767536 0 0 526.2857142857142,220.1159830488506 Z" style="fill: rgb(234, 112, 152);" id="p1_path90"/>
+        <title id="p1_title90">Organic chemicals → Polymerisation: Organic chemicals (207965002.96196213)</title>
+        <text class="label" dy="0.35em" x="530.2857142857142" y="201.9525087098365" id="p1_text90" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g92">
+        <path d="M680.8571428571429,179.14083558897386 A0 0 0 0 0 680.8571428571429,179.14083558897386 L778.4285714285714,179.14083558897383 A0 0 0 0 1 778.4285714285714,179.14083558897383 L778.4285714285714,215.61441914148972 A0 0 0 0 0 778.4285714285714,215.61441914148972 L680.8571428571429,215.61441914148975 A0 0 0 0 1 680.8571428571429,215.61441914148975 Z" style="fill: rgb(165, 202, 251);" id="p1_path91"/>
+        <title id="p1_title91">Polymerisation → Stock in use: Other polymers (208804460.25790644)</title>
+        <text class="label" dy="0.35em" x="684.8571428571429" y="197.3776273652318" id="p1_text91" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g93">
+        <path d="M680.8571428571429,370.47107493875683 A0 0 0 0 0 680.8571428571429,370.47107493875683 L778.4285714285714,370.47107493875683 A0 0 0 0 0 778.4285714285714,370.47107493875683 L778.4285714285714,409.8064255296499 A0 0 0 0 0 778.4285714285714,409.8064255296499 L680.8571428571429,409.8064255296499 A0 0 0 0 0 680.8571428571429,409.8064255296499 Z" style="fill: rgb(170, 170, 170);" id="p1_path92"/>
+        <title id="p1_title92"> → Other outputs: Other (225187542.57752112)</title>
+        <text class="label" dy="0.35em" x="684.8571428571429" y="390.13875023420337" id="p1_text92" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g94">
+        <path d="M779.4285714285714,179.1408355889738 A0 0 0 0 0 779.4285714285714,179.1408355889738 L879,179.1408355889738 A0 0 0 0 0 879,179.1408355889738 L879,232.20599870233696 A0 0 0 0 0 879,232.20599870233696 L779.4285714285714,232.20599870233696 A0 0 0 0 0 779.4285714285714,232.20599870233696 Z" style="fill: rgb(90, 205, 115);" id="p1_path93"/>
+        <title id="p1_title93">Stock in use → Final treatment: _ (303788157.4326209)</title>
+        <text class="label" dy="0.35em" x="783.4285714285714" y="205.67341714565538" id="p1_text93" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g95">
+        <path d="M83,202.44333362526595 A0 0 0 0 0 83,202.44333362526595 L157.57142857142856,202.44333362526595 A0 0 0 0 0 157.57142857142856,202.44333362526595 L157.57142857142856,315.18484382917063 A0 0 0 0 0 157.57142857142856,315.18484382917063 L83,315.18484382917063 A0 0 0 0 0 83,315.18484382917063 Z" style="fill: rgb(194, 154, 59);" id="p1_path94"/>
+        <title id="p1_title94">Oil refining → Paraffins: Fossil feedstocks (645424109.55843)</title>
+        <text class="label" dy="0.35em" x="87" y="258.8140887272183" id="p1_text94" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g96">
+        <path d="M158.57142857142856,202.44333362526592 A0 0 0 0 0 158.57142857142856,202.44333362526592 L268.57142857142856,202.44333362526592 A0 0 0 0 0 268.57142857142856,202.44333362526592 L268.57142857142856,315.23838417467596 A0 0 0 0 0 268.57142857142856,315.23838417467596 L158.57142857142856,315.23838417467596 A0 0 0 0 0 158.57142857142856,315.23838417467596 Z" style="fill: rgb(194, 154, 59);" id="p1_path95"/>
+        <title id="p1_title95">Paraffins → : Fossil feedstocks (645730618.0463928)</title>
+        <text class="label" dy="0.35em" x="162.57142857142856" y="258.84085889997095" id="p1_text95" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g71">
+        <path d="M409.7142857142857,124.9533819134515 A1988.7251288643731 1988.7251288643731 0.010649784580635924 0 0 430.893379573392,124.84060445392784 L503.9857853717775,124.06215664749733 A2000.0715873855781 2000.0715873855781 0.010649784580635924 0 1 525.2857142857142,123.94873574824032 L525.2857142857142,135.29519426944523 A1988.7251288643731 1988.7251288643731 0.010649784580635924 0 0 504.10662042660795,135.4079717289689 L431.0142146282224,136.1864195353994 A2000.0715873855781 2000.0715873855781 0.010649784580635924 0 1 409.7142857142857,136.2998404346564 Z" style="fill: rgb(88, 177, 176);" id="p1_path70"/>
+        <title id="p1_title70"> → Other demand: Syngas / methyl alcohol (64956357.90620005)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="130.62661117405395" id="p1_text70" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g59">
+        <path d="M409.7142857142857,197.56641363817903 A37.86309133604879 37.86309133604879 0.6157950502700605 0 0 431.58429941468523,190.6115119331376 L497.08809407655895,144.26234351577523 A48.81794241486731 48.81794241486731 0.6157950502700605 0 1 525.2857142857142,135.29519426944523 L525.2857142857142,142.59834700343964 A41.5147896808729 41.5147896808729 0.6157950502700605 0 0 501.3064514455068,150.22401282595115 L435.8026567836331,196.5731812433135 A45.1662440700432 45.1662440700432 0.6157950502700605 0 1 409.7142857142857,204.86956637217344 Z" style="fill: rgb(203, 59, 115);" id="p1_path58"/>
+        <title id="p1_title58">Primary chemicals → Other demand: BTX (41809186.71199688)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="201.21799000517623" id="p1_text58" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="link" id="p1_g47">
+        <path d="M268.57142857142856,342.646469467784 A0 0 0 0 0 268.57142857142856,342.646469467784 L409.7142857142857,342.646469467784 A0 0 0 0 0 409.7142857142857,342.646469467784 L409.7142857142857,346.47116024838743 A0 0 0 0 0 409.7142857142857,346.47116024838743 L268.57142857142856,346.47116024838743 A0 0 0 0 0 268.57142857142856,346.47116024838743 Z" style="fill: rgb(203, 59, 115);" id="p1_path46"/>
+        <title id="p1_title46"> → : BTX (21895641.072597794)</title>
+        <text class="label" dy="0.35em" x="413.7142857142857" y="344.5588148580857" id="p1_text46" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif"/>
+      </g>
+      <g class="scale-bar" transform="translate(37.000668,400.96303)" id="p1_g173">
+        <rect class="scale-bar-bg" x="-10" y="-40" width="60" height="45" fill="#ffffff" opacity="0.8" rx="3" id="p1_rect171-2" ry="3"/>
+        <line class="scale-bar-line" x1="0" y1="0" x2="0" y2="-35" stroke="#333333" stroke-width="2" id="p1_line171"/>
+        <line class="scale-bar-tick" x1="-4" y1="0" x2="4" y2="0" stroke="#333333" stroke-width="2" id="p1_line172-2"/>
+        <line class="scale-bar-tick" x1="-4" y1="-35" x2="4" y2="-35" stroke="#333333" stroke-width="2" id="p1_line173"/>
+        <text class="scale-bar-label" x="15" y="-17.5" text-anchor="start" dominant-baseline="middle" font-size="12px" fill="#333333" id="p1_text173-7" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif">200 Mt</text>
+      </g>
+    </g>
+    <g class="nodes" id="p1_g203">
+      <g class="node" transform="translate(82,24.11566653649652)" id="p1_g98">
+        <title id="p1_title97">Other inputs</title>
+        <line x1="0" x2="0" y1="0" y2="28.231333072993067" style="display: inline;" id="p1_line97"/>
+        <rect class="node-body" width="1" height="28.231333072993067" id="p1_rect97"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,14.115666536496533) rotate(-90)" id="p1_text97"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,14.115666536496533)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text98">Other inputs</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="33.23133307299307" id="p1_rect98"/>
+      </g>
+      <g class="node" transform="translate(82,100.63961621760855)" id="p1_g100">
+        <title id="p1_title98">Biomass</title>
+        <line x1="0" x2="0" y1="0" y2="1" style="display: inline;" id="p1_line98"/>
+        <rect class="node-body" width="1" height="1" id="p1_rect99"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0.13339744079204507) rotate(0)" id="p1_text99"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,0.13339744079204507)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text100">Biomass</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="6" id="p1_rect100"/>
+      </g>
+      <g class="node" transform="translate(82,125.18696744804902)" id="p1_g102">
+        <title id="p1_title100">Natural gas</title>
+        <line x1="0" x2="0" y1="0" y2="16.72956815611505" style="display: inline;" id="p1_line100"/>
+        <rect class="node-body" width="1" height="16.72956815611505" id="p1_rect101"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,8.364784078057525) rotate(-90)" id="p1_text101"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,8.364784078057525)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text102">Natural gas</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="21.72956815611505" id="p1_rect102"/>
+      </g>
+      <g class="node" transform="translate(82,161.2391531910011)" id="p1_g104">
+        <title id="p1_title102">Coal</title>
+        <line x1="0" x2="0" y1="0" y2="14.820697699200792" style="display: inline;" id="p1_line102"/>
+        <rect class="node-body" width="1" height="14.820697699200792" id="p1_rect103"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,7.410348849600396) rotate(-90)" id="p1_text103"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,7.410348849600396)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text104">Coal</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="19.820697699200792" id="p1_rect104"/>
+      </g>
+      <g class="node" transform="translate(82,67.69509561205254)" id="p1_g106">
+        <title id="p1_title104">Hydrogen</title>
+        <line x1="0" x2="0" y1="0" y2="1" style="display: inline;" id="p1_line104"/>
+        <rect class="node-body" width="1" height="1" id="p1_rect105"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0.27799423760927056) rotate(0)" id="p1_text105"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,0.27799423760927056)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text106">Hydrogen</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="6" id="p1_rect106"/>
+      </g>
+      <g class="node" transform="translate(82,202.44333362526595)" id="p1_g108">
+        <title id="p1_title106">Oil refining</title>
+        <line x1="0" x2="0" y1="0" y2="112.74151020390468" style="display: inline;" id="p1_line106"/>
+        <rect class="node-body" width="1" height="112.74151020390468" id="p1_rect107"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,56.37075510195234) rotate(-90)" id="p1_text107"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,56.37075510195234)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text108">Oil refining</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="117.74151020390468" id="p1_rect108"/>
+      </g>
+      <g class="node" transform="translate(82,332.5985909590934)" id="p1_g110">
+        <title id="p1_title108">→</title>
+        <line x1="0" x2="0" y1="0" y2="0" style="display: none;" id="p1_line108"/>
+        <rect class="node-body" width="1" height="0" id="p1_rect109"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0) rotate(0)" id="p1_text109"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,0)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text110">→</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="5" id="p1_rect110"/>
+      </g>
+      <g class="node" transform="translate(157.57142857142856,24.07742343256413)" id="p1_g112">
+        <title id="p1_title110"/>
+        <line x1="0" x2="0" y1="0" y2="28.231333072993067" style="display: none;" id="p1_line110"/>
+        <rect class="node-body" width="1" height="28.231333072993067" id="p1_rect111"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,14.115666536496533) rotate(-90)" id="p1_text111"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,14.115666536496533)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text112"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="33.23133307299307" id="p1_rect112"/>
+      </g>
+      <g class="node" transform="translate(157.57142857142856,67.69509561205254)" id="p1_g114">
+        <title id="p1_title112"/>
+        <line x1="0" x2="0" y1="0" y2="2.464858932132799" style="display: none;" id="p1_line112"/>
+        <rect class="node-body" width="1" height="2.464858932132799" id="p1_rect113"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,1.2324294660663995) rotate(-90)" id="p1_text113"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,1.2324294660663995)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text114"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="7.464858932132799" id="p1_rect114"/>
+      </g>
+      <g class="node" transform="translate(157.57142857142856,100.63961621760855)" id="p1_g116">
+        <title id="p1_title114">Ethanol</title>
+        <line x1="0" x2="0" y1="0" y2="1" style="display: inline;" id="p1_line114"/>
+        <rect class="node-body" width="1" height="1" id="p1_rect115"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0.02123727871595804) rotate(0)" id="p1_text115"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(-3,-10)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text116">Ethanol</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="6" id="p1_rect116"/>
+      </g>
+      <g class="node" transform="translate(157.57142857142856,126.8715175808111)" id="p1_g118">
+        <title id="p1_title116">Methanol</title>
+        <line x1="0" x2="0" y1="0" y2="29.86571572255376" style="display: inline;" id="p1_line116"/>
+        <rect class="node-body" width="1" height="29.86571572255376" id="p1_rect117"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,14.93285786127688) rotate(-90)" id="p1_text117"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(-3,-10)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text118">Methanol</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="34.86571572255376" id="p1_rect118"/>
+      </g>
+      <g class="node" transform="translate(157.57142857142856,202.44333362526595)" id="p1_g120">
+        <title id="p1_title118">Paraffins</title>
+        <line x1="0" x2="0" y1="0" y2="112.79505054941006" style="display: inline;" id="p1_line118"/>
+        <rect class="node-body" width="1" height="112.79505054941006" id="p1_rect119"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,56.39752527470503) rotate(-90)" id="p1_text119"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(-3,-10)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text120">Paraffins</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="117.79505054941006" id="p1_rect120"/>
+      </g>
+      <g class="node" transform="translate(268.57142857142856,332.5985909590935)" id="p1_g122">
+        <title id="p1_title120">→</title>
+        <line x1="0" x2="0" y1="0" y2="0" style="display: none;" id="p1_line120"/>
+        <rect class="node-body" width="1" height="0" id="p1_rect121"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0) rotate(0)" id="p1_text121"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,0)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text122">→</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="5" id="p1_rect122"/>
+      </g>
+      <g class="node" transform="translate(157.57142857142856,334.7481395169943)" id="p1_g124">
+        <title id="p1_title122"/>
+        <line x1="0" x2="0" y1="0" y2="1" style="display: none;" id="p1_line122"/>
+        <rect class="node-body" width="1" height="1" id="p1_rect123"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0.026770172752691224) rotate(0)" id="p1_text123"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,0.026770172752691224)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text124"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="6" id="p1_rect124"/>
+      </g>
+      <g class="node" transform="translate(268.57142857142856,24.153909640428935)" id="p1_g126">
+        <title id="p1_title124"/>
+        <line x1="0" x2="0" y1="0" y2="28.154846865128277" style="display: none;" id="p1_line124"/>
+        <rect class="node-body" width="1" height="28.154846865128277" id="p1_rect125"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,14.077423432564139) rotate(-90)" id="p1_text125"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,14.077423432564139)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text126"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="33.15484686512828" id="p1_rect126"/>
+      </g>
+      <g class="node" transform="translate(268.57142857142856,68.19644752826153)" id="p1_g128">
+        <title id="p1_title126"/>
+        <line x1="0" x2="0" y1="0" y2="2.0681066430943815" style="display: none;" id="p1_line126"/>
+        <rect class="node-body" width="1" height="2.0681066430943815" id="p1_rect127"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,1.0340533215471908) rotate(-90)" id="p1_text127"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,1.0340533215471908)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text128"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="7.0681066430943815" id="p1_rect128"/>
+      </g>
+      <g class="node" transform="translate(268.57142857142856,100.63961621760855)" id="p1_g130">
+        <title id="p1_title128">Dehydration</title>
+        <line x1="0" x2="0" y1="0" y2="1" style="display: inline;" id="p1_line128"/>
+        <rect class="node-body" width="1" height="1" id="p1_rect129"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0.02123727871595804) rotate(0)" id="p1_text129"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(-3,-10)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text130">Dehydration</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="6" id="p1_rect130"/>
+      </g>
+      <g class="node" transform="translate(268.57142857142856,155.75652097532537)" id="p1_g132">
+        <title id="p1_title130">MTX</title>
+        <line x1="0" x2="0" y1="0" y2="5.699168327127239" style="display: inline;" id="p1_line130"/>
+        <rect class="node-body" width="1" height="5.699168327127239" id="p1_rect131"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,2.8495841635636197) rotate(-90)" id="p1_text131"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(-3,-10)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text132">MTX</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="10.69916832712724" id="p1_rect132"/>
+      </g>
+      <g class="node" transform="translate(354.1428571428571,142.7544398268897)" id="p1_g134">
+        <title id="p1_title132">→</title>
+        <line x1="0" x2="0" y1="0" y2="0" style="display: none;" id="p1_line132"/>
+        <rect class="node-body" width="1" height="0" id="p1_rect133"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0) rotate(0)" id="p1_text133"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,0)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text134">→</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="5" id="p1_rect134"/>
+      </g>
+      <g class="node" transform="translate(268.57142857142856,181.7544398268897)" id="p1_g136">
+        <title id="p1_title134">Ammonia</title>
+        <line x1="0" x2="0" y1="0" y2="4.255105321096863" style="display: inline;" id="p1_line134"/>
+        <rect class="node-body" width="1" height="4.255105321096863" id="p1_rect135"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,2.1275526605484316) rotate(-90)" id="p1_text135"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(-3,-10)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text136">Ammonia</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="9.255105321096863" id="p1_rect136"/>
+      </g>
+      <g class="node" transform="translate(268.57142857142856,201.94198170905693)" id="p1_g138">
+        <title id="p1_title136"/>
+        <line x1="0" x2="0" y1="0" y2="119.3463357165908" style="display: none;" id="p1_line136"/>
+        <rect class="node-body" width="1" height="119.3463357165908" id="p1_rect137"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,59.6731678582954) rotate(-90)" id="p1_text137"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,59.6731678582954)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text138"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="124.3463357165908" id="p1_rect138"/>
+      </g>
+      <g class="node" transform="translate(268.57142857142856,124.9533819134515)" id="p1_g140">
+        <title id="p1_title138"/>
+        <line x1="0" x2="0" y1="0" y2="11.346458521204909" style="display: none;" id="p1_line138"/>
+        <rect class="node-body" width="1" height="11.346458521204909" id="p1_rect139"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,5.673229260602454) rotate(-90)" id="p1_text139"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,5.673229260602454)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text140"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="16.34645852120491" id="p1_rect140"/>
+      </g>
+      <g class="node" transform="translate(354.1428571428571,332.5985909590935)" id="p1_g142">
+        <title id="p1_title140">→</title>
+        <line x1="0" x2="0" y1="0" y2="0" style="display: none;" id="p1_line140"/>
+        <rect class="node-body" width="1" height="0" id="p1_rect141"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0) rotate(0)" id="p1_text141"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,0)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text142">→</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="5" id="p1_rect142"/>
+      </g>
+      <g class="node" transform="translate(268.57142857142856,342.646469467784)" id="p1_g144">
+        <title id="p1_title142"/>
+        <line x1="0" x2="0" y1="0" y2="6.049933250971719" style="display: none;" id="p1_line142"/>
+        <rect class="node-body" width="1" height="6.049933250971719" id="p1_rect143"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,3.0249666254858596) rotate(-90)" id="p1_text143"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,3.0249666254858596)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text144"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="11.04993325097172" id="p1_rect144"/>
+      </g>
+      <g class="node" transform="translate(268.57142857142856,334.7481395169943)" id="p1_g146">
+        <title id="p1_title144"/>
+        <line x1="0" x2="0" y1="0" y2="1" style="display: none;" id="p1_line144"/>
+        <rect class="node-body" width="1" height="1" id="p1_rect145"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0.026770172752691224) rotate(0)" id="p1_text145"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,0.026770172752691224)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text146"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="6" id="p1_rect146"/>
+      </g>
+      <g class="node" transform="translate(408.7142857142857,24.153909640428935)" id="p1_g148">
+        <title id="p1_title146"/>
+        <line x1="0" x2="0" y1="0" y2="28.154846865128277" style="display: none;" id="p1_line146"/>
+        <rect class="node-body" width="1" height="28.154846865128277" id="p1_rect147"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,14.077423432564139) rotate(-90)" id="p1_text147"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,14.077423432564139)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text148"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="33.15484686512828" id="p1_rect148"/>
+      </g>
+      <g class="node" transform="translate(408.7142857142857,67.89347175657176)" id="p1_g150">
+        <title id="p1_title148"/>
+        <line x1="0" x2="0" y1="0" y2="2.0681066430943815" style="display: none;" id="p1_line148"/>
+        <rect class="node-body" width="1" height="2.0681066430943815" id="p1_rect149"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,1.0340533215471908) rotate(-90)" id="p1_text149"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,1.0340533215471908)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text150"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="7.0681066430943815" id="p1_rect150"/>
+      </g>
+      <g class="node" transform="translate(408.7142857142857,197.56641363817903)" id="p1_g152">
+        <title id="p1_title150">Primary chemicals</title>
+        <line x1="0" x2="0" y1="0" y2="75.99089853446736" style="display: inline;" id="p1_line150"/>
+        <rect class="node-body" width="1" height="75.99089853446736" id="p1_rect151"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,37.99544926723368) rotate(-90)" id="p1_text151"/>
+        <rect style="opacity:0.445876;fill:#feffff;stroke-width:0.999998" id="p1_rect207" width="67.046913" height="36.016933" x="-10.31158" y="-37.983681"/>
+        <text class="node-title" dy="4.1999998" text-anchor="start" style="line-height:1.3;display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text152" x="-3" y="-19.419813"><tspan id="p1_tspan206" x="-3" y="-19.419813" style="line-height:1.3">Primary</tspan><tspan id="p1_tspan207" x="-3" y="-3.8198137" style="line-height:1.3">chemicals</tspan></text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="80.99089853446736" id="p1_rect152"/>
+      </g>
+      <g class="node" transform="translate(439.7142857142857,321.2521324378886)" id="p1_g154">
+        <title id="p1_title152">→</title>
+        <line x1="0" x2="0" y1="0" y2="0" style="display: none;" id="p1_line152"/>
+        <rect class="node-body" width="1" height="0" id="p1_rect153"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0) rotate(0)" id="p1_text153"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,0)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text154">→</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="5" id="p1_rect154"/>
+      </g>
+      <g class="node" transform="translate(408.7142857142857,124.9533819134515)" id="p1_g156">
+        <title id="p1_title154"/>
+        <line x1="0" x2="0" y1="0" y2="11.346458521204909" style="display: none;" id="p1_line154"/>
+        <rect class="node-body" width="1" height="11.346458521204909" id="p1_rect155"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,5.673229260602454) rotate(-90)" id="p1_text155"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,5.673229260602454)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text156"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="16.34645852120491" id="p1_rect156"/>
+      </g>
+      <g class="node" transform="translate(408.7142857142857,342.646469467784)" id="p1_g158">
+        <title id="p1_title156"/>
+        <line x1="0" x2="0" y1="0" y2="6.049933250971719" style="display: none;" id="p1_line156"/>
+        <rect class="node-body" width="1" height="6.049933250971719" id="p1_rect157"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,3.0249666254858596) rotate(-90)" id="p1_text157"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,3.0249666254858596)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text158"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="11.04993325097172" id="p1_rect158"/>
+      </g>
+      <g class="node" transform="translate(439.7142857142857,373.77490968974695)" id="p1_g160">
+        <title id="p1_title158"/>
+        <line x1="0" x2="0" y1="0" y2="0" style="display: none;" id="p1_line158"/>
+        <rect class="node-body" width="1" height="0" id="p1_rect159"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0) rotate(0)" id="p1_text159"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,0)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text160"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="5" id="p1_rect160"/>
+      </g>
+      <g class="node" transform="translate(408.7142857142857,366.02202450561265)" id="p1_g162">
+        <title id="p1_title160"/>
+        <line x1="0" x2="0" y1="0" y2="43.784401024027034" style="display: none;" id="p1_line160"/>
+        <rect class="node-body" width="1" height="43.784401024027034" id="p1_rect161"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,21.892200512013517) rotate(-90)" id="p1_text161"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,21.892200512013517)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text162"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="48.784401024027034" id="p1_rect162"/>
+      </g>
+      <g class="node" transform="translate(525.2857142857142,24.59925095138078)" id="p1_g164">
+        <title id="p1_title162"/>
+        <line x1="0" x2="0" y1="0" y2="5.26416424322457" style="display: none;" id="p1_line162"/>
+        <rect class="node-body" width="1" height="5.26416424322457" id="p1_rect163"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,2.632082121612285) rotate(-90)" id="p1_text163"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,2.632082121612285)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text164"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="10.26416424322457" id="p1_rect164"/>
+      </g>
+      <g class="node" transform="translate(525.2857142857142,262.41529589345635)" id="p1_g166">
+        <title id="p1_title164"/>
+        <line x1="0" x2="0" y1="0" y2="34.38403453863418" style="display: none;" id="p1_line164"/>
+        <rect class="node-body" width="1" height="34.38403453863418" id="p1_rect165"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,17.19201726931709) rotate(-90)" id="p1_text165"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,17.19201726931709)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text166"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="39.38403453863418" id="p1_rect166"/>
+      </g>
+      <g class="node" transform="translate(525.2857142857142,183.7890343708224)" id="p1_g168">
+        <title id="p1_title166">Organic chemicals</title>
+        <line x1="0" x2="0" y1="0" y2="53.16999743868607" style="display: inline;" id="p1_line166"/>
+        <rect class="node-body" width="1" height="53.16999743868607" id="p1_rect167"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,26.584998719343034) rotate(-90)" id="p1_text167"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(-3,-10)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text168">Organic chemicals</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="58.16999743868607" id="p1_rect168"/>
+      </g>
+      <g class="node" transform="translate(525.2857142857142,123.94873574824032)" id="p1_g170">
+        <title id="p1_title168">Other demand</title>
+        <line x1="0" x2="0" y1="0" y2="18.649855210853133" style="display: inline;" id="p1_line168"/>
+        <rect class="node-body" width="1" height="18.649855210853133" id="p1_rect169"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,9.324927605426566) rotate(-90)" id="p1_text169"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,9.324927605426566)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text170">Other demand</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="23.649855210853133" id="p1_rect170"/>
+      </g>
+      <g class="node" transform="translate(525.2857142857142,373.77490968974695)" id="p1_g172">
+        <title id="p1_title170"/>
+        <line x1="0" x2="0" y1="0" y2="0" style="display: none;" id="p1_line170"/>
+        <rect class="node-body" width="1" height="0" id="p1_rect171"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0) rotate(0)" id="p1_text171"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,0)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text172"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="5" id="p1_rect172"/>
+      </g>
+      <g class="node" transform="translate(525.2857142857142,366.02202450561265)" id="p1_g174">
+        <title id="p1_title172"/>
+        <line x1="0" x2="0" y1="0" y2="43.784401024027034" style="display: none;" id="p1_line172"/>
+        <rect class="node-body" width="1" height="43.784401024027034" id="p1_rect173"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,21.892200512013517) rotate(-90)" id="p1_text173"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,21.892200512013517)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text174"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="48.784401024027034" id="p1_rect174"/>
+      </g>
+      <g class="node" transform="translate(610.8571428571429,38.23133307299307)" id="p1_g176">
+        <title id="p1_title174"/>
+        <line x1="0" x2="0" y1="0" y2="0" style="display: none;" id="p1_line174"/>
+        <rect class="node-body" width="1" height="0" id="p1_rect175"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0) rotate(0)" id="p1_text175"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,0)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text176"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="5" id="p1_rect176"/>
+      </g>
+      <g class="node" transform="translate(679.8571428571429,179.14083558897386)" id="p1_g178">
+        <title id="p1_title176">Polymerisation</title>
+        <line x1="0" x2="0" y1="0" y2="75.97514745988695" style="display: inline;" id="p1_line176"/>
+        <rect class="node-body" width="1" height="75.97514745988695" id="p1_rect177"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,37.98757372994348) rotate(-90)" id="p1_text177"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(-3,-10)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text178">Polymerisation</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="80.97514745988695" id="p1_rect178"/>
+      </g>
+      <g class="node" transform="translate(610.8571428571429,373.77490968974695)" id="p1_g180">
+        <title id="p1_title178"/>
+        <line x1="0" x2="0" y1="0" y2="0" style="display: none;" id="p1_line178"/>
+        <rect class="node-body" width="1" height="0" id="p1_rect179"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0) rotate(0)" id="p1_text179"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,0)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text180"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="5" id="p1_rect180"/>
+      </g>
+      <g class="node" transform="translate(679.8571428571429,353.68892349517307)" id="p1_g182">
+        <title id="p1_title180"/>
+        <line x1="0" x2="0" y1="0" y2="56.11750203447684" style="display: none;" id="p1_line180"/>
+        <rect class="node-body" width="1" height="56.11750203447684" id="p1_rect181"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,28.05875101723842) rotate(-90)" id="p1_text181"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,28.05875101723842)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text182"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="61.11750203447684" id="p1_rect182"/>
+      </g>
+      <g class="node" transform="translate(696.4285714285714,38.23133307299307)" id="p1_g184">
+        <title id="p1_title182"/>
+        <line x1="0" x2="0" y1="0" y2="0" style="display: none;" id="p1_line182"/>
+        <rect class="node-body" width="1" height="0" id="p1_rect183"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0) rotate(0)" id="p1_text183"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,0)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text184"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="5" id="p1_rect184"/>
+      </g>
+      <g class="node" transform="translate(778.4285714285714,179.14083558897383)" id="p1_g186">
+        <title id="p1_title184">Stock in use</title>
+        <line x1="0" x2="0" y1="0" y2="68.94234254654597" style="display: inline;" id="p1_line184"/>
+        <rect class="node-body" width="1" height="68.94234254654597" id="p1_rect185"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,34.47117127327299) rotate(-90)" id="p1_text185"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(-3,-10)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text186">Stock in use</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="73.94234254654597" id="p1_rect186"/>
+      </g>
+      <g class="node" transform="translate(778.4285714285714,290.334362980738)" id="p1_g188">
+        <title id="p1_title186"/>
+        <line x1="0" x2="0" y1="0" y2="2.674146225084314" style="display: none;" id="p1_line186"/>
+        <rect class="node-body" width="1" height="2.674146225084314" id="p1_rect187"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,1.337073112542157) rotate(-90)" id="p1_text187"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,1.337073112542157)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text188"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="7.674146225084314" id="p1_rect188"/>
+      </g>
+      <g class="node" transform="translate(778.4285714285714,373.7749096897571)" id="p1_g190">
+        <title id="p1_title188"/>
+        <line x1="0" x2="0" y1="0" y2="0" style="display: none;" id="p1_line188"/>
+        <rect class="node-body" width="1" height="0" id="p1_rect189"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0) rotate(0)" id="p1_text189"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,0)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text190"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="5" id="p1_rect190"/>
+      </g>
+      <g class="node" transform="translate(778.4285714285714,351.720650547276)" id="p1_g192">
+        <title id="p1_title190">Other outputs</title>
+        <line x1="0" x2="0" y1="0" y2="58.08577498237389" style="display: inline;" id="p1_line190"/>
+        <rect class="node-body" width="1" height="58.08577498237389" id="p1_rect191"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,29.042887491186946) rotate(-90)" id="p1_text191"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,29.042887491186946)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text192">Other outputs</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="63.08577498237389" id="p1_rect192"/>
+      </g>
+      <g class="node" transform="translate(879,179.1408355889738)" id="p1_g194">
+        <title id="p1_title192">Final treatment</title>
+        <line x1="0" x2="0" y1="0" y2="53.06516311336313" style="display: inline;" id="p1_line192"/>
+        <rect class="node-body" width="1" height="53.06516311336313" id="p1_rect193"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,26.532581556681563) rotate(-90)" id="p1_text193"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,26.532581556681563)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text194">Final treatment</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="58.06516311336313" id="p1_rect194"/>
+      </g>
+      <g class="node" transform="translate(864,328.3199569989688)" id="p1_g196">
+        <title id="p1_title194">ChemicalRecycling</title>
+        <line x1="0" x2="0" y1="0" y2="0" style="display: none;" id="p1_line194"/>
+        <rect class="node-body" width="1" height="0" id="p1_rect195"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0) rotate(0)" id="p1_text195"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,0)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text196">ChemicalRecycling</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="5" id="p1_rect196"/>
+      </g>
+      <g class="node" transform="translate(879,254.3199569989688)" id="p1_g198">
+        <title id="p1_title196">Mech. recycling</title>
+        <line x1="0" x2="0" y1="0" y2="4.278633960134869" style="display: inline;" id="p1_line196"/>
+        <rect class="node-body" width="1" height="4.278633960134869" id="p1_rect197"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,2.1393169800674343) rotate(-90)" id="p1_text197"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(-3,-10)" style="display:inline;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text198">Mech. recycling</text>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="9.278633960134869" id="p1_rect198"/>
+      </g>
+      <g class="node" transform="translate(879,290.334362980738)" id="p1_g200">
+        <title id="p1_title198"/>
+        <line x1="0" x2="0" y1="0" y2="2.674146225084314" style="display: none;" id="p1_line198"/>
+        <rect class="node-body" width="1" height="2.674146225084314" id="p1_rect199"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,1.337073112542157) rotate(-90)" id="p1_text199"/>
+        <text class="node-title" dy=".35em" text-anchor="start" transform="translate(5,1.337073112542157)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text200"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="7.674146225084314" id="p1_rect200"/>
+      </g>
+      <g class="node" transform="translate(879,371.7749096897571)" id="p1_g202">
+        <title id="p1_title200"/>
+        <line x1="0" x2="0" y1="0" y2="0" style="display: none;" id="p1_line200"/>
+        <rect class="node-body" width="1" height="0" id="p1_rect201"/>
+        <text class="node-value" dy=".35em" text-anchor="middle" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif" transform="translate(0.5,0) rotate(0)" id="p1_text201"/>
+        <text class="node-title" dy=".35em" text-anchor="end" transform="translate(-4,0)" style="display:none;font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-size:12px" id="p1_text202"/>
+        <rect class="node-click-target" x="-5" y="-5" width="10" style="fill: none; visibility: hidden; pointer-events: all;" height="5" id="p1_rect202"/>
+      </g>
+    </g>
+    <g class="slice-titles" id="p1_g204"/>
+  </g>
+</svg>
+  <text x="0.000" y="62.579" style="font-family:Arial, Helvetica, 'Liberation Sans', sans-serif;font-weight:bold;font-size:2.822px">b</text>
+</svg>

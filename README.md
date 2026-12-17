@@ -55,6 +55,10 @@ python enumerate_solutions.py 6
 
 This creates the output files `outputs/enumerated_results_{t}.parquet`.  Calculation time is approximately 1.5 h per time index.
 
+## Paper figures
+
+The final figures for the paper, in vector format, with source-data workbooks, are produced by the scripts in `paper-figures/` from the enumerated results above. See `paper-figures/README.md`.
+
 ## Notebooks
 
 `model/Enumerate solution space.ipynb`: Reads previously-calculated output files `outputs/enumerated_results_{t}.parquet` to generate various results used in the paper.

@@ -2,6 +2,7 @@ name: cthru-calculator
 channels: [conda-forge, nodefaults]
 dependencies:
   - python=3.10
+  - setuptools<81
   - pandas=2.2.*
   - sympy=1.11.*
   - openpyxl=3.*
@@ -20,6 +21,8 @@ dependencies:
   - tqdm=4.*
   - pyarrow=16.*
   - tabulate=0.9.*
+  - pypdf>=6
+  - reportlab>=4
   - pip=23.*
   - pip:
       - git+https://github.com/ricklupton/floweaver.git@38215850519d08cd791145cde3c1e8fa0cfe928b#egg=floweaver

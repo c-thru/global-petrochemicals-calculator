@@ -1,0 +1,3850 @@
+{
+ "format": "sankey-diagram/0.3-draft",
+ "nodes": [
+  {
+   "id": "Production^Packaging",
+   "title": "Packaging",
+   "data": {
+    "floweaver": {
+     "group": "Production",
+     "parts": {
+      "process": "Packaging"
+     }
+    }
+   }
+  },
+  {
+   "id": "Production^Transportation",
+   "title": "Transportation",
+   "data": {
+    "floweaver": {
+     "group": "Production",
+     "parts": {
+      "process": "Transportation"
+     }
+    }
+   }
+  },
+  {
+   "id": "Production^Buildings \\/ construction",
+   "title": "Buildings / construction",
+   "data": {
+    "floweaver": {
+     "group": "Production",
+     "parts": {
+      "process": "Buildings / construction"
+     }
+    }
+   }
+  },
+  {
+   "id": "Production^Electrical \\/ electronic",
+   "title": "Electrical / electronic",
+   "data": {
+    "floweaver": {
+     "group": "Production",
+     "parts": {
+      "process": "Electrical / electronic"
+     }
+    }
+   }
+  },
+  {
+   "id": "Production^Consumer \\/ institutional",
+   "title": "Consumer / institutional",
+   "data": {
+    "floweaver": {
+     "group": "Production",
+     "parts": {
+      "process": "Consumer / institutional"
+     }
+    }
+   }
+  },
+  {
+   "id": "Production^Industrial machinery",
+   "title": "Industrial machinery",
+   "data": {
+    "floweaver": {
+     "group": "Production",
+     "parts": {
+      "process": "Industrial machinery"
+     }
+    }
+   }
+  },
+  {
+   "id": "Production^Textiles",
+   "title": "Textiles",
+   "data": {
+    "floweaver": {
+     "group": "Production",
+     "parts": {
+      "process": "Textiles"
+     }
+    }
+   }
+  },
+  {
+   "id": "Production^Other",
+   "title": "Other",
+   "data": {
+    "floweaver": {
+     "group": "Production",
+     "parts": {
+      "process": "Other"
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Packaging",
+   "title": "Packaging",
+   "data": {
+    "floweaver": {
+     "group": "Products",
+     "parts": {
+      "process": "Packaging"
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Transportation",
+   "title": "Transportation",
+   "data": {
+    "floweaver": {
+     "group": "Products",
+     "parts": {
+      "process": "Transportation"
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Buildings \\/ construction",
+   "title": "Buildings / construction",
+   "data": {
+    "floweaver": {
+     "group": "Products",
+     "parts": {
+      "process": "Buildings / construction"
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Electrical \\/ electronic",
+   "title": "Electrical / electronic",
+   "data": {
+    "floweaver": {
+     "group": "Products",
+     "parts": {
+      "process": "Electrical / electronic"
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Consumer \\/ institutional",
+   "title": "Consumer / institutional",
+   "data": {
+    "floweaver": {
+     "group": "Products",
+     "parts": {
+      "process": "Consumer / institutional"
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Industrial machinery",
+   "title": "Industrial machinery",
+   "data": {
+    "floweaver": {
+     "group": "Products",
+     "parts": {
+      "process": "Industrial machinery"
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Textiles",
+   "title": "Textiles",
+   "data": {
+    "floweaver": {
+     "group": "Products",
+     "parts": {
+      "process": "Textiles"
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Other",
+   "title": "Other",
+   "data": {
+    "floweaver": {
+     "group": "Products",
+     "parts": {
+      "process": "Other"
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^HDPE",
+   "title": "HDPE",
+   "data": {
+    "floweaver": {
+     "group": "EOLProcessing",
+     "parts": {
+      "process": "HDPE"
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^LDPE",
+   "title": "LDPE",
+   "data": {
+    "floweaver": {
+     "group": "EOLProcessing",
+     "parts": {
+      "process": "LDPE"
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^LLDPE",
+   "title": "LLDPE",
+   "data": {
+    "floweaver": {
+     "group": "EOLProcessing",
+     "parts": {
+      "process": "LLDPE"
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^PP",
+   "title": "PP",
+   "data": {
+    "floweaver": {
+     "group": "EOLProcessing",
+     "parts": {
+      "process": "PP"
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^PS",
+   "title": "PS",
+   "data": {
+    "floweaver": {
+     "group": "EOLProcessing",
+     "parts": {
+      "process": "PS"
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^PVC",
+   "title": "PVC",
+   "data": {
+    "floweaver": {
+     "group": "EOLProcessing",
+     "parts": {
+      "process": "PVC"
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^PET",
+   "title": "PET",
+   "data": {
+    "floweaver": {
+     "group": "EOLProcessing",
+     "parts": {
+      "process": "PET"
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^PUR",
+   "title": "PUR",
+   "data": {
+    "floweaver": {
+     "group": "EOLProcessing",
+     "parts": {
+      "process": "PUR"
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^Rubber",
+   "title": "Rubber",
+   "data": {
+    "floweaver": {
+     "group": "EOLProcessing",
+     "parts": {
+      "process": "Rubber"
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^FibrePPA",
+   "title": "FibrePPA",
+   "data": {
+    "floweaver": {
+     "group": "EOLProcessing",
+     "parts": {
+      "process": "FibrePPA"
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^Other",
+   "title": "Other",
+   "data": {
+    "floweaver": {
+     "group": "EOLProcessing",
+     "parts": {
+      "process": "Other"
+     }
+    }
+   }
+  },
+  {
+   "id": "OtherInputs^*",
+   "title": "Other inputs",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "OtherInputs",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "EOLMixing^*",
+   "title": "Mixed polymers",
+   "data": {
+    "floweaver": {
+     "group": "EOLMixing",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "ChemicalRecycling^*",
+   "title": "Chemical recycling",
+   "data": {
+    "floweaver": {
+     "group": "ChemicalRecycling",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "MechanicalRecycling^*",
+   "title": "Mechanical recycling",
+   "data": {
+    "floweaver": {
+     "group": "MechanicalRecycling",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "FinalTreatment^Landfilling",
+   "title": "Landfilling",
+   "data": {
+    "floweaver": {
+     "group": "FinalTreatment",
+     "parts": {
+      "process": "Landfilling"
+     }
+    }
+   }
+  },
+  {
+   "id": "FinalTreatment^Incineration",
+   "title": "Incineration",
+   "data": {
+    "floweaver": {
+     "group": "FinalTreatment",
+     "parts": {
+      "process": "Incineration"
+     }
+    }
+   }
+  },
+  {
+   "id": "FinalTreatment^Mismanagement",
+   "title": "Mismanagement",
+   "data": {
+    "floweaver": {
+     "group": "FinalTreatment",
+     "parts": {
+      "process": "Mismanagement"
+     }
+    }
+   }
+  },
+  {
+   "id": "Waste^*",
+   "title": "Waste",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "Waste",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "Naphtha^*",
+   "title": "Naphtha",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "Naphtha",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "RecycledPolymers^*",
+   "title": "Recycled polymers",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "RecycledPolymers",
+     "parts": {}
+    }
+   }
+  }
+ ],
+ "links": [
+  {
+   "id": "* -> Production^Packaging [Polyethylenes]",
+   "source": null,
+   "target": "Production^Packaging",
+   "value": 64369552.2447,
+   "type": "Polyethylenes",
+   "title": "Polyethylenes",
+   "color": "#5273dd",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polyethylenes"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 64369552.2447
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Packaging [Polypropylene]",
+   "source": null,
+   "target": "Production^Packaging",
+   "value": 27828452.8896,
+   "type": "Polypropylene",
+   "title": "Polypropylene",
+   "color": "#6e93ed",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polypropylene"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 27828452.8896
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Packaging [Other polymers]",
+   "source": null,
+   "target": "Production^Packaging",
+   "value": 37971533.849429,
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 37971533.849429
+     }
+    }
+   }
+  },
+  {
+   "id": "Production^Packaging -> Products^Packaging [Products]",
+   "source": "Production^Packaging",
+   "target": "Products^Packaging",
+   "value": 130039499.484,
+   "type": "Products",
+   "title": "Products",
+   "color": "#58aaef",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Products"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 130039499.484
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Transportation [Polyethylenes]",
+   "source": null,
+   "target": "Production^Transportation",
+   "value": 2020610.7041177002,
+   "type": "Polyethylenes",
+   "title": "Polyethylenes",
+   "color": "#5273dd",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polyethylenes"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 2020610.7041177002
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Transportation [Polypropylene]",
+   "source": null,
+   "target": "Production^Transportation",
+   "value": 8755979.71783,
+   "type": "Polypropylene",
+   "title": "Polypropylene",
+   "color": "#6e93ed",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polypropylene"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 8755979.71783
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Transportation [Other polymers]",
+   "source": null,
+   "target": "Production^Transportation",
+   "value": 28803607.4881,
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 28803607.4881
+     }
+    }
+   }
+  },
+  {
+   "id": "Production^Transportation -> Products^Transportation [Products]",
+   "source": "Production^Transportation",
+   "target": "Products^Transportation",
+   "value": 39619817.7277,
+   "type": "Products",
+   "title": "Products",
+   "color": "#58aaef",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Products"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 39619817.7277
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Buildings \\/ construction [Polyethylenes]",
+   "source": null,
+   "target": "Production^Buildings \\/ construction",
+   "value": 13792984.27313,
+   "type": "Polyethylenes",
+   "title": "Polyethylenes",
+   "color": "#5273dd",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polyethylenes"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 13792984.27313
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Buildings \\/ construction [Polypropylene]",
+   "source": null,
+   "target": "Production^Buildings \\/ construction",
+   "value": 2915590.17156,
+   "type": "Polypropylene",
+   "title": "Polypropylene",
+   "color": "#6e93ed",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polypropylene"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 2915590.17156
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Buildings \\/ construction [Other polymers]",
+   "source": null,
+   "target": "Production^Buildings \\/ construction",
+   "value": 39360467.316074,
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 39360467.316074
+     }
+    }
+   }
+  },
+  {
+   "id": "Production^Buildings \\/ construction -> Products^Buildings \\/ construction [Products]",
+   "source": "Production^Buildings \\/ construction",
+   "target": "Products^Buildings \\/ construction",
+   "value": 56069041.7608,
+   "type": "Products",
+   "title": "Products",
+   "color": "#58aaef",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Products"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 56069041.7608
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Electrical \\/ electronic [Polyethylenes]",
+   "source": null,
+   "target": "Production^Electrical \\/ electronic",
+   "value": 1245261.461819,
+   "type": "Polyethylenes",
+   "title": "Polyethylenes",
+   "color": "#5273dd",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polyethylenes"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 1245261.461819
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Electrical \\/ electronic [Polypropylene]",
+   "source": null,
+   "target": "Production^Electrical \\/ electronic",
+   "value": 1851927.30219,
+   "type": "Polypropylene",
+   "title": "Polypropylene",
+   "color": "#6e93ed",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polypropylene"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 1851927.30219
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Electrical \\/ electronic [Other polymers]",
+   "source": null,
+   "target": "Production^Electrical \\/ electronic",
+   "value": 12883666.662667,
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 12883666.662667
+     }
+    }
+   }
+  },
+  {
+   "id": "Production^Electrical \\/ electronic -> Products^Electrical \\/ electronic [Products]",
+   "source": "Production^Electrical \\/ electronic",
+   "target": "Products^Electrical \\/ electronic",
+   "value": 15964890.5361,
+   "type": "Products",
+   "title": "Products",
+   "color": "#58aaef",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Products"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 15964890.5361
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Consumer \\/ institutional [Polyethylenes]",
+   "source": null,
+   "target": "Production^Consumer \\/ institutional",
+   "value": 25333707.87596,
+   "type": "Polyethylenes",
+   "title": "Polyethylenes",
+   "color": "#5273dd",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polyethylenes"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 25333707.87596
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Consumer \\/ institutional [Polypropylene]",
+   "source": null,
+   "target": "Production^Consumer \\/ institutional",
+   "value": 22288791.064,
+   "type": "Polypropylene",
+   "title": "Polypropylene",
+   "color": "#6e93ed",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polypropylene"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 22288791.064
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Consumer \\/ institutional [Other polymers]",
+   "source": null,
+   "target": "Production^Consumer \\/ institutional",
+   "value": 13214938.96415,
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 13214938.96415
+     }
+    }
+   }
+  },
+  {
+   "id": "Production^Consumer \\/ institutional -> Products^Consumer \\/ institutional [Products]",
+   "source": "Production^Consumer \\/ institutional",
+   "target": "Products^Consumer \\/ institutional",
+   "value": 60898336.2403,
+   "type": "Products",
+   "title": "Products",
+   "color": "#58aaef",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Products"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 60898336.2403
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Industrial machinery [Polyethylenes]",
+   "source": null,
+   "target": "Production^Industrial machinery",
+   "value": 1685565.279899,
+   "type": "Polyethylenes",
+   "title": "Polyethylenes",
+   "color": "#5273dd",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polyethylenes"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 1685565.279899
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Industrial machinery [Polypropylene]",
+   "source": null,
+   "target": "Production^Industrial machinery",
+   "value": 1327491.82666,
+   "type": "Polypropylene",
+   "title": "Polypropylene",
+   "color": "#6e93ed",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polypropylene"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 1327491.82666
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Industrial machinery [Other polymers]",
+   "source": null,
+   "target": "Production^Industrial machinery",
+   "value": 5729175.251887,
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 5729175.251887
+     }
+    }
+   }
+  },
+  {
+   "id": "Production^Industrial machinery -> Products^Industrial machinery [Products]",
+   "source": "Production^Industrial machinery",
+   "target": "Products^Industrial machinery",
+   "value": 8733498.85958,
+   "type": "Products",
+   "title": "Products",
+   "color": "#58aaef",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Products"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 8733498.85958
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Textiles [Other polymers]",
+   "source": null,
+   "target": "Production^Textiles",
+   "value": 45715645.2457457,
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 45715645.2457457
+     }
+    }
+   }
+  },
+  {
+   "id": "Production^Textiles -> Products^Textiles [Products]",
+   "source": "Production^Textiles",
+   "target": "Products^Textiles",
+   "value": 45715645.2457,
+   "type": "Products",
+   "title": "Products",
+   "color": "#58aaef",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Products"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 45715645.2457
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Other [Polyethylenes]",
+   "source": null,
+   "target": "Production^Other",
+   "value": 1425458.790694,
+   "type": "Polyethylenes",
+   "title": "Polyethylenes",
+   "color": "#5273dd",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polyethylenes"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 1425458.790694
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Other [Polypropylene]",
+   "source": null,
+   "target": "Production^Other",
+   "value": 7089781.88005,
+   "type": "Polypropylene",
+   "title": "Polypropylene",
+   "color": "#6e93ed",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polypropylene"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 7089781.88005
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Production^Other [Other polymers]",
+   "source": null,
+   "target": "Production^Other",
+   "value": 29071856.915616002,
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "* -> Production"
+     ],
+     "sums": {
+      "value": 29071856.915616002
+     }
+    }
+   }
+  },
+  {
+   "id": "Production^Other -> Products^Other [Products]",
+   "source": "Production^Other",
+   "target": "Products^Other",
+   "value": 37512073.4394,
+   "type": "Products",
+   "title": "Products",
+   "color": "#58aaef",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Products"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 37512073.4394
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Packaging -> EOLProcessing^HDPE [_]",
+   "source": "Products^Packaging",
+   "target": "EOLProcessing^HDPE",
+   "value": 27828411.1272,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 27828411.1272
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Packaging -> EOLProcessing^LDPE [_]",
+   "source": "Products^Packaging",
+   "target": "EOLProcessing^LDPE",
+   "value": 12613812.5203,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 12613812.5203
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Packaging -> EOLProcessing^LLDPE [_]",
+   "source": "Products^Packaging",
+   "target": "EOLProcessing^LLDPE",
+   "value": 23927231.9972,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 23927231.9972
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Packaging -> EOLProcessing^PP [_]",
+   "source": "Products^Packaging",
+   "target": "EOLProcessing^PP",
+   "value": 27828411.1272,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 27828411.1272
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Packaging -> EOLProcessing^PS [_]",
+   "source": "Products^Packaging",
+   "target": "EOLProcessing^PS",
+   "value": 3250982.60832,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 3250982.60832
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Packaging -> EOLProcessing^PVC [_]",
+   "source": "Products^Packaging",
+   "target": "EOLProcessing^PVC",
+   "value": 3381021.91265,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 3381021.91265
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Packaging -> EOLProcessing^PET [_]",
+   "source": "Products^Packaging",
+   "target": "EOLProcessing^PET",
+   "value": 29909039.9966,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 29909039.9966
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Packaging -> EOLProcessing^PUR [_]",
+   "source": "Products^Packaging",
+   "target": "EOLProcessing^PUR",
+   "value": 260078.608666,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 260078.608666
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Packaging -> EOLProcessing^Other [_]",
+   "source": "Products^Packaging",
+   "target": "EOLProcessing^Other",
+   "value": 1170353.739,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 1170353.739
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Transportation -> EOLProcessing^HDPE [_]",
+   "source": "Products^Transportation",
+   "target": "EOLProcessing^HDPE",
+   "value": 1425784.02696,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 1425784.02696
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Transportation -> EOLProcessing^LLDPE [_]",
+   "source": "Products^Transportation",
+   "target": "EOLProcessing^LLDPE",
+   "value": 28515.6805392,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 28515.6805392
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Transportation -> EOLProcessing^PP [_]",
+   "source": "Products^Transportation",
+   "target": "EOLProcessing^PP",
+   "value": 6301965.39917,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 6301965.39917
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Transportation -> EOLProcessing^PVC [_]",
+   "source": "Products^Transportation",
+   "target": "EOLProcessing^PVC",
+   "value": 769923.374559,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 769923.374559
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Transportation -> EOLProcessing^PUR [_]",
+   "source": "Products^Transportation",
+   "target": "EOLProcessing^PUR",
+   "value": 941017.457794,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 941017.457794
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Transportation -> EOLProcessing^Rubber [_]",
+   "source": "Products^Transportation",
+   "target": "EOLProcessing^Rubber",
+   "value": 7271498.5375,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 7271498.5375
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Transportation -> EOLProcessing^FibrePPA [_]",
+   "source": "Products^Transportation",
+   "target": "EOLProcessing^FibrePPA",
+   "value": 4790634.33059,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 4790634.33059
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Transportation -> EOLProcessing^Other [_]",
+   "source": "Products^Transportation",
+   "target": "EOLProcessing^Other",
+   "value": 6957826.05157,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 6957826.05157
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Buildings \\/ construction -> EOLProcessing^HDPE [_]",
+   "source": "Products^Buildings \\/ construction",
+   "target": "EOLProcessing^HDPE",
+   "value": 2776353.60559,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 2776353.60559
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Buildings \\/ construction -> EOLProcessing^LDPE [_]",
+   "source": "Products^Buildings \\/ construction",
+   "target": "EOLProcessing^LDPE",
+   "value": 383963.796518,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 383963.796518
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Buildings \\/ construction -> EOLProcessing^LLDPE [_]",
+   "source": "Products^Buildings \\/ construction",
+   "target": "EOLProcessing^LLDPE",
+   "value": 472570.826483,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 472570.826483
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Buildings \\/ construction -> EOLProcessing^PP [_]",
+   "source": "Products^Buildings \\/ construction",
+   "target": "EOLProcessing^PP",
+   "value": 767927.593035,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 767927.593035
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Buildings \\/ construction -> EOLProcessing^PS [_]",
+   "source": "Products^Buildings \\/ construction",
+   "target": "EOLProcessing^PS",
+   "value": 73839.191638,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 73839.191638
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Buildings \\/ construction -> EOLProcessing^PVC [_]",
+   "source": "Products^Buildings \\/ construction",
+   "target": "EOLProcessing^PVC",
+   "value": 8284757.30178,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 8284757.30178
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Buildings \\/ construction -> EOLProcessing^PUR [_]",
+   "source": "Products^Buildings \\/ construction",
+   "target": "EOLProcessing^PUR",
+   "value": 856534.623001,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 856534.623001
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Buildings \\/ construction -> EOLProcessing^Other [_]",
+   "source": "Products^Buildings \\/ construction",
+   "target": "EOLProcessing^Other",
+   "value": 1151891.38955,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 1151891.38955
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Electrical \\/ electronic -> EOLProcessing^HDPE [_]",
+   "source": "Products^Electrical \\/ electronic",
+   "target": "EOLProcessing^HDPE",
+   "value": 194680.812338,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 194680.812338
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Electrical \\/ electronic -> EOLProcessing^LDPE [_]",
+   "source": "Products^Electrical \\/ electronic",
+   "target": "EOLProcessing^LDPE",
+   "value": 305926.990817,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 305926.990817
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Electrical \\/ electronic -> EOLProcessing^LLDPE [_]",
+   "source": "Products^Electrical \\/ electronic",
+   "target": "EOLProcessing^LLDPE",
+   "value": 584042.437015,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 584042.437015
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Electrical \\/ electronic -> EOLProcessing^PP [_]",
+   "source": "Products^Electrical \\/ electronic",
+   "target": "EOLProcessing^PP",
+   "value": 1613069.58795,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 1613069.58795
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Electrical \\/ electronic -> EOLProcessing^PS [_]",
+   "source": "Products^Electrical \\/ electronic",
+   "target": "EOLProcessing^PS",
+   "value": 834346.338593,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 834346.338593
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Electrical \\/ electronic -> EOLProcessing^PVC [_]",
+   "source": "Products^Electrical \\/ electronic",
+   "target": "EOLProcessing^PVC",
+   "value": 1960713.89569,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 1960713.89569
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Electrical \\/ electronic -> EOLProcessing^PUR [_]",
+   "source": "Products^Electrical \\/ electronic",
+   "target": "EOLProcessing^PUR",
+   "value": 472796.258536,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 472796.258536
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Electrical \\/ electronic -> EOLProcessing^Rubber [_]",
+   "source": "Products^Electrical \\/ electronic",
+   "target": "EOLProcessing^Rubber",
+   "value": 1404483.0033,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 1404483.0033
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Electrical \\/ electronic -> EOLProcessing^Other [_]",
+   "source": "Products^Electrical \\/ electronic",
+   "target": "EOLProcessing^Other",
+   "value": 6549618.75795,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 6549618.75795
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Consumer \\/ institutional -> EOLProcessing^HDPE [_]",
+   "source": "Products^Consumer \\/ institutional",
+   "target": "EOLProcessing^HDPE",
+   "value": 9099008.79497,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 9099008.79497
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Consumer \\/ institutional -> EOLProcessing^LDPE [_]",
+   "source": "Products^Consumer \\/ institutional",
+   "target": "EOLProcessing^LDPE",
+   "value": 2632417.6388,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 2632417.6388
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Consumer \\/ institutional -> EOLProcessing^LLDPE [_]",
+   "source": "Products^Consumer \\/ institutional",
+   "target": "EOLProcessing^LLDPE",
+   "value": 12074785.2562,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 12074785.2562
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Consumer \\/ institutional -> EOLProcessing^PP [_]",
+   "source": "Products^Consumer \\/ institutional",
+   "target": "EOLProcessing^PP",
+   "value": 20944888.1695,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 20944888.1695
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Consumer \\/ institutional -> EOLProcessing^PS [_]",
+   "source": "Products^Consumer \\/ institutional",
+   "target": "EOLProcessing^PS",
+   "value": 5093155.86636,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 5093155.86636
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Consumer \\/ institutional -> EOLProcessing^PVC [_]",
+   "source": "Products^Consumer \\/ institutional",
+   "target": "EOLProcessing^PVC",
+   "value": 3891399.98778,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 3891399.98778
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Consumer \\/ institutional -> EOLProcessing^Rubber [_]",
+   "source": "Products^Consumer \\/ institutional",
+   "target": "EOLProcessing^Rubber",
+   "value": 1201755.87858,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 1201755.87858
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Consumer \\/ institutional -> EOLProcessing^Other [_]",
+   "source": "Products^Consumer \\/ institutional",
+   "target": "EOLProcessing^Other",
+   "value": 2231832.34593,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 2231832.34593
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Industrial machinery -> EOLProcessing^HDPE [_]",
+   "source": "Products^Industrial machinery",
+   "target": "EOLProcessing^HDPE",
+   "value": 518992.915669,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 518992.915669
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Industrial machinery -> EOLProcessing^LDPE [_]",
+   "source": "Products^Industrial machinery",
+   "target": "EOLProcessing^LDPE",
+   "value": 379881.4125,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 379881.4125
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Industrial machinery -> EOLProcessing^LLDPE [_]",
+   "source": "Products^Industrial machinery",
+   "target": "EOLProcessing^LLDPE",
+   "value": 133761.060739,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 133761.060739
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Industrial machinery -> EOLProcessing^PP [_]",
+   "source": "Products^Industrial machinery",
+   "target": "EOLProcessing^PP",
+   "value": 813267.249295,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 813267.249295
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Industrial machinery -> EOLProcessing^PVC [_]",
+   "source": "Products^Industrial machinery",
+   "target": "EOLProcessing^PVC",
+   "value": 192615.927465,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 192615.927465
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Industrial machinery -> EOLProcessing^PUR [_]",
+   "source": "Products^Industrial machinery",
+   "target": "EOLProcessing^PUR",
+   "value": 353129.200352,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 353129.200352
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Industrial machinery -> EOLProcessing^Rubber [_]",
+   "source": "Products^Industrial machinery",
+   "target": "EOLProcessing^Rubber",
+   "value": 2049219.45053,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 2049219.45053
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Industrial machinery -> EOLProcessing^Other [_]",
+   "source": "Products^Industrial machinery",
+   "target": "EOLProcessing^Other",
+   "value": 914925.655457,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 914925.655457
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Textiles -> EOLProcessing^PUR [_]",
+   "source": "Products^Textiles",
+   "target": "EOLProcessing^PUR",
+   "value": 43175.9928525,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 43175.9928525
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Textiles -> EOLProcessing^FibrePPA [_]",
+   "source": "Products^Textiles",
+   "target": "EOLProcessing^FibrePPA",
+   "value": 43132816.8597,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 43132816.8597
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Other -> EOLProcessing^HDPE [_]",
+   "source": "Products^Other",
+   "target": "EOLProcessing^HDPE",
+   "value": 246170.047476,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 246170.047476
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Other -> EOLProcessing^LDPE [_]",
+   "source": "Products^Other",
+   "target": "EOLProcessing^LDPE",
+   "value": 949513.040265,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 949513.040265
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Other -> EOLProcessing^LLDPE [_]",
+   "source": "Products^Other",
+   "target": "EOLProcessing^LLDPE",
+   "value": 140668.598558,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 140668.598558
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Other -> EOLProcessing^PP [_]",
+   "source": "Products^Other",
+   "target": "EOLProcessing^PP",
+   "value": 6646591.28185,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 6646591.28185
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Other -> EOLProcessing^PS [_]",
+   "source": "Products^Other",
+   "target": "EOLProcessing^PS",
+   "value": 281337.197115,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 281337.197115
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Other -> EOLProcessing^PVC [_]",
+   "source": "Products^Other",
+   "target": "EOLProcessing^PVC",
+   "value": 2567201.92368,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 2567201.92368
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Other -> EOLProcessing^PUR [_]",
+   "source": "Products^Other",
+   "target": "EOLProcessing^PUR",
+   "value": 1441853.13522,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 1441853.13522
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Other -> EOLProcessing^FibrePPA [_]",
+   "source": "Products^Other",
+   "target": "EOLProcessing^FibrePPA",
+   "value": 12097499.476,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 12097499.476
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Other -> EOLProcessing^Other [_]",
+   "source": "Products^Other",
+   "target": "EOLProcessing^Other",
+   "value": 10866649.2386,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 10866649.2386
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^HDPE -> EOLMixing^* [_]",
+   "source": "EOLProcessing^HDPE",
+   "target": "EOLMixing^*",
+   "value": 29462580.9312,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 29462580.9312
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^HDPE -> MechanicalRecycling^* [_]",
+   "source": "EOLProcessing^HDPE",
+   "target": "MechanicalRecycling^*",
+   "value": 12626820.3991,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "2"
+     ],
+     "sums": {
+      "value": 12626820.3991
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^LDPE -> EOLMixing^* [_]",
+   "source": "EOLProcessing^LDPE",
+   "target": "EOLMixing^*",
+   "value": 12085860.7794,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 12085860.7794
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^LDPE -> MechanicalRecycling^* [_]",
+   "source": "EOLProcessing^LDPE",
+   "target": "MechanicalRecycling^*",
+   "value": 5179654.61975,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "2"
+     ],
+     "sums": {
+      "value": 5179654.61975
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^LLDPE -> EOLMixing^* [_]",
+   "source": "EOLProcessing^LLDPE",
+   "target": "EOLMixing^*",
+   "value": 36987960.0982,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 36987960.0982
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^LLDPE -> MechanicalRecycling^* [_]",
+   "source": "EOLProcessing^LLDPE",
+   "target": "MechanicalRecycling^*",
+   "value": 373615.758568,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "2"
+     ],
+     "sums": {
+      "value": 373615.758568
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^PP -> EOLMixing^* [_]",
+   "source": "EOLProcessing^PP",
+   "target": "EOLMixing^*",
+   "value": 64916120.4081,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 64916120.4081
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^PP -> MechanicalRecycling^* [_]",
+   "source": "EOLProcessing^PP",
+   "target": "MechanicalRecycling^*",
+   "value": 0.0,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "2"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^PS -> EOLMixing^* [_]",
+   "source": "EOLProcessing^PS",
+   "target": "EOLMixing^*",
+   "value": 9533661.20203,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 9533661.20203
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^PS -> MechanicalRecycling^* [_]",
+   "source": "EOLProcessing^PS",
+   "target": "MechanicalRecycling^*",
+   "value": 0.0,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "2"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^PVC -> EOLMixing^* [_]",
+   "source": "EOLProcessing^PVC",
+   "target": "EOLMixing^*",
+   "value": 14733344.0265,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 14733344.0265
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^PVC -> MechanicalRecycling^* [_]",
+   "source": "EOLProcessing^PVC",
+   "target": "MechanicalRecycling^*",
+   "value": 6314290.29709,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "2"
+     ],
+     "sums": {
+      "value": 6314290.29709
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^PET -> EOLMixing^* [_]",
+   "source": "EOLProcessing^PET",
+   "target": "EOLMixing^*",
+   "value": 29909039.9966,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 29909039.9966
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^PET -> MechanicalRecycling^* [_]",
+   "source": "EOLProcessing^PET",
+   "target": "MechanicalRecycling^*",
+   "value": 0.0,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "2"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^PUR -> EOLMixing^* [_]",
+   "source": "EOLProcessing^PUR",
+   "target": "EOLMixing^*",
+   "value": 4368585.27642,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 4368585.27642
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^Rubber -> EOLMixing^* [_]",
+   "source": "EOLProcessing^Rubber",
+   "target": "EOLMixing^*",
+   "value": 11926956.8699,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 11926956.8699
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^FibrePPA -> EOLMixing^* [_]",
+   "source": "EOLProcessing^FibrePPA",
+   "target": "EOLMixing^*",
+   "value": 60020950.6662,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 60020950.6662
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^FibrePPA -> MechanicalRecycling^* [_]",
+   "source": "EOLProcessing^FibrePPA",
+   "target": "MechanicalRecycling^*",
+   "value": 0.0,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "2"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing^Other -> EOLMixing^* [_]",
+   "source": "EOLProcessing^Other",
+   "target": "EOLMixing^*",
+   "value": 29843097.178,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 29843097.178
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLMixing^* -> ChemicalRecycling^* [_]",
+   "source": "EOLMixing^*",
+   "target": "ChemicalRecycling^*",
+   "value": 0.0,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "4"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLMixing^* -> FinalTreatment^Landfilling [_]",
+   "source": "EOLMixing^*",
+   "target": "FinalTreatment^Landfilling",
+   "value": 165105231.848,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "5"
+     ],
+     "sums": {
+      "value": 165105231.848
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLMixing^* -> FinalTreatment^Incineration [_]",
+   "source": "EOLMixing^*",
+   "target": "FinalTreatment^Incineration",
+   "value": 63468701.1175,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "5"
+     ],
+     "sums": {
+      "value": 63468701.1175
+     }
+    }
+   }
+  },
+  {
+   "id": "EOLMixing^* -> FinalTreatment^Mismanagement [_]",
+   "source": "EOLMixing^*",
+   "target": "FinalTreatment^Mismanagement",
+   "value": 75214224.4666,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "5"
+     ],
+     "sums": {
+      "value": 75214224.4666
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> OtherInputs^* -> ChemicalRecycling^* [Other]",
+   "source": null,
+   "target": "ChemicalRecycling^*",
+   "value": 0.0,
+   "via": [
+    "OtherInputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "6"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "ChemicalRecycling^* -> Waste^* -> * [Other]",
+   "source": "ChemicalRecycling^*",
+   "target": null,
+   "value": 0.0,
+   "via": [
+    "Waste^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "8"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "ChemicalRecycling^* -> Waste^* -> * [_]",
+   "source": "ChemicalRecycling^*",
+   "target": null,
+   "value": 0.0,
+   "via": [
+    "Waste^*"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "8"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "ChemicalRecycling^* -> Naphtha^* -> * [Fossil feedstocks]",
+   "source": "ChemicalRecycling^*",
+   "target": null,
+   "value": 0.0,
+   "via": [
+    "Naphtha^*"
+   ],
+   "type": "Fossil feedstocks",
+   "title": "Fossil feedstocks",
+   "color": "#c29a3b",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Fossil feedstocks"
+     },
+     "bundles": [
+      "7"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "MechanicalRecycling^* -> Waste^* -> * [Other]",
+   "source": "MechanicalRecycling^*",
+   "target": null,
+   "value": 9185392.902933,
+   "via": [
+    "Waste^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "10"
+     ],
+     "sums": {
+      "value": 9185392.902933
+     }
+    }
+   }
+  },
+  {
+   "id": "MechanicalRecycling^* -> RecycledPolymers^* -> * [Polyethylenes]",
+   "source": "MechanicalRecycling^*",
+   "target": null,
+   "value": 11362556.735875001,
+   "via": [
+    "RecycledPolymers^*"
+   ],
+   "type": "Polyethylenes",
+   "title": "Polyethylenes",
+   "color": "#5273dd",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polyethylenes"
+     },
+     "bundles": [
+      "9"
+     ],
+     "sums": {
+      "value": 11362556.735875001
+     }
+    }
+   }
+  },
+  {
+   "id": "MechanicalRecycling^* -> RecycledPolymers^* -> * [Polypropylene]",
+   "source": "MechanicalRecycling^*",
+   "target": null,
+   "value": 0.0,
+   "via": [
+    "RecycledPolymers^*"
+   ],
+   "type": "Polypropylene",
+   "title": "Polypropylene",
+   "color": "#6e93ed",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polypropylene"
+     },
+     "bundles": [
+      "9"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "MechanicalRecycling^* -> RecycledPolymers^* -> * [Other polymers]",
+   "source": "MechanicalRecycling^*",
+   "target": null,
+   "value": 3946431.43568,
+   "via": [
+    "RecycledPolymers^*"
+   ],
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "9"
+     ],
+     "sums": {
+      "value": 3946431.43568
+     }
+    }
+   }
+  }
+ ],
+ "groups": [
+  {
+   "id": "Production",
+   "nodes": [
+    "Production^Packaging",
+    "Production^Transportation",
+    "Production^Buildings \\/ construction",
+    "Production^Electrical \\/ electronic",
+    "Production^Consumer \\/ institutional",
+    "Production^Industrial machinery",
+    "Production^Textiles",
+    "Production^Other"
+   ],
+   "title": "Production",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": [
+      {
+       "name": "process",
+       "order": "fixed",
+       "parts": [
+        {
+         "id": "Packaging",
+         "title": "Packaging"
+        },
+        {
+         "id": "Transportation",
+         "title": "Transportation"
+        },
+        {
+         "id": "Buildings / construction",
+         "title": "Buildings / construction"
+        },
+        {
+         "id": "Electrical / electronic",
+         "title": "Electrical / electronic"
+        },
+        {
+         "id": "Consumer / institutional",
+         "title": "Consumer / institutional"
+        },
+        {
+         "id": "Industrial machinery",
+         "title": "Industrial machinery"
+        },
+        {
+         "id": "Textiles",
+         "title": "Textiles"
+        },
+        {
+         "id": "Other",
+         "title": "Other"
+        },
+        {
+         "id": "_",
+         "title": "(other)",
+         "other": true
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "Products",
+   "nodes": [
+    "Products^Packaging",
+    "Products^Transportation",
+    "Products^Buildings \\/ construction",
+    "Products^Electrical \\/ electronic",
+    "Products^Consumer \\/ institutional",
+    "Products^Industrial machinery",
+    "Products^Textiles",
+    "Products^Other"
+   ],
+   "title": "Stock in use",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": [
+      {
+       "name": "process",
+       "order": "fixed",
+       "parts": [
+        {
+         "id": "Packaging",
+         "title": "Packaging"
+        },
+        {
+         "id": "Transportation",
+         "title": "Transportation"
+        },
+        {
+         "id": "Buildings / construction",
+         "title": "Buildings / construction"
+        },
+        {
+         "id": "Electrical / electronic",
+         "title": "Electrical / electronic"
+        },
+        {
+         "id": "Consumer / institutional",
+         "title": "Consumer / institutional"
+        },
+        {
+         "id": "Industrial machinery",
+         "title": "Industrial machinery"
+        },
+        {
+         "id": "Textiles",
+         "title": "Textiles"
+        },
+        {
+         "id": "Other",
+         "title": "Other"
+        },
+        {
+         "id": "_",
+         "title": "(other)",
+         "other": true
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "EOLProcessing",
+   "nodes": [
+    "EOLProcessing^HDPE",
+    "EOLProcessing^LDPE",
+    "EOLProcessing^LLDPE",
+    "EOLProcessing^PP",
+    "EOLProcessing^PS",
+    "EOLProcessing^PVC",
+    "EOLProcessing^PET",
+    "EOLProcessing^PUR",
+    "EOLProcessing^Rubber",
+    "EOLProcessing^FibrePPA",
+    "EOLProcessing^Other"
+   ],
+   "title": "EOL polymers",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": [
+      {
+       "name": "process",
+       "order": "fixed",
+       "parts": [
+        {
+         "id": "HDPE",
+         "title": "HDPE"
+        },
+        {
+         "id": "LDPE",
+         "title": "LDPE"
+        },
+        {
+         "id": "LLDPE",
+         "title": "LLDPE"
+        },
+        {
+         "id": "PP",
+         "title": "PP"
+        },
+        {
+         "id": "PS",
+         "title": "PS"
+        },
+        {
+         "id": "PVC",
+         "title": "PVC"
+        },
+        {
+         "id": "PET",
+         "title": "PET"
+        },
+        {
+         "id": "PUR",
+         "title": "PUR"
+        },
+        {
+         "id": "Rubber",
+         "title": "Rubber"
+        },
+        {
+         "id": "FibrePPA",
+         "title": "FibrePPA"
+        },
+        {
+         "id": "Other",
+         "title": "Other"
+        },
+        {
+         "id": "_",
+         "title": "(other)",
+         "other": true
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "EOLMixing",
+   "nodes": [
+    "EOLMixing^*"
+   ],
+   "title": "Mixed polymers",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "MechanicalRecycling",
+   "nodes": [
+    "MechanicalRecycling^*"
+   ],
+   "title": "Mechanical recycling",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "ChemicalRecycling",
+   "nodes": [
+    "ChemicalRecycling^*"
+   ],
+   "title": "Chemical recycling",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "FinalTreatment",
+   "nodes": [
+    "FinalTreatment^Landfilling",
+    "FinalTreatment^Incineration",
+    "FinalTreatment^Mismanagement"
+   ],
+   "title": "Final treatment",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": [
+      {
+       "name": "process",
+       "order": "fixed",
+       "parts": [
+        {
+         "id": "Landfilling",
+         "title": "Landfilling"
+        },
+        {
+         "id": "Incineration",
+         "title": "Incineration"
+        },
+        {
+         "id": "Mismanagement",
+         "title": "Mismanagement"
+        },
+        {
+         "id": "_",
+         "title": "(other)",
+         "other": true
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "OtherInputs",
+   "nodes": [
+    "OtherInputs^*"
+   ],
+   "title": "Other inputs",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "Naphtha",
+   "nodes": [
+    "Naphtha^*"
+   ],
+   "title": "Naphtha",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "Waste",
+   "nodes": [
+    "Waste^*"
+   ],
+   "title": "Waste",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "RecycledPolymers",
+   "nodes": [
+    "RecycledPolymers^*"
+   ],
+   "title": "Recycled polymers",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  }
+ ],
+ "geometry": {
+  "layers": [
+   [
+    {
+     "node": "Production^Packaging",
+     "region": "band0"
+    },
+    {
+     "node": "Production^Transportation",
+     "region": "band0"
+    },
+    {
+     "node": "Production^Buildings \\/ construction",
+     "region": "band0"
+    },
+    {
+     "node": "Production^Electrical \\/ electronic",
+     "region": "band0"
+    },
+    {
+     "node": "Production^Consumer \\/ institutional",
+     "region": "band0"
+    },
+    {
+     "node": "Production^Industrial machinery",
+     "region": "band0"
+    },
+    {
+     "node": "Production^Textiles",
+     "region": "band0"
+    },
+    {
+     "node": "Production^Other",
+     "region": "band0"
+    }
+   ],
+   [
+    {
+     "node": "Products^Packaging",
+     "region": "band0"
+    },
+    {
+     "node": "Products^Transportation",
+     "region": "band0"
+    },
+    {
+     "node": "Products^Buildings \\/ construction",
+     "region": "band0"
+    },
+    {
+     "node": "Products^Electrical \\/ electronic",
+     "region": "band0"
+    },
+    {
+     "node": "Products^Consumer \\/ institutional",
+     "region": "band0"
+    },
+    {
+     "node": "Products^Industrial machinery",
+     "region": "band0"
+    },
+    {
+     "node": "Products^Textiles",
+     "region": "band0"
+    },
+    {
+     "node": "Products^Other",
+     "region": "band0"
+    }
+   ],
+   [
+    {
+     "node": "EOLProcessing^HDPE",
+     "region": "band0"
+    },
+    {
+     "node": "EOLProcessing^LDPE",
+     "region": "band0"
+    },
+    {
+     "node": "EOLProcessing^LLDPE",
+     "region": "band0"
+    },
+    {
+     "node": "EOLProcessing^PP",
+     "region": "band0"
+    },
+    {
+     "node": "EOLProcessing^PS",
+     "region": "band0"
+    },
+    {
+     "node": "EOLProcessing^PVC",
+     "region": "band0"
+    },
+    {
+     "node": "EOLProcessing^PET",
+     "region": "band0"
+    },
+    {
+     "node": "EOLProcessing^PUR",
+     "region": "band0"
+    },
+    {
+     "node": "EOLProcessing^Rubber",
+     "region": "band0"
+    },
+    {
+     "node": "EOLProcessing^FibrePPA",
+     "region": "band0"
+    },
+    {
+     "node": "EOLProcessing^Other",
+     "region": "band0"
+    }
+   ],
+   [
+    {
+     "node": "OtherInputs^*",
+     "region": "band1"
+    },
+    {
+     "node": "EOLMixing^*",
+     "region": "band0"
+    }
+   ],
+   [
+    {
+     "node": "ChemicalRecycling^*",
+     "region": "band0"
+    },
+    {
+     "node": "MechanicalRecycling^*",
+     "region": "band0"
+    },
+    {
+     "node": "FinalTreatment^Landfilling",
+     "region": "band0"
+    },
+    {
+     "node": "FinalTreatment^Incineration",
+     "region": "band0"
+    },
+    {
+     "node": "FinalTreatment^Mismanagement",
+     "region": "band0"
+    }
+   ],
+   [
+    {
+     "node": "Waste^*",
+     "link_order": {
+      "in": [
+       [
+        "ChemicalRecycling^* -> Waste^* -> * [Other]",
+        "MechanicalRecycling^* -> Waste^* -> * [Other]"
+       ],
+       "ChemicalRecycling^* -> Waste^* -> * [_]"
+      ],
+      "out": [
+       [
+        "ChemicalRecycling^* -> Waste^* -> * [Other]",
+        "MechanicalRecycling^* -> Waste^* -> * [Other]"
+       ],
+       "ChemicalRecycling^* -> Waste^* -> * [_]"
+      ]
+     },
+     "region": "band1"
+    },
+    {
+     "node": "Naphtha^*",
+     "region": "band0"
+    },
+    {
+     "node": "RecycledPolymers^*",
+     "link_order": {
+      "in": [
+       "MechanicalRecycling^* -> RecycledPolymers^* -> * [Polyethylenes]",
+       "MechanicalRecycling^* -> RecycledPolymers^* -> * [Polypropylene]",
+       "MechanicalRecycling^* -> RecycledPolymers^* -> * [Other polymers]"
+      ],
+      "out": [
+       "MechanicalRecycling^* -> RecycledPolymers^* -> * [Polyethylenes]",
+       "MechanicalRecycling^* -> RecycledPolymers^* -> * [Polypropylene]",
+       "MechanicalRecycling^* -> RecycledPolymers^* -> * [Other polymers]"
+      ]
+     },
+     "region": "band0"
+    }
+   ]
+  ],
+  "regions": {
+   "band1": {
+    "layers": "all",
+    "data": {
+     "band": 1
+    }
+   },
+   "band0": {
+    "layers": "all",
+    "data": {
+     "band": 0
+    }
+   }
+  }
+ },
+ "constraints": [
+  {
+   "type": "contiguous",
+   "priority": "required",
+   "group": "Production"
+  },
+  {
+   "type": "contiguous",
+   "priority": "required",
+   "group": "Products"
+  },
+  {
+   "type": "contiguous",
+   "priority": "required",
+   "group": "EOLProcessing"
+  },
+  {
+   "type": "contiguous",
+   "priority": "required",
+   "group": "FinalTreatment"
+  }
+ ],
+ "data": {
+  "floweaver": {
+   "provenance": {
+    "definition": {
+     "sha256": "54c4e46b0cda777484ada8e3807513ee3e5115bbb01d548cc73e3e4dd1a7c968"
+    },
+    "plan": "floweaver-plan/3.0-draft"
+   },
+   "measures": {
+    "value": {
+     "sum": "value"
+    }
+   },
+   "link_width": "value",
+   "type_axes": [
+    {
+     "name": "material",
+     "parts": [
+      {
+       "id": "Biomass",
+       "title": "Biomass"
+      },
+      {
+       "id": "Fossil feedstocks",
+       "title": "Fossil feedstocks"
+      },
+      {
+       "id": "Syngas / methyl alcohol",
+       "title": "Syngas / methyl alcohol"
+      },
+      {
+       "id": "Ethyl alcohol",
+       "title": "Ethyl alcohol"
+      },
+      {
+       "id": "Ethylene",
+       "title": "Ethylene"
+      },
+      {
+       "id": "Propylene",
+       "title": "Propylene"
+      },
+      {
+       "id": "BTX",
+       "title": "BTX"
+      },
+      {
+       "id": "Organic chemicals",
+       "title": "Organic chemicals"
+      },
+      {
+       "id": "Inorganic chemicals",
+       "title": "Inorganic chemicals"
+      },
+      {
+       "id": "Other",
+       "title": "Other"
+      },
+      {
+       "id": "Polyethylenes",
+       "title": "Polyethylenes"
+      },
+      {
+       "id": "Polypropylene",
+       "title": "Polypropylene"
+      },
+      {
+       "id": "Other polymers",
+       "title": "Other polymers"
+      },
+      {
+       "id": "Products",
+       "title": "Products"
+      },
+      {
+       "id": "_",
+       "title": "(other)",
+       "other": true
+      }
+     ]
+    }
+   ],
+   "frame_axes": [],
+   "link_style": [
+    {
+     "color": {
+      "by": {
+       "type": "material"
+      },
+      "palette": {
+       "Biomass": "#5acd73",
+       "Fossil feedstocks": "#c29a3b",
+       "Syngas / methyl alcohol": "#58b1b0",
+       "Ethyl alcohol": "#1b8f8e",
+       "Ethylene": "#9c59d3",
+       "Propylene": "#a689f1",
+       "BTX": "#cb3b73",
+       "Organic chemicals": "#ea7098",
+       "Inorganic chemicals": "#f99e9a",
+       "Polyethylenes": "#5273dd",
+       "Polypropylene": "#6e93ed",
+       "Other polymers": "#a5cafb",
+       "Products": "#58aaef",
+       "Other": "#AAAAAA",
+       "Waste": "#e1bfaf"
+      },
+      "default": "#cccccc"
+     }
+    }
+   ]
+  }
+ }
+}

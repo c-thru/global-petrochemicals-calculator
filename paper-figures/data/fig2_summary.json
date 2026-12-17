@@ -1,0 +1,31 @@
+{
+  "lowest_emissions_solution_index": 524227,
+  "lowest_emissions_levels": {
+    "ccs_utility_combustion": "4",
+    "ccs_process_emissions": "4",
+    "ccs_incineration": "1",
+    "olefins_paraffins_mix": "1",
+    "blue_hydrogen_capacity": "1",
+    "green_hydrogen_capacity": "1",
+    "final_treatment_emission_factor": "1",
+    "feedstock_emission_factor": "1",
+    "natural_gas_emission_factor": "1",
+    "electricity_emission_factor": "4",
+    "natural_gas_requirements": "1",
+    "electricity_requirements": "1",
+    "direct_process_emissions": "1",
+    "frac_of_biomass_feedstock": "4",
+    "biosyngas_capacity": "4",
+    "bioethanol_capacity": "4",
+    "xylenes_methyl_alcohol_capacity": "4",
+    "ethylene_methanol_capacity": "4",
+    "final_treatment": "4",
+    "recycling": "4",
+    "extra_demand": "4",
+    "product_demand": "4",
+    "fertiliser_production": "4",
+    "fertiliser_use_phase": "2",
+    "fertiliser_demand": "3"
+  },
+  "units": "GtCO2e per year"
+}

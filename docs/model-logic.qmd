@@ -10,7 +10,7 @@ The model first calculates the operation of each process based on balancing mass
 Model structure and logic steps
 :::
 
-The processes in the model (see Supplementary Methods Part 2) need to be deployed in suitable combinations to meet demand within the available supply and/or capacity constraints. Generally, there are multiple ways that this could plausibly happen, especially when there are multiple technologies available to produce the same chemical. The model "logic" sets out the mass-flow solutions corresponding to particular choices of model parameters (such as capacities or feedstock shares). This builds up the final pattern of process operation and mass flows step by step, as illustrated in @fig-logic-steps and described below:
+The processes in the model (see Supplementary Methods 2) need to be deployed in suitable combinations to meet demand within the available supply and/or capacity constraints. Generally, there are multiple ways that this could plausibly happen, especially when there are multiple technologies available to produce the same chemical. The model "logic" sets out the mass-flow solutions corresponding to particular choices of model parameters (such as capacities or feedstock shares). This builds up the final pattern of process operation and mass flows step by step, as illustrated in @fig-logic-steps and described below:
 
 1. Determine demand and end-of-life flows of polymers from the stock model (step `stock_model_flows`).
 

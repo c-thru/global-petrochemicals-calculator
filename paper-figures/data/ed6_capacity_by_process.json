@@ -1,0 +1,13 @@
+{
+  "fixed_levers_at_baseline": [
+    "fertiliser_demand",
+    "fertiliser_use_phase",
+    "fertiliser_production",
+    "electricity_emission_factor",
+    "natural_gas_emission_factor",
+    "ccs_incineration",
+    "ccs_process_emissions",
+    "ccs_utility_combustion"
+  ],
+  "n_solutions": 4096
+}

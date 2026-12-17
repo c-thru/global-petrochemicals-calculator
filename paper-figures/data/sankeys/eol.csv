@@ -1,0 +1,113 @@
+source,via,target,material,value
+(elsewhere),,Production: Packaging,Polyethylenes,64369552.2447
+(elsewhere),,Production: Packaging,Polypropylene,27828452.8896
+(elsewhere),,Production: Packaging,Other polymers,37971533.8494
+Production: Packaging,,Stock in use: Packaging,Products,130039499.484
+(elsewhere),,Production: Transportation,Polyethylenes,2020610.70412
+(elsewhere),,Production: Transportation,Polypropylene,8755979.71783
+(elsewhere),,Production: Transportation,Other polymers,28803607.4881
+Production: Transportation,,Stock in use: Transportation,Products,39619817.7277
+(elsewhere),,Production: Buildings / construction,Polyethylenes,13792984.2731
+(elsewhere),,Production: Buildings / construction,Polypropylene,2915590.17156
+(elsewhere),,Production: Buildings / construction,Other polymers,39360467.3161
+Production: Buildings / construction,,Stock in use: Buildings / construction,Products,56069041.7608
+(elsewhere),,Production: Electrical / electronic,Polyethylenes,1245261.46182
+(elsewhere),,Production: Electrical / electronic,Polypropylene,1851927.30219
+(elsewhere),,Production: Electrical / electronic,Other polymers,12883666.6627
+Production: Electrical / electronic,,Stock in use: Electrical / electronic,Products,15964890.5361
+(elsewhere),,Production: Consumer / institutional,Polyethylenes,25333707.876
+(elsewhere),,Production: Consumer / institutional,Polypropylene,22288791.064
+(elsewhere),,Production: Consumer / institutional,Other polymers,13214938.9642
+Production: Consumer / institutional,,Stock in use: Consumer / institutional,Products,60898336.2403
+(elsewhere),,Production: Industrial machinery,Polyethylenes,1685565.2799
+(elsewhere),,Production: Industrial machinery,Polypropylene,1327491.82666
+(elsewhere),,Production: Industrial machinery,Other polymers,5729175.25189
+Production: Industrial machinery,,Stock in use: Industrial machinery,Products,8733498.85958
+(elsewhere),,Production: Textiles,Other polymers,45715645.2457
+Production: Textiles,,Stock in use: Textiles,Products,45715645.2457
+(elsewhere),,Production: Other,Polyethylenes,1425458.79069
+(elsewhere),,Production: Other,Polypropylene,7089781.88005
+(elsewhere),,Production: Other,Other polymers,29071856.9156
+Production: Other,,Stock in use: Other,Products,37512073.4394
+Stock in use: Packaging,,EOL polymers: HDPE,(other),27828411.1272
+Stock in use: Packaging,,EOL polymers: LDPE,(other),12613812.5203
+Stock in use: Packaging,,EOL polymers: LLDPE,(other),23927231.9972
+Stock in use: Packaging,,EOL polymers: PP,(other),27828411.1272
+Stock in use: Packaging,,EOL polymers: PS,(other),3250982.60832
+Stock in use: Packaging,,EOL polymers: PVC,(other),3381021.91265
+Stock in use: Packaging,,EOL polymers: PET,(other),29909039.9966
+Stock in use: Packaging,,EOL polymers: PUR,(other),260078.608666
+Stock in use: Packaging,,EOL polymers: Other,(other),1170353.739
+Stock in use: Transportation,,EOL polymers: HDPE,(other),1425784.02696
+Stock in use: Transportation,,EOL polymers: LLDPE,(other),28515.6805392
+Stock in use: Transportation,,EOL polymers: PP,(other),6301965.39917
+Stock in use: Transportation,,EOL polymers: PVC,(other),769923.374559
+Stock in use: Transportation,,EOL polymers: PUR,(other),941017.457794
+Stock in use: Transportation,,EOL polymers: Rubber,(other),7271498.5375
+Stock in use: Transportation,,EOL polymers: FibrePPA,(other),4790634.33059
+Stock in use: Transportation,,EOL polymers: Other,(other),6957826.05157
+Stock in use: Buildings / construction,,EOL polymers: HDPE,(other),2776353.60559
+Stock in use: Buildings / construction,,EOL polymers: LDPE,(other),383963.796518
+Stock in use: Buildings / construction,,EOL polymers: LLDPE,(other),472570.826483
+Stock in use: Buildings / construction,,EOL polymers: PP,(other),767927.593035
+Stock in use: Buildings / construction,,EOL polymers: PS,(other),73839.191638
+Stock in use: Buildings / construction,,EOL polymers: PVC,(other),8284757.30178
+Stock in use: Buildings / construction,,EOL polymers: PUR,(other),856534.623001
+Stock in use: Buildings / construction,,EOL polymers: Other,(other),1151891.38955
+Stock in use: Electrical / electronic,,EOL polymers: HDPE,(other),194680.812338
+Stock in use: Electrical / electronic,,EOL polymers: LDPE,(other),305926.990817
+Stock in use: Electrical / electronic,,EOL polymers: LLDPE,(other),584042.437015
+Stock in use: Electrical / electronic,,EOL polymers: PP,(other),1613069.58795
+Stock in use: Electrical / electronic,,EOL polymers: PS,(other),834346.338593
+Stock in use: Electrical / electronic,,EOL polymers: PVC,(other),1960713.89569
+Stock in use: Electrical / electronic,,EOL polymers: PUR,(other),472796.258536
+Stock in use: Electrical / electronic,,EOL polymers: Rubber,(other),1404483.0033
+Stock in use: Electrical / electronic,,EOL polymers: Other,(other),6549618.75795
+Stock in use: Consumer / institutional,,EOL polymers: HDPE,(other),9099008.79497
+Stock in use: Consumer / institutional,,EOL polymers: LDPE,(other),2632417.6388
+Stock in use: Consumer / institutional,,EOL polymers: LLDPE,(other),12074785.2562
+Stock in use: Consumer / institutional,,EOL polymers: PP,(other),20944888.1695
+Stock in use: Consumer / institutional,,EOL polymers: PS,(other),5093155.86636
+Stock in use: Consumer / institutional,,EOL polymers: PVC,(other),3891399.98778
+Stock in use: Consumer / institutional,,EOL polymers: Rubber,(other),1201755.87858
+Stock in use: Consumer / institutional,,EOL polymers: Other,(other),2231832.34593
+Stock in use: Industrial machinery,,EOL polymers: HDPE,(other),518992.915669
+Stock in use: Industrial machinery,,EOL polymers: LDPE,(other),379881.4125
+Stock in use: Industrial machinery,,EOL polymers: LLDPE,(other),133761.060739
+Stock in use: Industrial machinery,,EOL polymers: PP,(other),813267.249295
+Stock in use: Industrial machinery,,EOL polymers: PVC,(other),192615.927465
+Stock in use: Industrial machinery,,EOL polymers: PUR,(other),353129.200352
+Stock in use: Industrial machinery,,EOL polymers: Rubber,(other),2049219.45053
+Stock in use: Industrial machinery,,EOL polymers: Other,(other),914925.655457
+Stock in use: Textiles,,EOL polymers: PUR,(other),43175.9928525
+Stock in use: Textiles,,EOL polymers: FibrePPA,(other),43132816.8597
+Stock in use: Other,,EOL polymers: HDPE,(other),246170.047476
+Stock in use: Other,,EOL polymers: LDPE,(other),949513.040265
+Stock in use: Other,,EOL polymers: LLDPE,(other),140668.598558
+Stock in use: Other,,EOL polymers: PP,(other),6646591.28185
+Stock in use: Other,,EOL polymers: PS,(other),281337.197115
+Stock in use: Other,,EOL polymers: PVC,(other),2567201.92368
+Stock in use: Other,,EOL polymers: PUR,(other),1441853.13522
+Stock in use: Other,,EOL polymers: FibrePPA,(other),12097499.476
+Stock in use: Other,,EOL polymers: Other,(other),10866649.2386
+EOL polymers: HDPE,,Mixed polymers,(other),29462580.9312
+EOL polymers: HDPE,,Mechanical recycling,(other),12626820.3991
+EOL polymers: LDPE,,Mixed polymers,(other),12085860.7794
+EOL polymers: LDPE,,Mechanical recycling,(other),5179654.61975
+EOL polymers: LLDPE,,Mixed polymers,(other),36987960.0982
+EOL polymers: LLDPE,,Mechanical recycling,(other),373615.758568
+EOL polymers: PP,,Mixed polymers,(other),64916120.4081
+EOL polymers: PS,,Mixed polymers,(other),9533661.20203
+EOL polymers: PVC,,Mixed polymers,(other),14733344.0265
+EOL polymers: PVC,,Mechanical recycling,(other),6314290.29709
+EOL polymers: PET,,Mixed polymers,(other),29909039.9966
+EOL polymers: PUR,,Mixed polymers,(other),4368585.27642
+EOL polymers: Rubber,,Mixed polymers,(other),11926956.8699
+EOL polymers: FibrePPA,,Mixed polymers,(other),60020950.6662
+EOL polymers: Other,,Mixed polymers,(other),29843097.178
+Mixed polymers,,Final treatment: Landfilling,(other),165105231.848
+Mixed polymers,,Final treatment: Incineration,(other),63468701.1175
+Mixed polymers,,Final treatment: Mismanagement,(other),75214224.4666
+Mechanical recycling,Waste,(elsewhere),Other,9185392.90293
+Mechanical recycling,Recycled polymers,(elsewhere),Polyethylenes,11362556.7359
+Mechanical recycling,Recycled polymers,(elsewhere),Other polymers,3946431.43568

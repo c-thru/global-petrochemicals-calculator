@@ -1,0 +1,7 @@
+{
+  "units": {
+    "GHG_total": "GtCO2e per year",
+    "biomass_feedstock": "Mt per year",
+    "fossil_feedstock": "Mt per year"
+  }
+}

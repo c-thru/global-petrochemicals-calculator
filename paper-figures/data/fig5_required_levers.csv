@@ -1,0 +1,115 @@
+threshold_MtCO2e,n_solutions_below,lever_id,lever_label,levels_enumerated,levels_in_solutions_below,required_level
+600,13507,ccs_utility_combustion,Emissions mitigation (CCS utility combustion),1/4,1/4,
+600,13507,ccs_process_emissions,Emissions mitigation (CCS process emissions),1/4,1/4,
+600,13507,ccs_incineration,Emissions mitigation (CCS incineration),1/4,1/4,
+600,13507,olefins_paraffins_mix,Feedstock mix: ethane/naphtha,1/2,1/2,
+600,13507,blue_hydrogen_capacity,Increase capacity: blue H2,1/3,1/3,
+600,13507,green_hydrogen_capacity,Increase capacity: green H2,1/4,1/4,
+600,13507,electricity_emission_factor,Grid decarbonisation,1/4,1/4,
+600,13507,frac_of_biomass_feedstock,Feedstock mix: biomass sources,1/4,1/4,
+600,13507,biosyngas_capacity,Increase capacity: biosyngas,1/4,1/4,
+600,13507,bioethanol_capacity,Increase capacity: bioethanol,1/4,1/4,
+600,13507,xylenes_methyl_alcohol_capacity,Increase capacity: MTA,1/4,1/4,
+600,13507,ethylene_methanol_capacity,Increase capacity: MTO,1/4,1/4,
+600,13507,final_treatment,Final treatment route,1/4,1/4,
+600,13507,recycling,Increase capacity: recycling,1/4,1/4,
+600,13507,extra_demand,Reduce demand (other),1/4,1/4,
+600,13507,product_demand,Reduce demand (polymers),1/4,1/4,
+600,13507,fertiliser_production,Emissions mitigation (fertiliser production),1/4,1/4,
+600,13507,fertiliser_use_phase,Emissions mitigation (fertilisers on fields),1/2,1/2,
+600,13507,fertiliser_demand,Reduce demand (fertilisers),1/3,1/3,
+500,5946,ccs_utility_combustion,Emissions mitigation (CCS utility combustion),1/4,1/4,
+500,5946,ccs_process_emissions,Emissions mitigation (CCS process emissions),1/4,1/4,
+500,5946,ccs_incineration,Emissions mitigation (CCS incineration),1/4,1/4,
+500,5946,olefins_paraffins_mix,Feedstock mix: ethane/naphtha,1/2,1/2,
+500,5946,blue_hydrogen_capacity,Increase capacity: blue H2,1/3,1/3,
+500,5946,green_hydrogen_capacity,Increase capacity: green H2,1/4,1/4,
+500,5946,electricity_emission_factor,Grid decarbonisation,1/4,1/4,
+500,5946,frac_of_biomass_feedstock,Feedstock mix: biomass sources,1/4,1/4,
+500,5946,biosyngas_capacity,Increase capacity: biosyngas,1/4,1/4,
+500,5946,bioethanol_capacity,Increase capacity: bioethanol,1/4,1/4,
+500,5946,xylenes_methyl_alcohol_capacity,Increase capacity: MTA,1/4,1/4,
+500,5946,ethylene_methanol_capacity,Increase capacity: MTO,1/4,1/4,
+500,5946,final_treatment,Final treatment route,1/4,1/4,
+500,5946,recycling,Increase capacity: recycling,1/4,1/4,
+500,5946,extra_demand,Reduce demand (other),1/4,1/4,
+500,5946,product_demand,Reduce demand (polymers),1/4,1/4,
+500,5946,fertiliser_production,Emissions mitigation (fertiliser production),1/4,1/4,
+500,5946,fertiliser_use_phase,Emissions mitigation (fertilisers on fields),1/2,1/2,
+500,5946,fertiliser_demand,Reduce demand (fertilisers),1/3,3,3
+400,2200,ccs_utility_combustion,Emissions mitigation (CCS utility combustion),1/4,1/4,
+400,2200,ccs_process_emissions,Emissions mitigation (CCS process emissions),1/4,1/4,
+400,2200,ccs_incineration,Emissions mitigation (CCS incineration),1/4,1/4,
+400,2200,olefins_paraffins_mix,Feedstock mix: ethane/naphtha,1/2,1/2,
+400,2200,blue_hydrogen_capacity,Increase capacity: blue H2,1/3,1/3,
+400,2200,green_hydrogen_capacity,Increase capacity: green H2,1/4,1/4,
+400,2200,electricity_emission_factor,Grid decarbonisation,1/4,1/4,
+400,2200,frac_of_biomass_feedstock,Feedstock mix: biomass sources,1/4,1/4,
+400,2200,biosyngas_capacity,Increase capacity: biosyngas,1/4,1/4,
+400,2200,bioethanol_capacity,Increase capacity: bioethanol,1/4,1/4,
+400,2200,xylenes_methyl_alcohol_capacity,Increase capacity: MTA,1/4,1/4,
+400,2200,ethylene_methanol_capacity,Increase capacity: MTO,1/4,1/4,
+400,2200,final_treatment,Final treatment route,1/4,1/4,
+400,2200,recycling,Increase capacity: recycling,1/4,1/4,
+400,2200,extra_demand,Reduce demand (other),1/4,1/4,
+400,2200,product_demand,Reduce demand (polymers),1/4,1/4,
+400,2200,fertiliser_production,Emissions mitigation (fertiliser production),1/4,4,4
+400,2200,fertiliser_use_phase,Emissions mitigation (fertilisers on fields),1/2,1/2,
+400,2200,fertiliser_demand,Reduce demand (fertilisers),1/3,3,3
+300,603,ccs_utility_combustion,Emissions mitigation (CCS utility combustion),1/4,1/4,
+300,603,ccs_process_emissions,Emissions mitigation (CCS process emissions),1/4,1/4,
+300,603,ccs_incineration,Emissions mitigation (CCS incineration),1/4,1/4,
+300,603,olefins_paraffins_mix,Feedstock mix: ethane/naphtha,1/2,1/2,
+300,603,blue_hydrogen_capacity,Increase capacity: blue H2,1/3,1/3,
+300,603,green_hydrogen_capacity,Increase capacity: green H2,1/4,1/4,
+300,603,electricity_emission_factor,Grid decarbonisation,1/4,1/4,
+300,603,frac_of_biomass_feedstock,Feedstock mix: biomass sources,1/4,1/4,
+300,603,biosyngas_capacity,Increase capacity: biosyngas,1/4,4,4
+300,603,bioethanol_capacity,Increase capacity: bioethanol,1/4,1/4,
+300,603,xylenes_methyl_alcohol_capacity,Increase capacity: MTA,1/4,1/4,
+300,603,ethylene_methanol_capacity,Increase capacity: MTO,1/4,1/4,
+300,603,final_treatment,Final treatment route,1/4,1/4,
+300,603,recycling,Increase capacity: recycling,1/4,1/4,
+300,603,extra_demand,Reduce demand (other),1/4,1/4,
+300,603,product_demand,Reduce demand (polymers),1/4,1/4,
+300,603,fertiliser_production,Emissions mitigation (fertiliser production),1/4,4,4
+300,603,fertiliser_use_phase,Emissions mitigation (fertilisers on fields),1/2,1/2,
+300,603,fertiliser_demand,Reduce demand (fertilisers),1/3,3,3
+200,130,ccs_utility_combustion,Emissions mitigation (CCS utility combustion),1/4,4,4
+200,130,ccs_process_emissions,Emissions mitigation (CCS process emissions),1/4,1/4,
+200,130,ccs_incineration,Emissions mitigation (CCS incineration),1/4,1/4,
+200,130,olefins_paraffins_mix,Feedstock mix: ethane/naphtha,1/2,1/2,
+200,130,blue_hydrogen_capacity,Increase capacity: blue H2,1/3,1/3,
+200,130,green_hydrogen_capacity,Increase capacity: green H2,1/4,1,1
+200,130,electricity_emission_factor,Grid decarbonisation,1/4,4,4
+200,130,frac_of_biomass_feedstock,Feedstock mix: biomass sources,1/4,1/4,
+200,130,biosyngas_capacity,Increase capacity: biosyngas,1/4,4,4
+200,130,bioethanol_capacity,Increase capacity: bioethanol,1/4,1/4,
+200,130,xylenes_methyl_alcohol_capacity,Increase capacity: MTA,1/4,1/4,
+200,130,ethylene_methanol_capacity,Increase capacity: MTO,1/4,1/4,
+200,130,final_treatment,Final treatment route,1/4,1/4,
+200,130,recycling,Increase capacity: recycling,1/4,1/4,
+200,130,extra_demand,Reduce demand (other),1/4,1/4,
+200,130,product_demand,Reduce demand (polymers),1/4,4,4
+200,130,fertiliser_production,Emissions mitigation (fertiliser production),1/4,4,4
+200,130,fertiliser_use_phase,Emissions mitigation (fertilisers on fields),1/2,2,2
+200,130,fertiliser_demand,Reduce demand (fertilisers),1/3,3,3
+100,12,ccs_utility_combustion,Emissions mitigation (CCS utility combustion),1/4,4,4
+100,12,ccs_process_emissions,Emissions mitigation (CCS process emissions),1/4,4,4
+100,12,ccs_incineration,Emissions mitigation (CCS incineration),1/4,1/4,
+100,12,olefins_paraffins_mix,Feedstock mix: ethane/naphtha,1/2,1/2,
+100,12,blue_hydrogen_capacity,Increase capacity: blue H2,1/3,1,1
+100,12,green_hydrogen_capacity,Increase capacity: green H2,1/4,1,1
+100,12,electricity_emission_factor,Grid decarbonisation,1/4,4,4
+100,12,frac_of_biomass_feedstock,Feedstock mix: biomass sources,1/4,4,4
+100,12,biosyngas_capacity,Increase capacity: biosyngas,1/4,4,4
+100,12,bioethanol_capacity,Increase capacity: bioethanol,1/4,4,4
+100,12,xylenes_methyl_alcohol_capacity,Increase capacity: MTA,1/4,4,4
+100,12,ethylene_methanol_capacity,Increase capacity: MTO,1/4,1/4,
+100,12,final_treatment,Final treatment route,1/4,1/4,
+100,12,recycling,Increase capacity: recycling,1/4,4,4
+100,12,extra_demand,Reduce demand (other),1/4,4,4
+100,12,product_demand,Reduce demand (polymers),1/4,4,4
+100,12,fertiliser_production,Emissions mitigation (fertiliser production),1/4,4,4
+100,12,fertiliser_use_phase,Emissions mitigation (fertilisers on fields),1/2,2,2
+100,12,fertiliser_demand,Reduce demand (fertilisers),1/3,3,3

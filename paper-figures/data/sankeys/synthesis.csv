@@ -1,0 +1,108 @@
+source,via,target,material,value
+(elsewhere),Ammonia,Hydrogen cyanide,Inorganic chemicals,10927927.191
+(elsewhere),Natural gas,Hydrogen cyanide,Fossil feedstocks,10927927.191
+Hydrogen cyanide,,Hexamethylenediamine,Organic chemicals,16907671.0131
+(elsewhere),Methanol,Acetic acid,Syngas / methyl alcohol,598813.348381
+(elsewhere),Other,Acetic acid,Other,521189.395813
+Acetic acid,,Isophthalic acid,Organic chemicals,1108913.60811
+Acetic acid,Other outputs,(elsewhere),Other,22178.2721622
+(elsewhere),Propylene,Propylene oxide,Propylene,3842776.15614
+(elsewhere),Hydrogen,Propylene oxide,(other),312784.105733
+(elsewhere),Oxygen,Propylene oxide,Other,3574675.49409
+Propylene oxide,,Polyols,Organic chemicals,4468344.36761
+(elsewhere),Ethylene,Ethylene oxide,Ethylene,397186.16601
+(elsewhere),Oxygen,Ethylene oxide,Other,417045.47431
+Ethylene oxide,,Polyols,Organic chemicals,496482.707512
+(elsewhere),Benzene,Cyclohexane,BTX,2648868.45872
+(elsewhere),Other,Cyclohexane,Other,197256.16182
+Cyclohexane,,Adipic acid,Organic chemicals,2817945.16885
+Cyclohexane,Other outputs,(elsewhere),Other,28179.4516885
+(elsewhere),Ethylene,Other intermediates,Ethylene,78617.1944315
+(elsewhere),Propylene,Other intermediates,Propylene,78617.1944315
+(elsewhere),Butadiene,Other intermediates,Organic chemicals,78617.1944315
+(elsewhere),Butylenes,Other intermediates,Organic chemicals,78617.1944315
+(elsewhere),Benzene,Other intermediates,BTX,78617.1944315
+(elsewhere),Toluene,Other intermediates,BTX,78617.1944315
+(elsewhere),Xylenes,Other intermediates,BTX,78617.1944315
+Other intermediates,,Polyols,Organic chemicals,148944.812254
+Other intermediates,,Polymerisation: PUR,Organic chemicals,75224.6526534
+Other intermediates,,Polymerisation: FibrePPA,Organic chemicals,326151.06121
+(elsewhere),Ethylene,Styrene,Ethylene,10154665.3783
+(elsewhere),Benzene,Styrene,BTX,28650663.0316
+Styrene,,Polymerisation: PS,Organic chemicals,10413460.1338
+Styrene,,Polymerisation: Rubber,Organic chemicals,4084825.64725
+Styrene,,Polymerisation: Other,Organic chemicals,21768376.2842
+Styrene,Other outputs,(elsewhere),Other,2538666.34456
+(elsewhere),Ethylene,Vinyl chloride,Ethylene,20896592.1417
+(elsewhere),Inorganic acids,Vinyl chloride,(other),27293508.1034
+(elsewhere),Oxygen,Vinyl chloride,Other,5970454.89762
+(elsewhere),Chlorine,Vinyl chloride,(other),26440585.9752
+Vinyl chloride,,Polymerisation: PVC,Organic chemicals,42646106.4116
+Vinyl chloride,Other outputs,(elsewhere),Other,11514448.7311
+Vinyl chloride,Other outputs,(elsewhere),(other),27719969.1675
+(elsewhere),Xylenes,Isophthalic acid,BTX,7540612.53517
+(elsewhere),Other,Isophthalic acid,Other,4657437.15407
+Isophthalic acid,,Polymerisation: FibrePPA,Organic chemicals,11089136.0811
+(elsewhere),Toluene,Toluene diisocyanate,BTX,1613568.79941
+(elsewhere),Nitric acid,Toluene diisocyanate,(other),2816410.99534
+(elsewhere),Chlorine,Toluene diisocyanate,(other),2669722.92267
+(elsewhere),Other,Toluene diisocyanate,Other,1378867.88313
+Toluene diisocyanate,,Polymerisation: PUR,Organic chemicals,2933761.45348
+Toluene diisocyanate,Other outputs,(elsewhere),Other,2464359.62092
+(elsewhere),Ethylene,Ethylene glycol,Ethylene,6101453.3158
+(elsewhere),Oxygen,Ethylene glycol,Other,3457490.21229
+(elsewhere),Other,Ethylene glycol,Other,3965944.65527
+Ethylene glycol,,Polymerisation: PET,Organic chemicals,10169088.8597
+Ethylene glycol,Other outputs,(elsewhere),Other,2542272.21492
+Ethylene glycol,Other outputs,(elsewhere),(other),813527.108774
+(elsewhere),Xylenes,TPA and plasticisers,BTX,36663872.1463
+(elsewhere),Oxygen,TPA and plasticisers,Other,33380540.3123
+TPA and plasticisers,,Polymerisation: PET,Organic chemicals,26020903.8468
+TPA and plasticisers,,Polymerisation: FibrePPA,Organic chemicals,28701293.3864
+TPA and plasticisers,Other outputs,(elsewhere),Other,13680549.3083
+TPA and plasticisers,Other outputs,(elsewhere),(other),4377775.77866
+(elsewhere),Butadiene,Hexamethylenediamine,Organic chemicals,16907671.0131
+(elsewhere),Other,Hexamethylenediamine,Other,7827625.46903
+Hexamethylenediamine,,Polymerisation: FibrePPA,Organic chemicals,31310501.8761
+Hexamethylenediamine,Other outputs,(elsewhere),Other,626210.037522
+(elsewhere),Nitric acid,Adipic acid,(other),2113458.87664
+(elsewhere),Inorganic acids,Adipic acid,(other),1565525.09381
+(elsewhere),Oxygen,Adipic acid,Other,1056729.43832
+(elsewhere),Other,Adipic acid,Other,587071.910177
+Adipic acid,,Polymerisation: FibrePPA,Organic chemicals,3913812.73451
+Adipic acid,Other outputs,(elsewhere),Other,4031227.11655
+Adipic acid,Other outputs,(elsewhere),(other),195690.636726
+(elsewhere),Propylene,Acrylonitrile,Propylene,10406811.4692
+(elsewhere),Ammonia,Acrylonitrile,Inorganic chemicals,4200914.72151
+(elsewhere),Inorganic acids,Acrylonitrile,(other),954753.345799
+Acrylonitrile,,Hydrogen cyanide,Organic chemicals,95475.3345799
+Acrylonitrile,,Polymerisation: Other,Organic chemicals,9547533.45799
+(elsewhere),Other,Polyols,Other,198593.083005
+Polyols,,Polymerisation: PUR,Organic chemicals,4964827.07512
+Polyols,Other outputs,(elsewhere),Other,49648.2707512
+(elsewhere),Ethylene,Polymerisation: HDPE,Ethylene,45648475.6464
+Polymerisation: HDPE,,(elsewhere),Other,1304242.16132
+Polymerisation: HDPE,,(elsewhere),Polyethylenes,43474738.7108
+(elsewhere),Ethylene,Polymerisation: LDPE,Ethylene,16088391.7949
+Polymerisation: LDPE,,(elsewhere),Other,468593.935775
+Polymerisation: LDPE,,(elsewhere),Polyethylenes,15619797.8592
+(elsewhere),Ethylene,Polymerisation: LLDPE,Ethylene,38233565.9048
+(elsewhere),Butylenes,Polymerisation: LLDPE,Organic chemicals,3153283.78596
+Polymerisation: LLDPE,,(elsewhere),Polyethylenes,39416047.3246
+(elsewhere),Propylene,Polymerisation: PP,Propylene,73499175.1489
+Polymerisation: PP,,(elsewhere),Other,1441160.29704
+Polymerisation: PP,,(elsewhere),Polypropylene,72058014.8519
+Polymerisation: PS,,(elsewhere),Other,204185.49282
+Polymerisation: PS,,(elsewhere),Other polymers,10209274.641
+Polymerisation: PVC,,(elsewhere),Other,1242119.60422
+Polymerisation: PVC,,(elsewhere),Other polymers,41403986.8073
+Polymerisation: PET,,(elsewhere),Other,6280907.82509
+Polymerisation: PET,,(elsewhere),Other polymers,29909084.8814
+Polymerisation: PUR,,(elsewhere),Other polymers,7522465.26534
+(elsewhere),Butadiene,Polymerisation: Rubber,Organic chemicals,12581262.9935
+Polymerisation: Rubber,,(elsewhere),Other,326786.05178
+Polymerisation: Rubber,,(elsewhere),Other polymers,16339302.589
+(elsewhere),Other inputs,Polymerisation: FibrePPA,Other,30136358.0558
+Polymerisation: FibrePPA,,(elsewhere),Other polymers,65230212.2419
+(elsewhere),Butadiene,Polymerisation: Other,Organic chemicals,7638026.76639
+Polymerisation: Other,,(elsewhere),Other polymers,38190133.8319

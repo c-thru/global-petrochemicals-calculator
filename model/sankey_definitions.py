@@ -356,6 +356,33 @@ palette = {
 }
 
 
+# Labels used in the diagrams for chemicals whose model ids are not readable
+DISPLAY_NAMES = {
+    "PureHydrogen": "Hydrogen",
+    "MethylAlcohol": "Methanol",
+    "NaturalGas": "Natural gas",
+    "SodiumHydroxide": "Sodium hydroxide",
+    "NitricAcid": "Nitric acid",
+    "InorganicAcids": "Inorganic acids",
+    "PureOxygen": "Oxygen",
+    "HydrogenCyanide": "Hydrogen cyanide",
+    "AceticAcid": "Acetic acid",
+    "PropyleneOxide": "Propylene oxide",
+    "EthyleneOxide": "Ethylene oxide",
+    "OtherIntermediateOrganicChemicals": "Other intermediates",
+    "VinylChloride": "Vinyl chloride",
+    "IsophthalicAcid": "Isophthalic acid",
+    "TolueneDiisocyanate": "Toluene diisocyanate",
+    "EthyleneGlycol": "Ethylene glycol",
+    "TerephthalicAcidPhthalicAnhydrideDioctylPhthalate": "TPA and plasticisers",
+    "AdipicAcid": "Adipic acid",
+}
+
+
+def display_name(object_id):
+    return DISPLAY_NAMES.get(object_id, object_id)
+
+
 def define_overall_sdd():
     """High-level diagram that includes everything."""
 
@@ -398,7 +425,7 @@ def define_overall_sdd():
                     ("Coal", ["CoalGasificationToSyngas"]),
                     ("Water", ["WaterElectrolysisForHydrogen"]),
                     ("CO2", ["CapturedCarbonDioxide"]),
-                    ("H2", [
+                    ("Hydrogen", [
                         "CarbonDioxideHydrogenationToMethylAlcohol",
                         "PureHydrogen",
                     ]),
@@ -420,12 +447,12 @@ def define_overall_sdd():
         # methyl alcohol
         "SyngasMethylAlcohol": ProcessGroup(
             ["Syngas", "MethylAlcoholSynthesis", "MethylAlcohol"],
-            title="Syngas / methyl alcohol",
+            title="Methanol",
         ),
         # "CarbonDioxideHydrogenationToMethylAlcohol": ProcessGroup(
         #     ["CarbonDioxideHydrogenationToMethylAlcohol"], title="CO2 hydrogenation"
         # ),
-        "EthylAlcohol": ProcessGroup(["EthylAlcohol"], title="Ethyl alcohol"),
+        "EthylAlcohol": ProcessGroup(["EthylAlcohol"], title="Ethanol"),
         # Main processes
         "Paraffins": ProcessGroup(
             ["Ethane", "Propane", "Butane", "Naphtha"],
@@ -453,7 +480,7 @@ def define_overall_sdd():
                 "DisproportionationOfTolueneForXylenes",
                 "DealkylationOfTolueneForBenzene",
             ],
-            title="from paraffins",
+            title="Primary chemical production",
         ),
         "MTX": ProcessGroup(
             [
@@ -464,11 +491,12 @@ def define_overall_sdd():
             title="MTX",
         ),
         "AmmoniaProduction": ProcessGroup(
-            ["SyngasToAmmoniaProduction"], title="Ammonia production"
+            ["SyngasToAmmoniaProduction"], title="Ammonia"
         ),
         "PrimaryChemicals": ProcessGroup(
             primary_chemicals + BTX,
             # primary_chemicals_partition,
+            title="Primary chemicals",
         ),
         # "BTX": ProcessGroup(
         #     BTX,
@@ -503,14 +531,16 @@ def define_overall_sdd():
             + eol_processes
             + [f"{polymer}AtEOL" for polymer in polymer_objects]
             + [f"Mixing{polymer}AtEOL" for polymer in polymer_objects]
-            + ["MixedPolymersAtEOL"]
+            + ["MixedPolymersAtEOL"],
+            title="Stock in use",
         ),
         # End of life processing
-        "ChemicalRecycling": ProcessGroup(chemical_recycling),
+        "ChemicalRecycling": ProcessGroup(chemical_recycling, title="Chemical recycling"),
         "MechanicalRecycling": ProcessGroup(
-            [f"MechanicalRecyclingOf{polymer}AtEOL" for polymer in polymer_objects]
+            [f"MechanicalRecyclingOf{polymer}AtEOL" for polymer in polymer_objects],
+            title="Mech. recycling",
         ),
-        "FinalTreatment": ProcessGroup(final_treatment),
+        "FinalTreatment": ProcessGroup(final_treatment, title="Final treatment"),
         # Waypoints
         "wpt3": Waypoint(title="", direction="L"),
         "wpt4": Waypoint(title="", direction="L"),
@@ -795,7 +825,7 @@ def define_overall_sdd():
 def define_lifecycle_sdd():
     nodes = {
         # Inputs
-        "PrimaryChemicals": Waypoint(primary_chemicals_partition),
+        "PrimaryChemicals": Waypoint(primary_chemicals_partition, title=""),
         "OtherInputs": Waypoint(title="Other inputs"),
         # Production processes
         "OrganicChemicals": ProcessGroup(
@@ -805,7 +835,7 @@ def define_lifecycle_sdd():
             polymerisation_processes,
             Partition.Simple(
                 "process",
-                [(" " * (i + 1), [v]) for i, v in enumerate(polymerisation_processes)],
+                [(short, [full]) for short, full in zip(polymer_objects_short, polymerisation_processes)],
             ),
             title="Polymerisation",
         ),
@@ -838,14 +868,16 @@ def define_lifecycle_sdd():
             + eol_processes
             + [f"{polymer}AtEOL" for polymer in polymer_objects]
             + [f"Mixing{polymer}AtEOL" for polymer in polymer_objects]
-            + ["MixedPolymersAtEOL"]
+            + ["MixedPolymersAtEOL"],
+            title="Stock in use",
         ),
         # End of life processing
-        "ChemicalRecycling": ProcessGroup(chemical_recycling),
+        "ChemicalRecycling": ProcessGroup(chemical_recycling, title="Chemical recycling"),
         "MechanicalRecycling": ProcessGroup(
-            [f"MechanicalRecyclingOf{polymer}AtEOL" for polymer in polymer_objects]
+            [f"MechanicalRecyclingOf{polymer}AtEOL" for polymer in polymer_objects],
+            title="Mech. recycling",
         ),
-        "FinalTreatment": ProcessGroup(final_treatment),
+        "FinalTreatment": ProcessGroup(final_treatment, title="Final treatment"),
         # Waypoints
         "wpt1": Waypoint(title="", direction="L"),
         "wpt2": Waypoint(title="", direction="L"),
@@ -861,27 +893,38 @@ def define_lifecycle_sdd():
                     ("  ", ["Propylene"]),
                     ("   ", ["Butadiene", "Butylenes", "BTX"]),
                 ],
-            )
+            ),
+            # Only routes links: their material is already shown at PrimaryChemicals
+            title="",
         ),
         "Waste": Waypoint(),
     }
+    # Inputs shown as "Other inputs".  The catch-all bundles via "PrimaryChemicals"
+    # below explicitly exclude these, so that each flow is in exactly one bundle
+    # (overlapping Elsewhere bundles are ambiguous: some floweaver versions draw
+    # such flows twice).
+    other_inputs_organic = ["PureOxygen", "OtherInorganicPrimaryChemicals", "InorganicAcids", "Chlorine",
+                            "NitricAcid", "Water", "Ammonia", "OtherIndustrialGases"]
+    other_inputs_polymerisation = ["PureOxygen", "OtherInorganicPrimaryChemicals", "InorganicAcids",
+                                   "Chlorine", "NitricAcid", "Water", "Ammonia"]
     bundles = [
         Bundle(
             Elsewhere,
             "OrganicChemicals",
             waypoints=["OtherInputs"],
-            flow_selection='material in ["PureOxygen", "OtherInorganicPrimaryChemicals", "InorganicAcids", "Chlorine", "NitricAcid", "Water", "Ammonia", "OtherIndustrialGases"]',
+            flow_selection=f"material in {other_inputs_organic!r}",
         ),
         Bundle(
             Elsewhere,
             "Polymerisation",
             waypoints=["OtherInputs", "wpt5"],
-            flow_selection='material in ["PureOxygen", "OtherInorganicPrimaryChemicals", "InorganicAcids", "Chlorine", "NitricAcid", "Water", "Ammonia"]',
+            flow_selection=f"material in {other_inputs_polymerisation!r}",
         ),
         Bundle(
             Elsewhere,
             "OrganicChemicals",
             waypoints=["PrimaryChemicals"],
+            flow_selection=f"material not in {other_inputs_organic!r}",
         ),
         Bundle(
             "OrganicChemicals",
@@ -896,7 +939,8 @@ def define_lifecycle_sdd():
             flow_selection='material in ["WasteOtherChemicals", "Water"]',
         ),
         Bundle(
-            Elsewhere, "Polymerisation", waypoints=["PrimaryChemicals", "PrimaryWpt"]
+            Elsewhere, "Polymerisation", waypoints=["PrimaryChemicals", "PrimaryWpt"],
+            flow_selection=f"material not in {other_inputs_polymerisation!r}",
         ),
         # Bundle("OrganicChemicalsSynthesis", "OrganicChemicals"),
         Bundle("OrganicChemicals", "Polymerisation"),
@@ -978,12 +1022,14 @@ def define_eol_sdd():
         ),
         "EOLMixing": ProcessGroup(
             [f"Mixing{polymer}AtEOL" for polymer in polymer_objects]
-            + ["MixedPolymersAtEOL"]
+            + ["MixedPolymersAtEOL"],
+            title="Mixed polymers",
         ),
         "MechanicalRecycling": ProcessGroup(
-            [f"MechanicalRecyclingOf{polymer}AtEOL" for polymer in polymer_objects]
+            [f"MechanicalRecyclingOf{polymer}AtEOL" for polymer in polymer_objects],
+            title="Mechanical recycling",
         ),
-        "ChemicalRecycling": ProcessGroup(chemical_recycling),
+        "ChemicalRecycling": ProcessGroup(chemical_recycling, title="Chemical recycling"),
         "FinalTreatment": ProcessGroup(
             final_treatment,
             Partition.Simple("process", final_treatment),
@@ -1077,16 +1123,18 @@ def define_chemical_synthesis_sdd():
         "Water",
     ]
     nodes2 = {
-        "PrimaryChemicals": Waypoint(Partition.Simple("material", primary_inputs)),
+        "PrimaryChemicals": Waypoint(
+            Partition.Simple("material", [(display_name(x), [x]) for x in primary_inputs]),
+            title="",
+        ),
         "InorganicChemicals": Waypoint(
             Partition.Simple(
                 "material",
                 [
-                    "SodiumHydroxide",
-                    "NitricAcid",
-                    "InorganicAcids",
-                    "PureOxygen",
-                    "Chlorine",
+                    *[
+                        (display_name(x), [x])
+                        for x in ["SodiumHydroxide", "NitricAcid", "InorganicAcids", "PureOxygen", "Chlorine"]
+                    ],
                     (
                         "Other",
                         [
@@ -1097,19 +1145,21 @@ def define_chemical_synthesis_sdd():
                     ),
                 ],
             ),
+            title="",
         ),
         "OrganicChemicalsSynthesis1": ProcessGroup(
             organic_chemicals_synthesis1 + list(organic_chemicals1.values()),
             Partition.Simple(
                 "process",
                 [
-                    (chemical, [synthesis_process, chemical])
+                    (display_name(chemical), [synthesis_process, chemical])
                     for chemical, synthesis_process in (
                         (organic_chemicals1[synthesis_process], synthesis_process)
                         for synthesis_process in organic_chemicals_synthesis1
                     )
                 ],
             ),
+            title="",
         ),
         # Grouped version
         "OrganicChemicalsSynthesis2": ProcessGroup(
@@ -1117,13 +1167,14 @@ def define_chemical_synthesis_sdd():
             Partition.Simple(
                 "process",
                 [
-                    (chemical, [synthesis_process, chemical])
+                    (display_name(chemical), [synthesis_process, chemical])
                     for chemical, synthesis_process in (
                         (organic_chemicals2[synthesis_process], synthesis_process)
                         for synthesis_process in organic_chemicals_synthesis2
                     )
                 ],
             ),
+            title="",
         ),
         # # Ungrouped version
         # "OrganicChemicalsSynthesis2": ProcessGroup(
@@ -1162,8 +1213,8 @@ def define_chemical_synthesis_sdd():
             ),
             title="Polymerisation",
         ),
-        "OtherInputs": Waypoint(),
-        "OtherOutputs": Waypoint(),
+        "OtherInputs": Waypoint(title="Other inputs"),
+        "OtherOutputs": Waypoint(title="Other outputs"),
         "wpt_OtherOutputs": Waypoint(title=""),
         "wpt1": Waypoint(title=""),
         "wpt2": Waypoint(title=""),
@@ -1488,7 +1539,7 @@ def define_feedstock_sdd():
             "EthylAlcoholSynthesisFromSugarcane",
             "EthylAlcoholSynthesisFromSugarcaneBagasse",
             "EthylAlcoholSynthesisFromWheatStraw",
-        ]),
+        ], title="Ethanol synthesis"),
         "Syngas": ProcessGroup(["Syngas"]),
         "MethylAlcohol": ProcessGroup(
             ["MethylAlcoholSynthesis", "MethylAlcohol"],
@@ -1500,7 +1551,7 @@ def define_feedstock_sdd():
         "CarbonDioxideHydrogenationToMethylAlcohol": ProcessGroup(
             ["CarbonDioxideHydrogenationToMethylAlcohol"], title="CO2 hydrogenation"
         ),
-        "EthylAlcohol": ProcessGroup(["EthylAlcohol"], title="Ethyl alcohol"),
+        "EthylAlcohol": ProcessGroup(["EthylAlcohol"], title="Ethanol"),
         # "DehydrationOfEthylAlcohol": ProcessGroup(
         #     ["DehydrationOfEthylAlcohol"], title="Dehydration"
         # ),
@@ -1573,6 +1624,12 @@ def define_feedstock_sdd():
         "wpt_loop_paraffins_1": Waypoint(title="", direction="L"),
         "wpt_loop_paraffins_2": Waypoint(title="", direction="L"),
     }
+    # Inputs shown as "Other inputs" (each also excluded from the matching
+    # catch-all bundle via "Feedstocks" below)
+    other_inputs_ethanol = ["OtherInorganicPrimaryChemicals", "Enzymes", "InorganicAcids", "VegetableOil",
+                            "Yeast", "Nutrients", "Ammonia"]
+    other_inputs_gasification = ["PureOxygen"]
+    other_inputs_reforming = ["PureOxygen"]
     bundles = [
         # Bundle(Elsewhere, "MethylAlcoholSynthesis", waypoints=["Feedstocks", "wpt1"]),
         # Bundle(
@@ -1600,35 +1657,41 @@ def define_feedstock_sdd():
         Bundle(
             Elsewhere,
             "EthylAlcoholSynthesis",
-            flow_selection=f"material in ['OtherInorganicPrimaryChemicals', 'Enzymes', 'InorganicAcids', 'VegetableOil', 'Yeast', 'Nutrients', 'Ammonia']",
+            flow_selection=f"material in {other_inputs_ethanol!r}",
             waypoints=["OtherInputs"],
         ),
         Bundle(
             Elsewhere,
             "Gasification",
-            flow_selection=f"material in ['PureOxygen']",
+            flow_selection=f"material in {other_inputs_gasification!r}",
             waypoints=["OtherInputs"],
         ),
         Bundle(
             Elsewhere,
             "Reforming",
-            flow_selection=f"material in ['PureOxygen']",
+            flow_selection=f"material in {other_inputs_reforming!r}",
             waypoints=["OtherInputs"],
         ),
+        # Catch-all bundles exclude the "Other inputs" above, so that each flow is in
+        # exactly one bundle (overlapping Elsewhere bundles are ambiguous: some
+        # floweaver versions draw such flows twice)
         Bundle(
             Elsewhere,
             "EthylAlcoholSynthesis",
             waypoints=["Feedstocks"],
+            flow_selection=f"material not in {other_inputs_ethanol!r}",
         ),
         Bundle(
             Elsewhere,
             "Gasification",
             waypoints=["Feedstocks"],
+            flow_selection=f"material not in {other_inputs_gasification!r}",
         ),
         Bundle(
             Elsewhere,
             "Reforming",
             waypoints=["Feedstocks"],
+            flow_selection=f"material not in {other_inputs_reforming!r}",
         ),
         Bundle(
             Elsewhere,
@@ -1747,7 +1810,7 @@ def define_primary_sdd():
                     ),
                     "CrudeOil",
                     (
-                        "NaturalGas",
+                        "Natural gas",
                         [
                             "NaturalGasSteamMethaneReformingToSyngas",
                             "NaturalGasSteamMethaneReformingToHydrogen",
@@ -1771,12 +1834,12 @@ def define_primary_sdd():
         # methyl alcohol
         "SyngasMethylAlcohol": ProcessGroup(
             ["Syngas", "MethylAlcoholSynthesis", "MethylAlcohol"],
-            title="Syngas / methyl alcohol",
+            title="Methanol",
         ),
         # "CarbonDioxideHydrogenationToMethylAlcohol": ProcessGroup(
         #     ["CarbonDioxideHydrogenationToMethylAlcohol"], title="CO2 hydrogenation"
         # ),
-        "EthylAlcohol": ProcessGroup(["EthylAlcohol"], title="Ethyl alcohol"),
+        "EthylAlcohol": ProcessGroup(["EthylAlcohol"], title="Ethanol"),
         # Main processes
         "Paraffins": ProcessGroup(
             ["Ethane", "Propane", "Butane", "Naphtha"],
@@ -1806,15 +1869,15 @@ def define_primary_sdd():
             Partition.Simple(
                 "process",
                 [
-                    "MethylAlcoholToOlefins",
-                    "MethylAlcoholToPropylene",
-                    "MethylAlcoholToAromatics",
+                    ("MTO", ["MethylAlcoholToOlefins"]),
+                    ("MTP", ["MethylAlcoholToPropylene"]),
+                    ("MTA", ["MethylAlcoholToAromatics"]),
                 ],
             ),
             title="MTX",
         ),
         "AmmoniaProduction": ProcessGroup(
-            ["SyngasToAmmoniaProduction"], title="Ammonia production"
+            ["SyngasToAmmoniaProduction"], title="Ammonia"
         ),
         # "FischerTropschSynthesisOfOlefinsFromSyngas",
         "Dehydrogenation": ProcessGroup(
@@ -1849,6 +1912,7 @@ def define_primary_sdd():
         "PrimaryChemicals": ProcessGroup(
             primary_chemicals,
             primary_chemicals_partition,
+            title="",
         ),
         "BTX": ProcessGroup(
             BTX,
@@ -1902,7 +1966,8 @@ def define_primary_sdd():
                         ],
                     ),
                 ],
-            )
+            ),
+            title="",
         ),
         # These are just to improve the layout of the diagram
         "FossilParaffins": Waypoint(

@@ -1,0 +1,1577 @@
+{
+ "format": "sankey-diagram/0.3-draft",
+ "nodes": [
+  {
+   "id": "Feedstocks^Biomass",
+   "title": "Biomass",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "Feedstocks",
+     "parts": {
+      "source": "Biomass"
+     }
+    }
+   }
+  },
+  {
+   "id": "Feedstocks^Natural gas",
+   "title": "Natural gas",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "Feedstocks",
+     "parts": {
+      "source": "Natural gas"
+     }
+    }
+   }
+  },
+  {
+   "id": "Feedstocks^Coal",
+   "title": "Coal",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "Feedstocks",
+     "parts": {
+      "source": "Coal"
+     }
+    }
+   }
+  },
+  {
+   "id": "Feedstocks^Water",
+   "title": "Water",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "Feedstocks",
+     "parts": {
+      "source": "Water"
+     }
+    }
+   }
+  },
+  {
+   "id": "OtherInputs^*",
+   "title": "Other inputs",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "OtherInputs",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "EthylAlcoholSynthesis^*",
+   "title": "Ethanol synthesis",
+   "data": {
+    "floweaver": {
+     "group": "EthylAlcoholSynthesis",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "Gasification^*",
+   "title": "Gasification",
+   "data": {
+    "floweaver": {
+     "group": "Gasification",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "Reforming^*",
+   "title": "Reforming",
+   "data": {
+    "floweaver": {
+     "group": "Reforming",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "Electrolysis^*",
+   "title": "Electrolysis",
+   "data": {
+    "floweaver": {
+     "group": "Electrolysis",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "EthylAlcohol^*",
+   "title": "Ethanol",
+   "data": {
+    "floweaver": {
+     "group": "EthylAlcohol",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "Syngas^*",
+   "title": "Syngas",
+   "data": {
+    "floweaver": {
+     "group": "Syngas",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "Hydrogen^*",
+   "title": "Hydrogen",
+   "data": {
+    "floweaver": {
+     "group": "Hydrogen",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "CarbonDioxideHydrogenationToMethylAlcohol^*",
+   "title": "CO2 hydrogenation",
+   "data": {
+    "floweaver": {
+     "group": "CarbonDioxideHydrogenationToMethylAlcohol",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "MethylAlcohol^*",
+   "title": "Methyl alcohol synthesis",
+   "data": {
+    "floweaver": {
+     "group": "MethylAlcohol",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "Products^Primary production",
+   "title": "Primary production",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "Products",
+     "parts": {
+      "target": "Primary production"
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Organic chemical synthesis",
+   "title": "Organic chemical synthesis",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "Products",
+     "parts": {
+      "target": "Organic chemical synthesis"
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Misc",
+   "title": "Misc",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "Products",
+     "parts": {
+      "target": "Misc"
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^Other demand",
+   "title": "Other demand",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "Products",
+     "parts": {
+      "target": "Other demand"
+     }
+    }
+   }
+  },
+  {
+   "id": "Products^_",
+   "title": "(other)",
+   "kind": "waypoint",
+   "hidden": true,
+   "data": {
+    "floweaver": {
+     "group": "Products",
+     "parts": {
+      "target": "_"
+     }
+    }
+   }
+  },
+  {
+   "id": "Waste^*",
+   "title": "Waste",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "Waste",
+     "parts": {}
+    }
+   }
+  }
+ ],
+ "links": [
+  {
+   "id": "* -> Feedstocks^Biomass -> EthylAlcoholSynthesis^* [Biomass]",
+   "source": null,
+   "target": "EthylAlcoholSynthesis^*",
+   "value": 3098734.740562,
+   "via": [
+    "Feedstocks^Biomass"
+   ],
+   "type": "Biomass",
+   "title": "Biomass",
+   "color": "#5acd73",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Biomass"
+     },
+     "bundles": [
+      "4"
+     ],
+     "sums": {
+      "value": 3098734.740562
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> OtherInputs^* -> EthylAlcoholSynthesis^* [Inorganic chemicals]",
+   "source": null,
+   "target": "EthylAlcoholSynthesis^*",
+   "value": 1396.60059856,
+   "via": [
+    "OtherInputs^*"
+   ],
+   "type": "Inorganic chemicals",
+   "title": "Inorganic chemicals",
+   "color": "#f99e9a",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Inorganic chemicals"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 1396.60059856
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> OtherInputs^* -> EthylAlcoholSynthesis^* [Other]",
+   "source": null,
+   "target": "EthylAlcoholSynthesis^*",
+   "value": 9102.936315633,
+   "via": [
+    "OtherInputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 9102.936315633
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> OtherInputs^* -> EthylAlcoholSynthesis^* [_]",
+   "source": null,
+   "target": "EthylAlcoholSynthesis^*",
+   "value": 1396.60059856,
+   "via": [
+    "OtherInputs^*"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 1396.60059856
+     }
+    }
+   }
+  },
+  {
+   "id": "EthylAlcoholSynthesis^* -> EthylAlcohol^* [Ethyl alcohol]",
+   "source": "EthylAlcoholSynthesis^*",
+   "target": "EthylAlcohol^*",
+   "value": 243158.91600039997,
+   "type": "Ethyl alcohol",
+   "title": "Ethyl alcohol",
+   "color": "#1b8f8e",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethyl alcohol"
+     },
+     "bundles": [
+      "12"
+     ],
+     "sums": {
+      "value": 243158.91600039997
+     }
+    }
+   }
+  },
+  {
+   "id": "EthylAlcoholSynthesis^* -> Waste^* -> * [_]",
+   "source": "EthylAlcoholSynthesis^*",
+   "target": null,
+   "value": 363492.185252,
+   "via": [
+    "Waste^*"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "20"
+     ],
+     "sums": {
+      "value": 363492.185252
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Feedstocks^Biomass -> Gasification^* [Biomass]",
+   "source": null,
+   "target": "Gasification^*",
+   "value": 2149737.408,
+   "via": [
+    "Feedstocks^Biomass"
+   ],
+   "type": "Biomass",
+   "title": "Biomass",
+   "color": "#5acd73",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Biomass"
+     },
+     "bundles": [
+      "5"
+     ],
+     "sums": {
+      "value": 2149737.408
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Feedstocks^Coal -> Gasification^* [Fossil feedstocks]",
+   "source": null,
+   "target": "Gasification^*",
+   "value": 85354803.3181,
+   "via": [
+    "Feedstocks^Coal"
+   ],
+   "type": "Fossil feedstocks",
+   "title": "Fossil feedstocks",
+   "color": "#c29a3b",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Fossil feedstocks"
+     },
+     "bundles": [
+      "5"
+     ],
+     "sums": {
+      "value": 85354803.3181
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> OtherInputs^* -> Gasification^* [Other]",
+   "source": null,
+   "target": "Gasification^*",
+   "value": 81972925.5108,
+   "via": [
+    "OtherInputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "2"
+     ],
+     "sums": {
+      "value": 81972925.5108
+     }
+    }
+   }
+  },
+  {
+   "id": "Gasification^* -> Syngas^* [Syngas \\/ methyl alcohol]",
+   "source": "Gasification^*",
+   "target": "Syngas^*",
+   "value": 86129920.94440001,
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "11"
+     ],
+     "sums": {
+      "value": 86129920.94440001
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Feedstocks^Natural gas -> Reforming^* [Fossil feedstocks]",
+   "source": null,
+   "target": "Reforming^*",
+   "value": 55343422.2245,
+   "via": [
+    "Feedstocks^Natural gas"
+   ],
+   "type": "Fossil feedstocks",
+   "title": "Fossil feedstocks",
+   "color": "#c29a3b",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Fossil feedstocks"
+     },
+     "bundles": [
+      "6"
+     ],
+     "sums": {
+      "value": 55343422.2245
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Feedstocks^Water -> Reforming^* [Other]",
+   "source": null,
+   "target": "Reforming^*",
+   "value": 11199636.2207,
+   "via": [
+    "Feedstocks^Water"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "6"
+     ],
+     "sums": {
+      "value": 11199636.2207
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> OtherInputs^* -> Reforming^* [Other]",
+   "source": null,
+   "target": "Reforming^*",
+   "value": 27914244.8227,
+   "via": [
+    "OtherInputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 27914244.8227
+     }
+    }
+   }
+  },
+  {
+   "id": "Reforming^* -> Syngas^* [Syngas \\/ methyl alcohol]",
+   "source": "Reforming^*",
+   "target": "Syngas^*",
+   "value": 84845728.9444,
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "10"
+     ],
+     "sums": {
+      "value": 84845728.9444
+     }
+    }
+   }
+  },
+  {
+   "id": "Reforming^* -> Hydrogen^* [_]",
+   "source": "Reforming^*",
+   "target": "Hydrogen^*",
+   "value": 3182930.27913,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "9"
+     ],
+     "sums": {
+      "value": 3182930.27913
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Feedstocks^Water -> Electrolysis^* [Other]",
+   "source": null,
+   "target": "Electrolysis^*",
+   "value": 0.0,
+   "via": [
+    "Feedstocks^Water"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "7"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "Electrolysis^* -> Hydrogen^* [_]",
+   "source": "Electrolysis^*",
+   "target": "Hydrogen^*",
+   "value": 0.0,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "8"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "EthylAlcohol^* -> Products^Primary production -> * [Ethyl alcohol]",
+   "source": "EthylAlcohol^*",
+   "target": null,
+   "value": 243158.916,
+   "via": [
+    "Products^Primary production"
+   ],
+   "type": "Ethyl alcohol",
+   "title": "Ethyl alcohol",
+   "color": "#1b8f8e",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethyl alcohol"
+     },
+     "bundles": [
+      "16"
+     ],
+     "sums": {
+      "value": 243158.916
+     }
+    }
+   }
+  },
+  {
+   "id": "Syngas^* -> MethylAlcohol^* [Syngas \\/ methyl alcohol]",
+   "source": "Syngas^*",
+   "target": "MethylAlcohol^*",
+   "value": 146615965.883,
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "13"
+     ],
+     "sums": {
+      "value": 146615965.883
+     }
+    }
+   }
+  },
+  {
+   "id": "Syngas^* -> Products^Misc -> * [Syngas \\/ methyl alcohol]",
+   "source": "Syngas^*",
+   "target": null,
+   "value": 24359684.0062,
+   "via": [
+    "Products^Misc"
+   ],
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "18"
+     ],
+     "sums": {
+      "value": 24359684.0062
+     }
+    }
+   }
+  },
+  {
+   "id": "Syngas^* -> Products^_ -> * [Syngas \\/ methyl alcohol]",
+   "source": "Syngas^*",
+   "target": null,
+   "value": 0.0,
+   "via": [
+    "Products^_"
+   ],
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "18"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "Hydrogen^* -> CarbonDioxideHydrogenationToMethylAlcohol^* [_]",
+   "source": "Hydrogen^*",
+   "target": "CarbonDioxideHydrogenationToMethylAlcohol^*",
+   "value": 0.0,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "14"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "Hydrogen^* -> Products^Primary production -> * [_]",
+   "source": "Hydrogen^*",
+   "target": null,
+   "value": 2870146.1733999997,
+   "via": [
+    "Products^Primary production"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "19"
+     ],
+     "sums": {
+      "value": 2870146.1733999997
+     }
+    }
+   }
+  },
+  {
+   "id": "Hydrogen^* -> Products^Organic chemical synthesis -> * [_]",
+   "source": "Hydrogen^*",
+   "target": null,
+   "value": 312784.105733,
+   "via": [
+    "Products^Organic chemical synthesis"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "19"
+     ],
+     "sums": {
+      "value": 312784.105733
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> CarbonDioxideHydrogenationToMethylAlcohol^* [Other]",
+   "source": null,
+   "target": "CarbonDioxideHydrogenationToMethylAlcohol^*",
+   "value": 0.0,
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "* -> CarbonDioxideHydrogenationToMethylAlcohol"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> CarbonDioxideHydrogenationToMethylAlcohol^* [_]",
+   "source": null,
+   "target": "CarbonDioxideHydrogenationToMethylAlcohol^*",
+   "value": 0.0,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "* -> CarbonDioxideHydrogenationToMethylAlcohol"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "CarbonDioxideHydrogenationToMethylAlcohol^* -> MethylAlcohol^* [Syngas \\/ methyl alcohol]",
+   "source": "CarbonDioxideHydrogenationToMethylAlcohol^*",
+   "target": "MethylAlcohol^*",
+   "value": 0.0,
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "15"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "CarbonDioxideHydrogenationToMethylAlcohol^* -> * [Other]",
+   "source": "CarbonDioxideHydrogenationToMethylAlcohol^*",
+   "target": null,
+   "value": 0.0,
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "CarbonDioxideHydrogenationToMethylAlcohol -> *"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "CarbonDioxideHydrogenationToMethylAlcohol^* -> Waste^* -> * [Other]",
+   "source": "CarbonDioxideHydrogenationToMethylAlcohol^*",
+   "target": null,
+   "value": 0.0,
+   "via": [
+    "Waste^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "21"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "MethylAlcohol^* -> Products^Primary production -> * [Syngas \\/ methyl alcohol]",
+   "source": "MethylAlcohol^*",
+   "target": null,
+   "value": 32188806.0005,
+   "via": [
+    "Products^Primary production"
+   ],
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "17"
+     ],
+     "sums": {
+      "value": 32188806.0005
+     }
+    }
+   }
+  },
+  {
+   "id": "MethylAlcohol^* -> Products^Misc -> * [Syngas \\/ methyl alcohol]",
+   "source": "MethylAlcohol^*",
+   "target": null,
+   "value": 598813.348381,
+   "via": [
+    "Products^Misc"
+   ],
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "17"
+     ],
+     "sums": {
+      "value": 598813.348381
+     }
+    }
+   }
+  },
+  {
+   "id": "MethylAlcohol^* -> Products^Other demand -> * [Syngas \\/ methyl alcohol]",
+   "source": "MethylAlcohol^*",
+   "target": null,
+   "value": 64956357.9062,
+   "via": [
+    "Products^Other demand"
+   ],
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "17"
+     ],
+     "sums": {
+      "value": 64956357.9062
+     }
+    }
+   }
+  },
+  {
+   "id": "MethylAlcohol^* -> Products^_ -> * [Syngas \\/ methyl alcohol]",
+   "source": "MethylAlcohol^*",
+   "target": null,
+   "value": 0.0,
+   "via": [
+    "Products^_"
+   ],
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "17"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  }
+ ],
+ "groups": [
+  {
+   "id": "Feedstocks",
+   "nodes": [
+    "Feedstocks^Biomass",
+    "Feedstocks^Natural gas",
+    "Feedstocks^Coal",
+    "Feedstocks^Water"
+   ],
+   "title": "Feedstocks",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": [
+      {
+       "name": "source",
+       "order": "fixed",
+       "parts": [
+        {
+         "id": "Biomass",
+         "title": "Biomass"
+        },
+        {
+         "id": "CrudeOil",
+         "title": "CrudeOil"
+        },
+        {
+         "id": "Natural gas",
+         "title": "Natural gas"
+        },
+        {
+         "id": "Coal",
+         "title": "Coal"
+        },
+        {
+         "id": "Water",
+         "title": "Water"
+        },
+        {
+         "id": "CO2",
+         "title": "CO2"
+        },
+        {
+         "id": "H2",
+         "title": "H2"
+        },
+        {
+         "id": "_",
+         "title": "(other)",
+         "other": true
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "OtherInputs",
+   "nodes": [
+    "OtherInputs^*"
+   ],
+   "title": "Other inputs",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "Waste",
+   "nodes": [
+    "Waste^*"
+   ],
+   "title": "Waste",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "Gasification",
+   "nodes": [
+    "Gasification^*"
+   ],
+   "title": "Gasification",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "Reforming",
+   "nodes": [
+    "Reforming^*"
+   ],
+   "title": "Reforming",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "Electrolysis",
+   "nodes": [
+    "Electrolysis^*"
+   ],
+   "title": "Electrolysis",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "EthylAlcoholSynthesis",
+   "nodes": [
+    "EthylAlcoholSynthesis^*"
+   ],
+   "title": "Ethanol synthesis",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "Syngas",
+   "nodes": [
+    "Syngas^*"
+   ],
+   "title": "Syngas",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "MethylAlcohol",
+   "nodes": [
+    "MethylAlcohol^*"
+   ],
+   "title": "Methyl alcohol synthesis",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "Hydrogen",
+   "nodes": [
+    "Hydrogen^*"
+   ],
+   "title": "Hydrogen",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "CarbonDioxideHydrogenationToMethylAlcohol",
+   "nodes": [
+    "CarbonDioxideHydrogenationToMethylAlcohol^*"
+   ],
+   "title": "CO2 hydrogenation",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "EthylAlcohol",
+   "nodes": [
+    "EthylAlcohol^*"
+   ],
+   "title": "Ethanol",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "Products",
+   "nodes": [
+    "Products^Primary production",
+    "Products^Organic chemical synthesis",
+    "Products^Misc",
+    "Products^Other demand",
+    "Products^_"
+   ],
+   "title": "Products",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": [
+      {
+       "name": "target",
+       "order": "fixed",
+       "parts": [
+        {
+         "id": "Primary production",
+         "title": "Primary production"
+        },
+        {
+         "id": "Organic chemical synthesis",
+         "title": "Organic chemical synthesis"
+        },
+        {
+         "id": "Misc",
+         "title": "Misc"
+        },
+        {
+         "id": "Other demand",
+         "title": "Other demand"
+        },
+        {
+         "id": "_",
+         "title": "(other)",
+         "other": true
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "geometry": {
+  "layers": [
+   [
+    {
+     "node": "Feedstocks^Biomass",
+     "region": "band0"
+    },
+    {
+     "node": "Feedstocks^Natural gas",
+     "region": "band0"
+    },
+    {
+     "node": "Feedstocks^Coal",
+     "region": "band0"
+    },
+    {
+     "node": "Feedstocks^Water",
+     "region": "band0"
+    },
+    {
+     "node": "OtherInputs^*",
+     "link_order": {
+      "in": [
+       "* -> OtherInputs^* -> EthylAlcoholSynthesis^* [Inorganic chemicals]",
+       [
+        "* -> OtherInputs^* -> EthylAlcoholSynthesis^* [Other]",
+        "* -> OtherInputs^* -> Gasification^* [Other]",
+        "* -> OtherInputs^* -> Reforming^* [Other]"
+       ],
+       "* -> OtherInputs^* -> EthylAlcoholSynthesis^* [_]"
+      ],
+      "out": [
+       "* -> OtherInputs^* -> EthylAlcoholSynthesis^* [Inorganic chemicals]",
+       [
+        "* -> OtherInputs^* -> EthylAlcoholSynthesis^* [Other]",
+        "* -> OtherInputs^* -> Gasification^* [Other]",
+        "* -> OtherInputs^* -> Reforming^* [Other]"
+       ],
+       "* -> OtherInputs^* -> EthylAlcoholSynthesis^* [_]"
+      ]
+     },
+     "region": "band0"
+    }
+   ],
+   [
+    {
+     "node": "EthylAlcoholSynthesis^*",
+     "region": "band0"
+    },
+    {
+     "node": "Gasification^*",
+     "region": "band0"
+    },
+    {
+     "node": "Reforming^*",
+     "region": "band0"
+    },
+    {
+     "node": "Electrolysis^*",
+     "region": "band0"
+    }
+   ],
+   [
+    {
+     "node": "EthylAlcohol^*",
+     "region": "band0"
+    },
+    {
+     "node": "Syngas^*",
+     "region": "band0"
+    },
+    {
+     "node": "Hydrogen^*",
+     "region": "band0"
+    }
+   ],
+   [
+    {
+     "node": "CarbonDioxideHydrogenationToMethylAlcohol^*",
+     "region": "band0"
+    }
+   ],
+   [
+    {
+     "node": "MethylAlcohol^*",
+     "region": "band0"
+    }
+   ],
+   [
+    {
+     "node": "Products^Primary production",
+     "link_order": {
+      "in": [
+       "MethylAlcohol^* -> Products^Primary production -> * [Syngas \\/ methyl alcohol]",
+       "EthylAlcohol^* -> Products^Primary production -> * [Ethyl alcohol]",
+       "Hydrogen^* -> Products^Primary production -> * [_]"
+      ],
+      "out": [
+       "MethylAlcohol^* -> Products^Primary production -> * [Syngas \\/ methyl alcohol]",
+       "EthylAlcohol^* -> Products^Primary production -> * [Ethyl alcohol]",
+       "Hydrogen^* -> Products^Primary production -> * [_]"
+      ]
+     },
+     "region": "band0"
+    },
+    {
+     "node": "Products^Organic chemical synthesis",
+     "region": "band0"
+    },
+    {
+     "node": "Products^Misc",
+     "region": "band0"
+    },
+    {
+     "node": "Products^Other demand",
+     "region": "band0"
+    },
+    {
+     "node": "Products^_",
+     "region": "band0"
+    },
+    {
+     "node": "Waste^*",
+     "link_order": {
+      "in": [
+       "CarbonDioxideHydrogenationToMethylAlcohol^* -> Waste^* -> * [Other]",
+       "EthylAlcoholSynthesis^* -> Waste^* -> * [_]"
+      ],
+      "out": [
+       "CarbonDioxideHydrogenationToMethylAlcohol^* -> Waste^* -> * [Other]",
+       "EthylAlcoholSynthesis^* -> Waste^* -> * [_]"
+      ]
+     },
+     "region": "band-1"
+    }
+   ]
+  ],
+  "regions": {
+   "band0": {
+    "layers": "all",
+    "data": {
+     "band": 0
+    }
+   },
+   "band-1": {
+    "layers": "all",
+    "data": {
+     "band": -1
+    }
+   }
+  }
+ },
+ "constraints": [
+  {
+   "type": "contiguous",
+   "priority": "required",
+   "group": "Feedstocks"
+  },
+  {
+   "type": "contiguous",
+   "priority": "required",
+   "group": "Products"
+  }
+ ],
+ "data": {
+  "floweaver": {
+   "provenance": {
+    "definition": {
+     "sha256": "668c04a879b07349d2fa6bc82b07e869e31c34c0043f48bc0beae3596c25bd9d"
+    },
+    "plan": "floweaver-plan/3.0-draft"
+   },
+   "measures": {
+    "value": {
+     "sum": "value"
+    }
+   },
+   "link_width": "value",
+   "type_axes": [
+    {
+     "name": "material",
+     "parts": [
+      {
+       "id": "Biomass",
+       "title": "Biomass"
+      },
+      {
+       "id": "Fossil feedstocks",
+       "title": "Fossil feedstocks"
+      },
+      {
+       "id": "Syngas / methyl alcohol",
+       "title": "Syngas / methyl alcohol"
+      },
+      {
+       "id": "Ethyl alcohol",
+       "title": "Ethyl alcohol"
+      },
+      {
+       "id": "Ethylene",
+       "title": "Ethylene"
+      },
+      {
+       "id": "Propylene",
+       "title": "Propylene"
+      },
+      {
+       "id": "BTX",
+       "title": "BTX"
+      },
+      {
+       "id": "Organic chemicals",
+       "title": "Organic chemicals"
+      },
+      {
+       "id": "Inorganic chemicals",
+       "title": "Inorganic chemicals"
+      },
+      {
+       "id": "Other",
+       "title": "Other"
+      },
+      {
+       "id": "Polyethylenes",
+       "title": "Polyethylenes"
+      },
+      {
+       "id": "Polypropylene",
+       "title": "Polypropylene"
+      },
+      {
+       "id": "Other polymers",
+       "title": "Other polymers"
+      },
+      {
+       "id": "Products",
+       "title": "Products"
+      },
+      {
+       "id": "_",
+       "title": "(other)",
+       "other": true
+      }
+     ]
+    }
+   ],
+   "frame_axes": [],
+   "link_style": [
+    {
+     "color": {
+      "by": {
+       "type": "material"
+      },
+      "palette": {
+       "Biomass": "#5acd73",
+       "Fossil feedstocks": "#c29a3b",
+       "Syngas / methyl alcohol": "#58b1b0",
+       "Ethyl alcohol": "#1b8f8e",
+       "Ethylene": "#9c59d3",
+       "Propylene": "#a689f1",
+       "BTX": "#cb3b73",
+       "Organic chemicals": "#ea7098",
+       "Inorganic chemicals": "#f99e9a",
+       "Polyethylenes": "#5273dd",
+       "Polypropylene": "#6e93ed",
+       "Other polymers": "#a5cafb",
+       "Products": "#58aaef",
+       "Other": "#AAAAAA",
+       "Waste": "#e1bfaf"
+      },
+      "default": "#cccccc"
+     }
+    }
+   ]
+  }
+ }
+}

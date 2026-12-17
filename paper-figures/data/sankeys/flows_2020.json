@@ -1,0 +1,6 @@
+{
+  "year": 2020,
+  "scenario": "baseline (all levers at level 1)",
+  "units": "t/yr",
+  "units_note": "except the fertiliser flows (materials AmmoniaFertiliser, AmmoniumSulphate, AmmoniumNitrate, CalciumAmmoniumNitrate, AmmoniumPhosphate, NKCompound, NPKCompound, UreaAmmoniumNitrate, OtherFertiliserN, OtherFertiliserNP, Urea), which are in kt of nitrogen per year (ktN/yr); they are not drawn in the Sankeys"
+}

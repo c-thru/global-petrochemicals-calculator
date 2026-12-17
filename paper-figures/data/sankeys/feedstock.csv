@@ -1,0 +1,24 @@
+source,via,target,material,value
+(elsewhere),Feedstocks: Biomass,Ethanol synthesis,Biomass,3098734.74056
+(elsewhere),Other inputs,Ethanol synthesis,Inorganic chemicals,1396.60059856
+(elsewhere),Other inputs,Ethanol synthesis,Other,9102.93631563
+(elsewhere),Other inputs,Ethanol synthesis,(other),1396.60059856
+Ethanol synthesis,,Ethanol,Ethyl alcohol,243158.916
+Ethanol synthesis,Waste,(elsewhere),(other),363492.185252
+(elsewhere),Feedstocks: Biomass,Gasification,Biomass,2149737.408
+(elsewhere),Feedstocks: Coal,Gasification,Fossil feedstocks,85354803.3181
+(elsewhere),Other inputs,Gasification,Other,81972925.5108
+Gasification,,Syngas,Syngas / methyl alcohol,86129920.9444
+(elsewhere),Feedstocks: Natural gas,Reforming,Fossil feedstocks,55343422.2245
+(elsewhere),Feedstocks: Water,Reforming,Other,11199636.2207
+(elsewhere),Other inputs,Reforming,Other,27914244.8227
+Reforming,,Syngas,Syngas / methyl alcohol,84845728.9444
+Reforming,,Hydrogen,(other),3182930.27913
+Ethanol,Products: Primary production,(elsewhere),Ethyl alcohol,243158.916
+Syngas,,Methyl alcohol synthesis,Syngas / methyl alcohol,146615965.883
+Syngas,Products: Misc,(elsewhere),Syngas / methyl alcohol,24359684.0062
+Hydrogen,Products: Primary production,(elsewhere),(other),2870146.1734
+Hydrogen,Products: Organic chemical synthesis,(elsewhere),(other),312784.105733
+Methyl alcohol synthesis,Products: Primary production,(elsewhere),Syngas / methyl alcohol,32188806.0005
+Methyl alcohol synthesis,Products: Misc,(elsewhere),Syngas / methyl alcohol,598813.348381
+Methyl alcohol synthesis,Products: Other demand,(elsewhere),Syngas / methyl alcohol,64956357.9062

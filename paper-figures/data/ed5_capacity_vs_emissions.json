@@ -1,0 +1,9 @@
+{
+  "fixed_levers_at_baseline": [
+    "ccs_incineration",
+    "fertiliser_production",
+    "fertiliser_demand",
+    "fertiliser_use_phase"
+  ],
+  "year_of_emissions": 2050
+}

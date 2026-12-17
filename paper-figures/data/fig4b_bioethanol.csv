@@ -1,0 +1,13 @@
+bioethanol_level,bioethanol_level_label,flow,source,target_processes,value_Mt
+1,Baseline,Ethanol to ethylene,EthylAlcohol,DehydrationOfEthylAlcohol,0.243159
+1,Baseline,Naphtha to ethylene,Naphtha,SteamCrackingOfNaphtha,301.13
+1,Baseline,Naphtha to BTX,Naphtha,CatalyticReformingOfNaphthaForToluene; CatalyticReformingOfNaphthaForXylenes,395.089
+2,Reference,Ethanol to ethylene,EthylAlcohol,DehydrationOfEthylAlcohol,55.5032
+2,Reference,Naphtha to ethylene,Naphtha,SteamCrackingOfNaphtha,256.33
+2,Reference,Naphtha to BTX,Naphtha,CatalyticReformingOfNaphthaForToluene; CatalyticReformingOfNaphthaForXylenes,429.744
+3,2x greater growth,Ethanol to ethylene,EthylAlcohol,DehydrationOfEthylAlcohol,110.763
+3,2x greater growth,Naphtha to ethylene,Naphtha,SteamCrackingOfNaphtha,211.53
+3,2x greater growth,Naphtha to BTX,Naphtha,CatalyticReformingOfNaphthaForToluene; CatalyticReformingOfNaphthaForXylenes,464.398
+4,4x greater growth,Ethanol to ethylene,EthylAlcohol,DehydrationOfEthylAlcohol,221.283
+4,4x greater growth,Naphtha to ethylene,Naphtha,SteamCrackingOfNaphtha,121.93
+4,4x greater growth,Naphtha to BTX,Naphtha,CatalyticReformingOfNaphthaForToluene; CatalyticReformingOfNaphthaForXylenes,533.706

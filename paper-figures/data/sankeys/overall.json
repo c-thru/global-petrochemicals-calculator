@@ -1,0 +1,3596 @@
+{
+ "format": "sankey-diagram/0.3-draft",
+ "nodes": [
+  {
+   "id": "wpt_OtherInputs1^*",
+   "title": "Other inputs",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "wpt_OtherInputs1",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "Feedstocks^Biomass",
+   "title": "Biomass",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "Feedstocks",
+     "parts": {
+      "source": "Biomass"
+     }
+    }
+   }
+  },
+  {
+   "id": "Feedstocks^Natural gas",
+   "title": "Natural gas",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "Feedstocks",
+     "parts": {
+      "source": "Natural gas"
+     }
+    }
+   }
+  },
+  {
+   "id": "Feedstocks^Coal",
+   "title": "Coal",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "Feedstocks",
+     "parts": {
+      "source": "Coal"
+     }
+    }
+   }
+  },
+  {
+   "id": "Feedstocks^Hydrogen",
+   "title": "Hydrogen",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "Feedstocks",
+     "parts": {
+      "source": "Hydrogen"
+     }
+    }
+   }
+  },
+  {
+   "id": "Feedstocks^Oil refining",
+   "title": "Oil refining",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "Feedstocks",
+     "parts": {
+      "source": "Oil refining"
+     }
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherInputs2^*",
+   "title": "",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "wpt_OtherInputs2",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_Bypass1^*",
+   "title": "",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "wpt_Bypass1",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "EthylAlcohol^*",
+   "title": "Ethanol",
+   "data": {
+    "floweaver": {
+     "group": "EthylAlcohol",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "SyngasMethylAlcohol^*",
+   "title": "Methanol",
+   "data": {
+    "floweaver": {
+     "group": "SyngasMethylAlcohol",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "Paraffins^*",
+   "title": "Paraffins",
+   "data": {
+    "floweaver": {
+     "group": "Paraffins",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_ChemicalRecycling7^*",
+   "title": "",
+   "kind": "waypoint",
+   "direction": "l",
+   "data": {
+    "floweaver": {
+     "group": "wpt_ChemicalRecycling7",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherInputs3^*",
+   "title": "",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "wpt_OtherInputs3",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_Bypass2^*",
+   "title": "",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "wpt_Bypass2",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "DehydrationOfEthylAlcohol^*",
+   "title": "Dehydration",
+   "data": {
+    "floweaver": {
+     "group": "DehydrationOfEthylAlcohol",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "MTX^*",
+   "title": "MTX",
+   "data": {
+    "floweaver": {
+     "group": "MTX",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "AmmoniaProduction^*",
+   "title": "Ammonia",
+   "data": {
+    "floweaver": {
+     "group": "AmmoniaProduction",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicalsSynthesis^*",
+   "title": "Primary chemical production",
+   "data": {
+    "floweaver": {
+     "group": "PrimaryChemicalsSynthesis",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_primary_loop2^*",
+   "title": "",
+   "kind": "waypoint",
+   "direction": "l",
+   "data": {
+    "floweaver": {
+     "group": "wpt_primary_loop2",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_ChemicalRecycling6^*",
+   "title": "",
+   "kind": "waypoint",
+   "direction": "l",
+   "data": {
+    "floweaver": {
+     "group": "wpt_ChemicalRecycling6",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherInputs4^*",
+   "title": "",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "wpt_OtherInputs4",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_Bypass3^*",
+   "title": "",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "wpt_Bypass3",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^*",
+   "title": "Primary chemicals",
+   "data": {
+    "floweaver": {
+     "group": "PrimaryChemicals",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_primary_loop1^*",
+   "title": "",
+   "kind": "waypoint",
+   "direction": "l",
+   "data": {
+    "floweaver": {
+     "group": "wpt_primary_loop1",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_ChemicalRecycling5^*",
+   "title": "",
+   "kind": "waypoint",
+   "direction": "l",
+   "data": {
+    "floweaver": {
+     "group": "wpt_ChemicalRecycling5",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherOutputs^*",
+   "title": "",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "wpt_OtherOutputs",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherInputs5^*",
+   "title": "",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "wpt_OtherInputs5",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicals^*",
+   "title": "Organic chemicals",
+   "data": {
+    "floweaver": {
+     "group": "OrganicChemicals",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "OtherDemand^*",
+   "title": "Other demand",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "OtherDemand",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_ChemicalRecycling4^*",
+   "title": "",
+   "kind": "waypoint",
+   "direction": "l",
+   "data": {
+    "floweaver": {
+     "group": "wpt_ChemicalRecycling4",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherOutputs2^*",
+   "title": "",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "wpt_OtherOutputs2",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherInputs6^*",
+   "title": "",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "wpt_OtherInputs6",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^*",
+   "title": "Polymerisation",
+   "data": {
+    "floweaver": {
+     "group": "Polymerisation",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_ChemicalRecycling3^*",
+   "title": "",
+   "kind": "waypoint",
+   "direction": "l",
+   "data": {
+    "floweaver": {
+     "group": "wpt_ChemicalRecycling3",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherOutputs3^*",
+   "title": "",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "wpt_OtherOutputs3",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherInputs7^*",
+   "title": "",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "wpt_OtherInputs7",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "StockInUse^*",
+   "title": "Stock in use",
+   "data": {
+    "floweaver": {
+     "group": "StockInUse",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt3^*",
+   "title": "",
+   "kind": "waypoint",
+   "direction": "l",
+   "data": {
+    "floweaver": {
+     "group": "wpt3",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_ChemicalRecycling2^*",
+   "title": "",
+   "kind": "waypoint",
+   "direction": "l",
+   "data": {
+    "floweaver": {
+     "group": "wpt_ChemicalRecycling2",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "OtherOutputs^*",
+   "title": "Other outputs",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "OtherOutputs",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "FinalTreatment^*",
+   "title": "Final treatment",
+   "data": {
+    "floweaver": {
+     "group": "FinalTreatment",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "ChemicalRecycling^*",
+   "title": "Chemical recycling",
+   "data": {
+    "floweaver": {
+     "group": "ChemicalRecycling",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "MechanicalRecycling^*",
+   "title": "Mech. recycling",
+   "data": {
+    "floweaver": {
+     "group": "MechanicalRecycling",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt4^*",
+   "title": "",
+   "kind": "waypoint",
+   "direction": "l",
+   "data": {
+    "floweaver": {
+     "group": "wpt4",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_ChemicalRecycling1^*",
+   "title": "",
+   "kind": "waypoint",
+   "direction": "l",
+   "data": {
+    "floweaver": {
+     "group": "wpt_ChemicalRecycling1",
+     "parts": {}
+    }
+   }
+  }
+ ],
+ "links": [
+  {
+   "id": "* -> Feedstocks^Biomass -> EthylAlcohol^* [Ethyl alcohol]",
+   "source": null,
+   "target": "EthylAlcohol^*",
+   "value": 243158.91600039997,
+   "via": [
+    "Feedstocks^Biomass"
+   ],
+   "type": "Ethyl alcohol",
+   "title": "Ethyl alcohol",
+   "color": "#1b8f8e",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethyl alcohol"
+     },
+     "bundles": [
+      "11"
+     ],
+     "sums": {
+      "value": 243158.91600039997
+     }
+    }
+   }
+  },
+  {
+   "id": "EthylAlcohol^* -> DehydrationOfEthylAlcohol^* [Ethyl alcohol]",
+   "source": "EthylAlcohol^*",
+   "target": "DehydrationOfEthylAlcohol^*",
+   "value": 243158.916,
+   "type": "Ethyl alcohol",
+   "title": "Ethyl alcohol",
+   "color": "#1b8f8e",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethyl alcohol"
+     },
+     "bundles": [
+      "7"
+     ],
+     "sums": {
+      "value": 243158.916
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Feedstocks^Biomass -> SyngasMethylAlcohol^* [Syngas \\/ methyl alcohol]",
+   "source": null,
+   "target": "SyngasMethylAlcohol^*",
+   "value": 1284192.0,
+   "via": [
+    "Feedstocks^Biomass"
+   ],
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "10"
+     ],
+     "sums": {
+      "value": 1284192.0
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Feedstocks^Natural gas -> SyngasMethylAlcohol^* [Syngas \\/ methyl alcohol]",
+   "source": null,
+   "target": "SyngasMethylAlcohol^*",
+   "value": 84845728.9444,
+   "via": [
+    "Feedstocks^Natural gas"
+   ],
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "10"
+     ],
+     "sums": {
+      "value": 84845728.9444
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Feedstocks^Coal -> SyngasMethylAlcohol^* [Syngas \\/ methyl alcohol]",
+   "source": null,
+   "target": "SyngasMethylAlcohol^*",
+   "value": 84845728.9444,
+   "via": [
+    "Feedstocks^Coal"
+   ],
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "10"
+     ],
+     "sums": {
+      "value": 84845728.9444
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Feedstocks^Hydrogen -> SyngasMethylAlcohol^* [Syngas \\/ methyl alcohol]",
+   "source": null,
+   "target": "SyngasMethylAlcohol^*",
+   "value": 0.0,
+   "via": [
+    "Feedstocks^Hydrogen"
+   ],
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "10"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "SyngasMethylAlcohol^* -> MTX^* [Syngas \\/ methyl alcohol]",
+   "source": "SyngasMethylAlcohol^*",
+   "target": "MTX^*",
+   "value": 32188806.0005,
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "6"
+     ],
+     "sums": {
+      "value": 32188806.0005
+     }
+    }
+   }
+  },
+  {
+   "id": "SyngasMethylAlcohol^* -> AmmoniaProduction^* [Syngas \\/ methyl alcohol]",
+   "source": "SyngasMethylAlcohol^*",
+   "target": "AmmoniaProduction^*",
+   "value": 24359684.0062,
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "5"
+     ],
+     "sums": {
+      "value": 24359684.0062
+     }
+    }
+   }
+  },
+  {
+   "id": "SyngasMethylAlcohol^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [Syngas \\/ methyl alcohol]",
+   "source": "SyngasMethylAlcohol^*",
+   "target": "OrganicChemicals^*",
+   "value": 598813.348381,
+   "via": [
+    "wpt_Bypass2^*",
+    "wpt_Bypass3^*"
+   ],
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "27"
+     ],
+     "sums": {
+      "value": 598813.348381
+     }
+    }
+   }
+  },
+  {
+   "id": "SyngasMethylAlcohol^* -> * [Syngas \\/ methyl alcohol]",
+   "source": "SyngasMethylAlcohol^*",
+   "target": null,
+   "value": 0.0,
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "SyngasMethylAlcohol -> *"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "SyngasMethylAlcohol^* -> OtherDemand^* -> * [Syngas \\/ methyl alcohol]",
+   "source": "SyngasMethylAlcohol^*",
+   "target": null,
+   "value": 64956357.9062,
+   "via": [
+    "OtherDemand^*"
+   ],
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "23"
+     ],
+     "sums": {
+      "value": 64956357.9062
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Feedstocks^Oil refining -> Paraffins^* [Fossil feedstocks]",
+   "source": null,
+   "target": "Paraffins^*",
+   "value": 645424109.5582,
+   "via": [
+    "Feedstocks^Oil refining"
+   ],
+   "type": "Fossil feedstocks",
+   "title": "Fossil feedstocks",
+   "color": "#c29a3b",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Fossil feedstocks"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 645424109.5582
+     }
+    }
+   }
+  },
+  {
+   "id": "Paraffins^* -> PrimaryChemicalsSynthesis^* [Fossil feedstocks]",
+   "source": "Paraffins^*",
+   "target": "PrimaryChemicalsSynthesis^*",
+   "value": 645730618.0467,
+   "type": "Fossil feedstocks",
+   "title": "Fossil feedstocks",
+   "color": "#c29a3b",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Fossil feedstocks"
+     },
+     "bundles": [
+      "8"
+     ],
+     "sums": {
+      "value": 645730618.0467
+     }
+    }
+   }
+  },
+  {
+   "id": "DehydrationOfEthylAlcohol^* -> PrimaryChemicals^* [Ethylene]",
+   "source": "DehydrationOfEthylAlcohol^*",
+   "target": "PrimaryChemicals^*",
+   "value": 137377.918644,
+   "type": "Ethylene",
+   "title": "Ethylene",
+   "color": "#9c59d3",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethylene"
+     },
+     "bundles": [
+      "17"
+     ],
+     "sums": {
+      "value": 137377.918644
+     }
+    }
+   }
+  },
+  {
+   "id": "DehydrationOfEthylAlcohol^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+   "source": "DehydrationOfEthylAlcohol^*",
+   "target": null,
+   "value": 2747.55837288,
+   "via": [
+    "wpt_OtherOutputs^*",
+    "wpt_OtherOutputs2^*",
+    "wpt_OtherOutputs3^*",
+    "OtherOutputs^*"
+   ],
+   "type": "Fossil feedstocks",
+   "title": "Fossil feedstocks",
+   "color": "#c29a3b",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Fossil feedstocks"
+     },
+     "bundles": [
+      "13"
+     ],
+     "sums": {
+      "value": 2747.55837288
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> MTX^* [Other]",
+   "source": null,
+   "target": "MTX^*",
+   "value": 437869.268518,
+   "via": [
+    "wpt_OtherInputs1^*",
+    "wpt_OtherInputs2^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 437869.268518
+     }
+    }
+   }
+  },
+  {
+   "id": "MTX^* -> wpt_ChemicalRecycling6^* -> wpt_ChemicalRecycling7^* -> Paraffins^* [Fossil feedstocks]",
+   "source": "MTX^*",
+   "target": "Paraffins^*",
+   "value": 306508.487962,
+   "via": [
+    "wpt_ChemicalRecycling6^*",
+    "wpt_ChemicalRecycling7^*"
+   ],
+   "type": "Fossil feedstocks",
+   "title": "Fossil feedstocks",
+   "color": "#c29a3b",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Fossil feedstocks"
+     },
+     "bundles": [
+      "15"
+     ],
+     "sums": {
+      "value": 306508.487962
+     }
+    }
+   }
+  },
+  {
+   "id": "MTX^* -> PrimaryChemicals^* [Ethylene]",
+   "source": "MTX^*",
+   "target": "PrimaryChemicals^*",
+   "value": 4378692.68518,
+   "type": "Ethylene",
+   "title": "Ethylene",
+   "color": "#9c59d3",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethylene"
+     },
+     "bundles": [
+      "18"
+     ],
+     "sums": {
+      "value": 4378692.68518
+     }
+    }
+   }
+  },
+  {
+   "id": "MTX^* -> PrimaryChemicals^* [Propylene]",
+   "source": "MTX^*",
+   "target": "PrimaryChemicals^*",
+   "value": 2189346.34259,
+   "type": "Propylene",
+   "title": "Propylene",
+   "color": "#a689f1",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Propylene"
+     },
+     "bundles": [
+      "18"
+     ],
+     "sums": {
+      "value": 2189346.34259
+     }
+    }
+   }
+  },
+  {
+   "id": "MTX^* -> PrimaryChemicals^* [BTX]",
+   "source": "MTX^*",
+   "target": "PrimaryChemicals^*",
+   "value": 2206555.994454,
+   "type": "BTX",
+   "title": "BTX",
+   "color": "#cb3b73",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "BTX"
+     },
+     "bundles": [
+      "18"
+     ],
+     "sums": {
+      "value": 2206555.994454
+     }
+    }
+   }
+  },
+  {
+   "id": "MTX^* -> PrimaryChemicals^* [Organic chemicals]",
+   "source": "MTX^*",
+   "target": "PrimaryChemicals^*",
+   "value": 1007099.31759,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "18"
+     ],
+     "sums": {
+      "value": 1007099.31759
+     }
+    }
+   }
+  },
+  {
+   "id": "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+   "source": "MTX^*",
+   "target": null,
+   "value": 131360.780555,
+   "via": [
+    "wpt_OtherOutputs^*",
+    "wpt_OtherOutputs2^*",
+    "wpt_OtherOutputs3^*",
+    "OtherOutputs^*"
+   ],
+   "type": "Fossil feedstocks",
+   "title": "Fossil feedstocks",
+   "color": "#c29a3b",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Fossil feedstocks"
+     },
+     "bundles": [
+      "14"
+     ],
+     "sums": {
+      "value": 131360.780555
+     }
+    }
+   }
+  },
+  {
+   "id": "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+   "source": "MTX^*",
+   "target": null,
+   "value": 11153871.459750999,
+   "via": [
+    "wpt_OtherOutputs^*",
+    "wpt_OtherOutputs2^*",
+    "wpt_OtherOutputs3^*",
+    "OtherOutputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "14"
+     ],
+     "sums": {
+      "value": 11153871.459750999
+     }
+    }
+   }
+  },
+  {
+   "id": "AmmoniaProduction^* -> PrimaryChemicals^* [Inorganic chemicals]",
+   "source": "AmmoniaProduction^*",
+   "target": "PrimaryChemicals^*",
+   "value": 15130238.5132,
+   "type": "Inorganic chemicals",
+   "title": "Inorganic chemicals",
+   "color": "#f99e9a",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Inorganic chemicals"
+     },
+     "bundles": [
+      "21"
+     ],
+     "sums": {
+      "value": 15130238.5132
+     }
+    }
+   }
+  },
+  {
+   "id": "AmmoniaProduction^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+   "source": "AmmoniaProduction^*",
+   "target": null,
+   "value": 9093273.3464045,
+   "via": [
+    "wpt_OtherOutputs^*",
+    "wpt_OtherOutputs2^*",
+    "wpt_OtherOutputs3^*",
+    "OtherOutputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 9093273.3464045
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicalsSynthesis^* [_]",
+   "source": null,
+   "target": "PrimaryChemicalsSynthesis^*",
+   "value": 0.0,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "* -> PrimaryChemicalsSynthesis"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Feedstocks^Hydrogen -> wpt_Bypass1^* -> PrimaryChemicalsSynthesis^* [_]",
+   "source": null,
+   "target": "PrimaryChemicalsSynthesis^*",
+   "value": 2870146.1733999997,
+   "via": [
+    "Feedstocks^Hydrogen",
+    "wpt_Bypass1^*"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "12"
+     ],
+     "sums": {
+      "value": 2870146.1733999997
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicalsSynthesis^* -> Paraffins^* [Fossil feedstocks]",
+   "source": "PrimaryChemicalsSynthesis^*",
+   "target": "Paraffins^*",
+   "value": 0.0,
+   "type": "Fossil feedstocks",
+   "title": "Fossil feedstocks",
+   "color": "#c29a3b",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Fossil feedstocks"
+     },
+     "bundles": [
+      "PrimaryChemicalsSynthesis -> Paraffins"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicalsSynthesis^* -> PrimaryChemicals^* [Ethylene]",
+   "source": "PrimaryChemicalsSynthesis^*",
+   "target": "PrimaryChemicals^*",
+   "value": 133082876.93850002,
+   "type": "Ethylene",
+   "title": "Ethylene",
+   "color": "#9c59d3",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethylene"
+     },
+     "bundles": [
+      "19"
+     ],
+     "sums": {
+      "value": 133082876.93850002
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicalsSynthesis^* -> PrimaryChemicals^* [Propylene]",
+   "source": "PrimaryChemicalsSynthesis^*",
+   "target": "PrimaryChemicals^*",
+   "value": 85638033.62611,
+   "type": "Propylene",
+   "title": "Propylene",
+   "color": "#a689f1",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Propylene"
+     },
+     "bundles": [
+      "19"
+     ],
+     "sums": {
+      "value": 85638033.62611
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicalsSynthesis^* -> PrimaryChemicals^* [BTX]",
+   "source": "PrimaryChemicalsSynthesis^*",
+   "target": "PrimaryChemicals^*",
+   "value": 139094016.1187,
+   "type": "BTX",
+   "title": "BTX",
+   "color": "#cb3b73",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "BTX"
+     },
+     "bundles": [
+      "19"
+     ],
+     "sums": {
+      "value": 139094016.1187
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicalsSynthesis^* -> PrimaryChemicals^* [Organic chemicals]",
+   "source": "PrimaryChemicalsSynthesis^*",
+   "target": "PrimaryChemicals^*",
+   "value": 52169477.566640005,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "19"
+     ],
+     "sums": {
+      "value": 52169477.566640005
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+   "source": "PrimaryChemicalsSynthesis^*",
+   "target": null,
+   "value": 62833614.61403,
+   "via": [
+    "wpt_OtherOutputs^*",
+    "wpt_OtherOutputs2^*",
+    "wpt_OtherOutputs3^*",
+    "OtherOutputs^*"
+   ],
+   "type": "Fossil feedstocks",
+   "title": "Fossil feedstocks",
+   "color": "#c29a3b",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Fossil feedstocks"
+     },
+     "bundles": [
+      "16"
+     ],
+     "sums": {
+      "value": 62833614.61403
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+   "source": "PrimaryChemicalsSynthesis^*",
+   "target": null,
+   "value": 167442658.40261003,
+   "via": [
+    "wpt_OtherOutputs^*",
+    "wpt_OtherOutputs2^*",
+    "wpt_OtherOutputs3^*",
+    "OtherOutputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "16"
+     ],
+     "sums": {
+      "value": 167442658.40261003
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^* [Ethylene]",
+   "source": null,
+   "target": "PrimaryChemicals^*",
+   "value": 0.0,
+   "type": "Ethylene",
+   "title": "Ethylene",
+   "color": "#9c59d3",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethylene"
+     },
+     "bundles": [
+      "* -> PrimaryChemicals"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^* [Propylene]",
+   "source": null,
+   "target": "PrimaryChemicals^*",
+   "value": 0.0,
+   "type": "Propylene",
+   "title": "Propylene",
+   "color": "#a689f1",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Propylene"
+     },
+     "bundles": [
+      "* -> PrimaryChemicals"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^* [Organic chemicals]",
+   "source": null,
+   "target": "PrimaryChemicals^*",
+   "value": 0.0,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "* -> PrimaryChemicals"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^* -> wpt_primary_loop1^* -> wpt_primary_loop2^* -> PrimaryChemicalsSynthesis^* [BTX]",
+   "source": "PrimaryChemicals^*",
+   "target": "PrimaryChemicalsSynthesis^*",
+   "value": 21895641.0726,
+   "via": [
+    "wpt_primary_loop1^*",
+    "wpt_primary_loop2^*"
+   ],
+   "type": "BTX",
+   "title": "BTX",
+   "color": "#cb3b73",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "BTX"
+     },
+     "bundles": [
+      "20"
+     ],
+     "sums": {
+      "value": 21895641.0726
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^* -> wpt_primary_loop1^* -> wpt_primary_loop2^* -> PrimaryChemicalsSynthesis^* [Organic chemicals]",
+   "source": "PrimaryChemicals^*",
+   "target": "PrimaryChemicalsSynthesis^*",
+   "value": 12739097.9364,
+   "via": [
+    "wpt_primary_loop1^*",
+    "wpt_primary_loop2^*"
+   ],
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "20"
+     ],
+     "sums": {
+      "value": 12739097.9364
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^* -> OrganicChemicals^* [Ethylene]",
+   "source": "PrimaryChemicals^*",
+   "target": "OrganicChemicals^*",
+   "value": 37628514.1962415,
+   "type": "Ethylene",
+   "title": "Ethylene",
+   "color": "#9c59d3",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethylene"
+     },
+     "bundles": [
+      "28"
+     ],
+     "sums": {
+      "value": 37628514.1962415
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^* -> OrganicChemicals^* [Propylene]",
+   "source": "PrimaryChemicals^*",
+   "target": "OrganicChemicals^*",
+   "value": 14328204.8197715,
+   "type": "Propylene",
+   "title": "Propylene",
+   "color": "#a689f1",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Propylene"
+     },
+     "bundles": [
+      "28"
+     ],
+     "sums": {
+      "value": 14328204.8197715
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^* -> OrganicChemicals^* [BTX]",
+   "source": "PrimaryChemicals^*",
+   "target": "OrganicChemicals^*",
+   "value": 77353436.5544945,
+   "type": "BTX",
+   "title": "BTX",
+   "color": "#cb3b73",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "BTX"
+     },
+     "bundles": [
+      "28"
+     ],
+     "sums": {
+      "value": 77353436.5544945
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^* -> OrganicChemicals^* [Organic chemicals]",
+   "source": "PrimaryChemicals^*",
+   "target": "OrganicChemicals^*",
+   "value": 17064905.401962996,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "28"
+     ],
+     "sums": {
+      "value": 17064905.401962996
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^* -> OrganicChemicals^* [Inorganic chemicals]",
+   "source": "PrimaryChemicals^*",
+   "target": "OrganicChemicals^*",
+   "value": 15128841.91251,
+   "type": "Inorganic chemicals",
+   "title": "Inorganic chemicals",
+   "color": "#f99e9a",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Inorganic chemicals"
+     },
+     "bundles": [
+      "28"
+     ],
+     "sums": {
+      "value": 15128841.91251
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^* -> Polymerisation^* [Ethylene]",
+   "source": "PrimaryChemicals^*",
+   "target": "Polymerisation^*",
+   "value": 99970433.3461,
+   "type": "Ethylene",
+   "title": "Ethylene",
+   "color": "#9c59d3",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethylene"
+     },
+     "bundles": [
+      "31"
+     ],
+     "sums": {
+      "value": 99970433.3461
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^* -> Polymerisation^* [Propylene]",
+   "source": "PrimaryChemicals^*",
+   "target": "Polymerisation^*",
+   "value": 73499175.1489,
+   "type": "Propylene",
+   "title": "Propylene",
+   "color": "#a689f1",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Propylene"
+     },
+     "bundles": [
+      "31"
+     ],
+     "sums": {
+      "value": 73499175.1489
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^* -> Polymerisation^* [Organic chemicals]",
+   "source": "PrimaryChemicals^*",
+   "target": "Polymerisation^*",
+   "value": 23372573.54585,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "31"
+     ],
+     "sums": {
+      "value": 23372573.54585
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^* -> OtherDemand^* -> * [BTX]",
+   "source": "PrimaryChemicals^*",
+   "target": null,
+   "value": 41809186.712009996,
+   "via": [
+    "OtherDemand^*"
+   ],
+   "type": "BTX",
+   "title": "BTX",
+   "color": "#cb3b73",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "BTX"
+     },
+     "bundles": [
+      "22"
+     ],
+     "sums": {
+      "value": 41809186.712009996
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^* -> OtherDemand^* -> * [Inorganic chemicals]",
+   "source": "PrimaryChemicals^*",
+   "target": null,
+   "value": 1396.60059856,
+   "via": [
+    "OtherDemand^*"
+   ],
+   "type": "Inorganic chemicals",
+   "title": "Inorganic chemicals",
+   "color": "#f99e9a",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Inorganic chemicals"
+     },
+     "bundles": [
+      "22"
+     ],
+     "sums": {
+      "value": 1396.60059856
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [Other]",
+   "source": null,
+   "target": "OrganicChemicals^*",
+   "value": 67190921.541249,
+   "via": [
+    "wpt_OtherInputs1^*",
+    "wpt_OtherInputs2^*",
+    "wpt_OtherInputs3^*",
+    "wpt_OtherInputs4^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "24"
+     ],
+     "sums": {
+      "value": 67190921.541249
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [_]",
+   "source": null,
+   "target": "OrganicChemicals^*",
+   "value": 63853965.312859,
+   "via": [
+    "wpt_OtherInputs1^*",
+    "wpt_OtherInputs2^*",
+    "wpt_OtherInputs3^*",
+    "wpt_OtherInputs4^*"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "24"
+     ],
+     "sums": {
+      "value": 63853965.312859
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Feedstocks^Natural gas -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [Fossil feedstocks]",
+   "source": null,
+   "target": "OrganicChemicals^*",
+   "value": 10927927.191,
+   "via": [
+    "Feedstocks^Natural gas",
+    "wpt_Bypass1^*",
+    "wpt_Bypass2^*",
+    "wpt_Bypass3^*"
+   ],
+   "type": "Fossil feedstocks",
+   "title": "Fossil feedstocks",
+   "color": "#c29a3b",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Fossil feedstocks"
+     },
+     "bundles": [
+      "26"
+     ],
+     "sums": {
+      "value": 10927927.191
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> Feedstocks^Hydrogen -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [_]",
+   "source": null,
+   "target": "OrganicChemicals^*",
+   "value": 312784.105733,
+   "via": [
+    "Feedstocks^Hydrogen",
+    "wpt_Bypass1^*",
+    "wpt_Bypass2^*",
+    "wpt_Bypass3^*"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "26"
+     ],
+     "sums": {
+      "value": 312784.105733
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicals^* -> Polymerisation^* [Organic chemicals]",
+   "source": "OrganicChemicals^*",
+   "target": "Polymerisation^*",
+   "value": 207965002.96191338,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "32"
+     ],
+     "sums": {
+      "value": 207965002.96191338
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicals^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+   "source": "OrganicChemicals^*",
+   "target": null,
+   "value": 37497739.36849891,
+   "via": [
+    "wpt_OtherOutputs3^*",
+    "OtherOutputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "29"
+     ],
+     "sums": {
+      "value": 37497739.36849891
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicals^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [_]",
+   "source": "OrganicChemicals^*",
+   "target": null,
+   "value": 33106962.691676,
+   "via": [
+    "wpt_OtherOutputs3^*",
+    "OtherOutputs^*"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "29"
+     ],
+     "sums": {
+      "value": 33106962.691676
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> Polymerisation^* [Other]",
+   "source": null,
+   "target": "Polymerisation^*",
+   "value": 30136358.055784,
+   "via": [
+    "wpt_OtherInputs1^*",
+    "wpt_OtherInputs2^*",
+    "wpt_OtherInputs3^*",
+    "wpt_OtherInputs4^*",
+    "wpt_OtherInputs5^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "25"
+     ],
+     "sums": {
+      "value": 30136358.055784
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^* -> StockInUse^* [Polyethylenes]",
+   "source": "Polymerisation^*",
+   "target": "StockInUse^*",
+   "value": 98510583.8946,
+   "type": "Polyethylenes",
+   "title": "Polyethylenes",
+   "color": "#5273dd",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polyethylenes"
+     },
+     "bundles": [
+      "33"
+     ],
+     "sums": {
+      "value": 98510583.8946
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^* -> StockInUse^* [Polypropylene]",
+   "source": "Polymerisation^*",
+   "target": "StockInUse^*",
+   "value": 72058014.8519,
+   "type": "Polypropylene",
+   "title": "Polypropylene",
+   "color": "#6e93ed",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polypropylene"
+     },
+     "bundles": [
+      "33"
+     ],
+     "sums": {
+      "value": 72058014.8519
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^* -> StockInUse^* [Other polymers]",
+   "source": "Polymerisation^*",
+   "target": "StockInUse^*",
+   "value": 208804460.25783998,
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "33"
+     ],
+     "sums": {
+      "value": 208804460.25783998
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^* -> OtherOutputs^* -> * [Other]",
+   "source": "Polymerisation^*",
+   "target": null,
+   "value": 11267995.368043,
+   "via": [
+    "OtherOutputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "30"
+     ],
+     "sums": {
+      "value": 11267995.368043
+     }
+    }
+   }
+  },
+  {
+   "id": "StockInUse^* -> FinalTreatment^* [_]",
+   "source": "StockInUse^*",
+   "target": "FinalTreatment^*",
+   "value": 303788157.4321,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "34"
+     ],
+     "sums": {
+      "value": 303788157.4321
+     }
+    }
+   }
+  },
+  {
+   "id": "StockInUse^* -> ChemicalRecycling^* [_]",
+   "source": "StockInUse^*",
+   "target": "ChemicalRecycling^*",
+   "value": 0.0,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "35"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "StockInUse^* -> MechanicalRecycling^* [_]",
+   "source": "StockInUse^*",
+   "target": "MechanicalRecycling^*",
+   "value": 24494381.074507996,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "36"
+     ],
+     "sums": {
+      "value": 24494381.074507996
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> wpt_OtherInputs6^* -> wpt_OtherInputs7^* -> ChemicalRecycling^* [Other]",
+   "source": null,
+   "target": "ChemicalRecycling^*",
+   "value": 0.0,
+   "via": [
+    "wpt_OtherInputs1^*",
+    "wpt_OtherInputs2^*",
+    "wpt_OtherInputs3^*",
+    "wpt_OtherInputs4^*",
+    "wpt_OtherInputs5^*",
+    "wpt_OtherInputs6^*",
+    "wpt_OtherInputs7^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "39"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "ChemicalRecycling^* -> wpt_ChemicalRecycling1^* -> wpt_ChemicalRecycling2^* -> wpt_ChemicalRecycling3^* -> wpt_ChemicalRecycling4^* -> wpt_ChemicalRecycling5^* -> wpt_ChemicalRecycling6^* -> wpt_ChemicalRecycling7^* -> Paraffins^* [Fossil feedstocks]",
+   "source": "ChemicalRecycling^*",
+   "target": "Paraffins^*",
+   "value": 0.0,
+   "via": [
+    "wpt_ChemicalRecycling1^*",
+    "wpt_ChemicalRecycling2^*",
+    "wpt_ChemicalRecycling3^*",
+    "wpt_ChemicalRecycling4^*",
+    "wpt_ChemicalRecycling5^*",
+    "wpt_ChemicalRecycling6^*",
+    "wpt_ChemicalRecycling7^*"
+   ],
+   "type": "Fossil feedstocks",
+   "title": "Fossil feedstocks",
+   "color": "#c29a3b",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Fossil feedstocks"
+     },
+     "bundles": [
+      "2"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "ChemicalRecycling^* -> * [Other]",
+   "source": "ChemicalRecycling^*",
+   "target": null,
+   "value": 0.0,
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "ChemicalRecycling -> *"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "ChemicalRecycling^* -> * [_]",
+   "source": "ChemicalRecycling^*",
+   "target": null,
+   "value": 0.0,
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "ChemicalRecycling -> *"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "MechanicalRecycling^* -> wpt4^* -> wpt3^* -> StockInUse^* [Polyethylenes]",
+   "source": "MechanicalRecycling^*",
+   "target": "StockInUse^*",
+   "value": 11362556.735875001,
+   "via": [
+    "wpt4^*",
+    "wpt3^*"
+   ],
+   "type": "Polyethylenes",
+   "title": "Polyethylenes",
+   "color": "#5273dd",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polyethylenes"
+     },
+     "bundles": [
+      "37"
+     ],
+     "sums": {
+      "value": 11362556.735875001
+     }
+    }
+   }
+  },
+  {
+   "id": "MechanicalRecycling^* -> wpt4^* -> wpt3^* -> StockInUse^* [Polypropylene]",
+   "source": "MechanicalRecycling^*",
+   "target": "StockInUse^*",
+   "value": 0.0,
+   "via": [
+    "wpt4^*",
+    "wpt3^*"
+   ],
+   "type": "Polypropylene",
+   "title": "Polypropylene",
+   "color": "#6e93ed",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polypropylene"
+     },
+     "bundles": [
+      "37"
+     ],
+     "sums": {
+      "value": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "MechanicalRecycling^* -> wpt4^* -> wpt3^* -> StockInUse^* [Other polymers]",
+   "source": "MechanicalRecycling^*",
+   "target": "StockInUse^*",
+   "value": 3946431.43568,
+   "via": [
+    "wpt4^*",
+    "wpt3^*"
+   ],
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "37"
+     ],
+     "sums": {
+      "value": 3946431.43568
+     }
+    }
+   }
+  },
+  {
+   "id": "MechanicalRecycling^* -> * [Other]",
+   "source": "MechanicalRecycling^*",
+   "target": null,
+   "value": 9185392.902933,
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "MechanicalRecycling -> *"
+     ],
+     "sums": {
+      "value": 9185392.902933
+     }
+    }
+   }
+  }
+ ],
+ "groups": [
+  {
+   "id": "Feedstocks",
+   "nodes": [
+    "Feedstocks^Biomass",
+    "Feedstocks^Natural gas",
+    "Feedstocks^Coal",
+    "Feedstocks^Hydrogen",
+    "Feedstocks^Oil refining"
+   ],
+   "title": "Feedstocks",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": [
+      {
+       "name": "source",
+       "order": "fixed",
+       "parts": [
+        {
+         "id": "Biomass",
+         "title": "Biomass"
+        },
+        {
+         "id": "CrudeOil",
+         "title": "CrudeOil"
+        },
+        {
+         "id": "Natural gas",
+         "title": "Natural gas"
+        },
+        {
+         "id": "Coal",
+         "title": "Coal"
+        },
+        {
+         "id": "Water",
+         "title": "Water"
+        },
+        {
+         "id": "CO2",
+         "title": "CO2"
+        },
+        {
+         "id": "Hydrogen",
+         "title": "Hydrogen"
+        },
+        {
+         "id": "Oil refining",
+         "title": "Oil refining"
+        },
+        {
+         "id": "_",
+         "title": "(other)",
+         "other": true
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "OtherOutputs",
+   "nodes": [
+    "OtherOutputs^*"
+   ],
+   "title": "Other outputs",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "SyngasMethylAlcohol",
+   "nodes": [
+    "SyngasMethylAlcohol^*"
+   ],
+   "title": "Methanol",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "EthylAlcohol",
+   "nodes": [
+    "EthylAlcohol^*"
+   ],
+   "title": "Ethanol",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "Paraffins",
+   "nodes": [
+    "Paraffins^*"
+   ],
+   "title": "Paraffins",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "DehydrationOfEthylAlcohol",
+   "nodes": [
+    "DehydrationOfEthylAlcohol^*"
+   ],
+   "title": "Dehydration",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicalsSynthesis",
+   "nodes": [
+    "PrimaryChemicalsSynthesis^*"
+   ],
+   "title": "Primary chemical production",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "MTX",
+   "nodes": [
+    "MTX^*"
+   ],
+   "title": "MTX",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "AmmoniaProduction",
+   "nodes": [
+    "AmmoniaProduction^*"
+   ],
+   "title": "Ammonia",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals",
+   "nodes": [
+    "PrimaryChemicals^*"
+   ],
+   "title": "Primary chemicals",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherInputs1",
+   "nodes": [
+    "wpt_OtherInputs1^*"
+   ],
+   "title": "Other inputs",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherInputs2",
+   "nodes": [
+    "wpt_OtherInputs2^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherInputs3",
+   "nodes": [
+    "wpt_OtherInputs3^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherInputs4",
+   "nodes": [
+    "wpt_OtherInputs4^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherInputs5",
+   "nodes": [
+    "wpt_OtherInputs5^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherInputs6",
+   "nodes": [
+    "wpt_OtherInputs6^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherInputs7",
+   "nodes": [
+    "wpt_OtherInputs7^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "OtherDemand",
+   "nodes": [
+    "OtherDemand^*"
+   ],
+   "title": "Other demand",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicals",
+   "nodes": [
+    "OrganicChemicals^*"
+   ],
+   "title": "Organic chemicals",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "Polymerisation",
+   "nodes": [
+    "Polymerisation^*"
+   ],
+   "title": "Polymerisation",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "StockInUse",
+   "nodes": [
+    "StockInUse^*"
+   ],
+   "title": "Stock in use",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "ChemicalRecycling",
+   "nodes": [
+    "ChemicalRecycling^*"
+   ],
+   "title": "Chemical recycling",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "MechanicalRecycling",
+   "nodes": [
+    "MechanicalRecycling^*"
+   ],
+   "title": "Mech. recycling",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "FinalTreatment",
+   "nodes": [
+    "FinalTreatment^*"
+   ],
+   "title": "Final treatment",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt3",
+   "nodes": [
+    "wpt3^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt4",
+   "nodes": [
+    "wpt4^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherOutputs",
+   "nodes": [
+    "wpt_OtherOutputs^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherOutputs2",
+   "nodes": [
+    "wpt_OtherOutputs2^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherOutputs3",
+   "nodes": [
+    "wpt_OtherOutputs3^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_ChemicalRecycling1",
+   "nodes": [
+    "wpt_ChemicalRecycling1^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_ChemicalRecycling2",
+   "nodes": [
+    "wpt_ChemicalRecycling2^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_ChemicalRecycling3",
+   "nodes": [
+    "wpt_ChemicalRecycling3^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_ChemicalRecycling4",
+   "nodes": [
+    "wpt_ChemicalRecycling4^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_ChemicalRecycling5",
+   "nodes": [
+    "wpt_ChemicalRecycling5^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_ChemicalRecycling6",
+   "nodes": [
+    "wpt_ChemicalRecycling6^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_ChemicalRecycling7",
+   "nodes": [
+    "wpt_ChemicalRecycling7^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_primary_loop1",
+   "nodes": [
+    "wpt_primary_loop1^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_primary_loop2",
+   "nodes": [
+    "wpt_primary_loop2^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_Bypass1",
+   "nodes": [
+    "wpt_Bypass1^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_Bypass2",
+   "nodes": [
+    "wpt_Bypass2^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_Bypass3",
+   "nodes": [
+    "wpt_Bypass3^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  }
+ ],
+ "geometry": {
+  "layers": [
+   [
+    {
+     "node": "wpt_OtherInputs1^*",
+     "link_order": {
+      "in": [
+       [
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> MTX^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> Polymerisation^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> wpt_OtherInputs6^* -> wpt_OtherInputs7^* -> ChemicalRecycling^* [Other]"
+       ],
+       "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [_]"
+      ],
+      "out": [
+       [
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> MTX^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> Polymerisation^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> wpt_OtherInputs6^* -> wpt_OtherInputs7^* -> ChemicalRecycling^* [Other]"
+       ],
+       "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [_]"
+      ]
+     },
+     "region": "band2"
+    },
+    {
+     "node": "Feedstocks^Biomass",
+     "link_order": {
+      "in": [
+       "* -> Feedstocks^Biomass -> SyngasMethylAlcohol^* [Syngas \\/ methyl alcohol]",
+       "* -> Feedstocks^Biomass -> EthylAlcohol^* [Ethyl alcohol]"
+      ],
+      "out": [
+       "* -> Feedstocks^Biomass -> SyngasMethylAlcohol^* [Syngas \\/ methyl alcohol]",
+       "* -> Feedstocks^Biomass -> EthylAlcohol^* [Ethyl alcohol]"
+      ]
+     },
+     "region": "band0"
+    },
+    {
+     "node": "Feedstocks^Natural gas",
+     "link_order": {
+      "in": [
+       "* -> Feedstocks^Natural gas -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [Fossil feedstocks]",
+       "* -> Feedstocks^Natural gas -> SyngasMethylAlcohol^* [Syngas \\/ methyl alcohol]"
+      ],
+      "out": [
+       "* -> Feedstocks^Natural gas -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [Fossil feedstocks]",
+       "* -> Feedstocks^Natural gas -> SyngasMethylAlcohol^* [Syngas \\/ methyl alcohol]"
+      ]
+     },
+     "region": "band0"
+    },
+    {
+     "node": "Feedstocks^Coal",
+     "region": "band0"
+    },
+    {
+     "node": "Feedstocks^Hydrogen",
+     "link_order": {
+      "in": [
+       "* -> Feedstocks^Hydrogen -> SyngasMethylAlcohol^* [Syngas \\/ methyl alcohol]",
+       [
+        "* -> Feedstocks^Hydrogen -> wpt_Bypass1^* -> PrimaryChemicalsSynthesis^* [_]",
+        "* -> Feedstocks^Hydrogen -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [_]"
+       ]
+      ],
+      "out": [
+       "* -> Feedstocks^Hydrogen -> SyngasMethylAlcohol^* [Syngas \\/ methyl alcohol]",
+       [
+        "* -> Feedstocks^Hydrogen -> wpt_Bypass1^* -> PrimaryChemicalsSynthesis^* [_]",
+        "* -> Feedstocks^Hydrogen -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [_]"
+       ]
+      ]
+     },
+     "region": "band0"
+    },
+    {
+     "node": "Feedstocks^Oil refining",
+     "region": "band0"
+    }
+   ],
+   [
+    {
+     "node": "wpt_OtherInputs2^*",
+     "link_order": {
+      "in": [
+       [
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> MTX^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> Polymerisation^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> wpt_OtherInputs6^* -> wpt_OtherInputs7^* -> ChemicalRecycling^* [Other]"
+       ],
+       "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [_]"
+      ],
+      "out": [
+       [
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> MTX^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> Polymerisation^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> wpt_OtherInputs6^* -> wpt_OtherInputs7^* -> ChemicalRecycling^* [Other]"
+       ],
+       "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [_]"
+      ]
+     },
+     "region": "band2"
+    },
+    {
+     "node": "wpt_Bypass1^*",
+     "link_order": {
+      "in": [
+       "* -> Feedstocks^Natural gas -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [Fossil feedstocks]",
+       [
+        "* -> Feedstocks^Hydrogen -> wpt_Bypass1^* -> PrimaryChemicalsSynthesis^* [_]",
+        "* -> Feedstocks^Hydrogen -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [_]"
+       ]
+      ],
+      "out": [
+       "* -> Feedstocks^Natural gas -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [Fossil feedstocks]",
+       [
+        "* -> Feedstocks^Hydrogen -> wpt_Bypass1^* -> PrimaryChemicalsSynthesis^* [_]",
+        "* -> Feedstocks^Hydrogen -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [_]"
+       ]
+      ]
+     },
+     "region": "band1"
+    },
+    {
+     "node": "EthylAlcohol^*",
+     "region": "band0"
+    },
+    {
+     "node": "SyngasMethylAlcohol^*",
+     "region": "band0"
+    },
+    {
+     "node": "Paraffins^*",
+     "region": "band0"
+    },
+    {
+     "node": "wpt_ChemicalRecycling7^*",
+     "region": "band-2"
+    }
+   ],
+   [
+    {
+     "node": "wpt_OtherInputs3^*",
+     "link_order": {
+      "in": [
+       [
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> Polymerisation^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> wpt_OtherInputs6^* -> wpt_OtherInputs7^* -> ChemicalRecycling^* [Other]"
+       ],
+       "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [_]"
+      ],
+      "out": [
+       [
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> Polymerisation^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> wpt_OtherInputs6^* -> wpt_OtherInputs7^* -> ChemicalRecycling^* [Other]"
+       ],
+       "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [_]"
+      ]
+     },
+     "region": "band2"
+    },
+    {
+     "node": "wpt_Bypass2^*",
+     "link_order": {
+      "in": [
+       "* -> Feedstocks^Natural gas -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [Fossil feedstocks]",
+       "SyngasMethylAlcohol^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [Syngas \\/ methyl alcohol]",
+       "* -> Feedstocks^Hydrogen -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [_]"
+      ],
+      "out": [
+       "* -> Feedstocks^Natural gas -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [Fossil feedstocks]",
+       "SyngasMethylAlcohol^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [Syngas \\/ methyl alcohol]",
+       "* -> Feedstocks^Hydrogen -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [_]"
+      ]
+     },
+     "region": "band1"
+    },
+    {
+     "node": "DehydrationOfEthylAlcohol^*",
+     "region": "band0"
+    },
+    {
+     "node": "MTX^*",
+     "region": "band0"
+    },
+    {
+     "node": "AmmoniaProduction^*",
+     "region": "band0"
+    },
+    {
+     "node": "PrimaryChemicalsSynthesis^*",
+     "region": "band0"
+    },
+    {
+     "node": "wpt_primary_loop2^*",
+     "link_order": {
+      "in": [
+       "PrimaryChemicals^* -> wpt_primary_loop1^* -> wpt_primary_loop2^* -> PrimaryChemicalsSynthesis^* [BTX]",
+       "PrimaryChemicals^* -> wpt_primary_loop1^* -> wpt_primary_loop2^* -> PrimaryChemicalsSynthesis^* [Organic chemicals]"
+      ],
+      "out": [
+       "PrimaryChemicals^* -> wpt_primary_loop1^* -> wpt_primary_loop2^* -> PrimaryChemicalsSynthesis^* [BTX]",
+       "PrimaryChemicals^* -> wpt_primary_loop1^* -> wpt_primary_loop2^* -> PrimaryChemicalsSynthesis^* [Organic chemicals]"
+      ]
+     },
+     "region": "band-1"
+    },
+    {
+     "node": "wpt_ChemicalRecycling6^*",
+     "region": "band-2"
+    }
+   ],
+   [
+    {
+     "node": "wpt_OtherInputs4^*",
+     "link_order": {
+      "in": [
+       [
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> Polymerisation^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> wpt_OtherInputs6^* -> wpt_OtherInputs7^* -> ChemicalRecycling^* [Other]"
+       ],
+       "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [_]"
+      ],
+      "out": [
+       [
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> Polymerisation^* [Other]",
+        "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> wpt_OtherInputs5^* -> wpt_OtherInputs6^* -> wpt_OtherInputs7^* -> ChemicalRecycling^* [Other]"
+       ],
+       "* -> wpt_OtherInputs1^* -> wpt_OtherInputs2^* -> wpt_OtherInputs3^* -> wpt_OtherInputs4^* -> OrganicChemicals^* [_]"
+      ]
+     },
+     "region": "band2"
+    },
+    {
+     "node": "wpt_Bypass3^*",
+     "link_order": {
+      "in": [
+       "* -> Feedstocks^Natural gas -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [Fossil feedstocks]",
+       "SyngasMethylAlcohol^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [Syngas \\/ methyl alcohol]",
+       "* -> Feedstocks^Hydrogen -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [_]"
+      ],
+      "out": [
+       "* -> Feedstocks^Natural gas -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [Fossil feedstocks]",
+       "SyngasMethylAlcohol^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [Syngas \\/ methyl alcohol]",
+       "* -> Feedstocks^Hydrogen -> wpt_Bypass1^* -> wpt_Bypass2^* -> wpt_Bypass3^* -> OrganicChemicals^* [_]"
+      ]
+     },
+     "region": "band1"
+    },
+    {
+     "node": "PrimaryChemicals^*",
+     "region": "band0"
+    },
+    {
+     "node": "wpt_primary_loop1^*",
+     "link_order": {
+      "in": [
+       "PrimaryChemicals^* -> wpt_primary_loop1^* -> wpt_primary_loop2^* -> PrimaryChemicalsSynthesis^* [BTX]",
+       "PrimaryChemicals^* -> wpt_primary_loop1^* -> wpt_primary_loop2^* -> PrimaryChemicalsSynthesis^* [Organic chemicals]"
+      ],
+      "out": [
+       "PrimaryChemicals^* -> wpt_primary_loop1^* -> wpt_primary_loop2^* -> PrimaryChemicalsSynthesis^* [BTX]",
+       "PrimaryChemicals^* -> wpt_primary_loop1^* -> wpt_primary_loop2^* -> PrimaryChemicalsSynthesis^* [Organic chemicals]"
+      ]
+     },
+     "region": "band-1"
+    },
+    {
+     "node": "wpt_ChemicalRecycling5^*",
+     "region": "band-2"
+    },
+    {
+     "node": "wpt_OtherOutputs^*",
+     "link_order": {
+      "in": [
+       [
+        "DehydrationOfEthylAlcohol^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+        "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+        "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]"
+       ],
+       [
+        "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "AmmoniaProduction^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]"
+       ]
+      ],
+      "out": [
+       [
+        "DehydrationOfEthylAlcohol^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+        "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+        "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]"
+       ],
+       [
+        "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "AmmoniaProduction^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]"
+       ]
+      ]
+     },
+     "region": "band-3"
+    }
+   ],
+   [
+    {
+     "node": "wpt_OtherInputs5^*",
+     "region": "band2"
+    },
+    {
+     "node": "OrganicChemicals^*",
+     "region": "band0"
+    },
+    {
+     "node": "OtherDemand^*",
+     "link_order": {
+      "in": [
+       "SyngasMethylAlcohol^* -> OtherDemand^* -> * [Syngas \\/ methyl alcohol]",
+       "PrimaryChemicals^* -> OtherDemand^* -> * [BTX]",
+       "PrimaryChemicals^* -> OtherDemand^* -> * [Inorganic chemicals]"
+      ],
+      "out": [
+       "SyngasMethylAlcohol^* -> OtherDemand^* -> * [Syngas \\/ methyl alcohol]",
+       "PrimaryChemicals^* -> OtherDemand^* -> * [BTX]",
+       "PrimaryChemicals^* -> OtherDemand^* -> * [Inorganic chemicals]"
+      ]
+     },
+     "region": "band0"
+    },
+    {
+     "node": "wpt_ChemicalRecycling4^*",
+     "region": "band-2"
+    },
+    {
+     "node": "wpt_OtherOutputs2^*",
+     "link_order": {
+      "in": [
+       [
+        "DehydrationOfEthylAlcohol^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+        "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+        "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]"
+       ],
+       [
+        "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "AmmoniaProduction^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]"
+       ]
+      ],
+      "out": [
+       [
+        "DehydrationOfEthylAlcohol^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+        "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+        "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]"
+       ],
+       [
+        "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "AmmoniaProduction^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]"
+       ]
+      ]
+     },
+     "region": "band-3"
+    }
+   ],
+   [
+    {
+     "node": "wpt_OtherInputs6^*",
+     "region": "band2"
+    },
+    {
+     "node": "Polymerisation^*",
+     "region": "band0"
+    },
+    {
+     "node": "wpt_ChemicalRecycling3^*",
+     "region": "band-2"
+    },
+    {
+     "node": "wpt_OtherOutputs3^*",
+     "link_order": {
+      "in": [
+       [
+        "DehydrationOfEthylAlcohol^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+        "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+        "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]"
+       ],
+       [
+        "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "AmmoniaProduction^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicals^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]"
+       ],
+       "OrganicChemicals^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [_]"
+      ],
+      "out": [
+       [
+        "DehydrationOfEthylAlcohol^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+        "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+        "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]"
+       ],
+       [
+        "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "AmmoniaProduction^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicals^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]"
+       ],
+       "OrganicChemicals^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [_]"
+      ]
+     },
+     "region": "band-3"
+    }
+   ],
+   [
+    {
+     "node": "wpt_OtherInputs7^*",
+     "region": "band2"
+    },
+    {
+     "node": "StockInUse^*",
+     "region": "band0"
+    },
+    {
+     "node": "wpt3^*",
+     "link_order": {
+      "in": [
+       "MechanicalRecycling^* -> wpt4^* -> wpt3^* -> StockInUse^* [Polyethylenes]",
+       "MechanicalRecycling^* -> wpt4^* -> wpt3^* -> StockInUse^* [Polypropylene]",
+       "MechanicalRecycling^* -> wpt4^* -> wpt3^* -> StockInUse^* [Other polymers]"
+      ],
+      "out": [
+       "MechanicalRecycling^* -> wpt4^* -> wpt3^* -> StockInUse^* [Polyethylenes]",
+       "MechanicalRecycling^* -> wpt4^* -> wpt3^* -> StockInUse^* [Polypropylene]",
+       "MechanicalRecycling^* -> wpt4^* -> wpt3^* -> StockInUse^* [Other polymers]"
+      ]
+     },
+     "region": "band-1"
+    },
+    {
+     "node": "wpt_ChemicalRecycling2^*",
+     "region": "band-2"
+    },
+    {
+     "node": "OtherOutputs^*",
+     "link_order": {
+      "in": [
+       [
+        "DehydrationOfEthylAlcohol^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+        "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+        "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]"
+       ],
+       [
+        "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "AmmoniaProduction^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicals^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "Polymerisation^* -> OtherOutputs^* -> * [Other]"
+       ],
+       "OrganicChemicals^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [_]"
+      ],
+      "out": [
+       [
+        "DehydrationOfEthylAlcohol^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+        "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]",
+        "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Fossil feedstocks]"
+       ],
+       [
+        "MTX^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "AmmoniaProduction^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "PrimaryChemicalsSynthesis^* -> wpt_OtherOutputs^* -> wpt_OtherOutputs2^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicals^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [Other]",
+        "Polymerisation^* -> OtherOutputs^* -> * [Other]"
+       ],
+       "OrganicChemicals^* -> wpt_OtherOutputs3^* -> OtherOutputs^* -> * [_]"
+      ]
+     },
+     "region": "band-3"
+    }
+   ],
+   [
+    {
+     "node": "FinalTreatment^*",
+     "region": "band0"
+    },
+    {
+     "node": "ChemicalRecycling^*",
+     "region": "band0"
+    },
+    {
+     "node": "MechanicalRecycling^*",
+     "region": "band0"
+    },
+    {
+     "node": "wpt4^*",
+     "link_order": {
+      "in": [
+       "MechanicalRecycling^* -> wpt4^* -> wpt3^* -> StockInUse^* [Polyethylenes]",
+       "MechanicalRecycling^* -> wpt4^* -> wpt3^* -> StockInUse^* [Polypropylene]",
+       "MechanicalRecycling^* -> wpt4^* -> wpt3^* -> StockInUse^* [Other polymers]"
+      ],
+      "out": [
+       "MechanicalRecycling^* -> wpt4^* -> wpt3^* -> StockInUse^* [Polyethylenes]",
+       "MechanicalRecycling^* -> wpt4^* -> wpt3^* -> StockInUse^* [Polypropylene]",
+       "MechanicalRecycling^* -> wpt4^* -> wpt3^* -> StockInUse^* [Other polymers]"
+      ]
+     },
+     "region": "band-1"
+    },
+    {
+     "node": "wpt_ChemicalRecycling1^*",
+     "region": "band-2"
+    }
+   ]
+  ],
+  "regions": {
+   "band2": {
+    "layers": "all",
+    "data": {
+     "band": 2
+    }
+   },
+   "band1": {
+    "layers": "all",
+    "data": {
+     "band": 1
+    }
+   },
+   "band0": {
+    "layers": "all",
+    "data": {
+     "band": 0
+    }
+   },
+   "band-1": {
+    "layers": "all",
+    "data": {
+     "band": -1
+    }
+   },
+   "band-2": {
+    "layers": "all",
+    "data": {
+     "band": -2
+    }
+   },
+   "band-3": {
+    "layers": "all",
+    "data": {
+     "band": -3
+    }
+   }
+  }
+ },
+ "constraints": [
+  {
+   "type": "contiguous",
+   "priority": "required",
+   "group": "Feedstocks"
+  }
+ ],
+ "data": {
+  "floweaver": {
+   "provenance": {
+    "definition": {
+     "sha256": "0b90c38eb48e027098cfe3abe8b397ed80afce39108935705720480505e15838"
+    },
+    "plan": "floweaver-plan/3.0-draft"
+   },
+   "measures": {
+    "value": {
+     "sum": "value"
+    }
+   },
+   "link_width": "value",
+   "type_axes": [
+    {
+     "name": "material",
+     "parts": [
+      {
+       "id": "Biomass",
+       "title": "Biomass"
+      },
+      {
+       "id": "Fossil feedstocks",
+       "title": "Fossil feedstocks"
+      },
+      {
+       "id": "Syngas / methyl alcohol",
+       "title": "Syngas / methyl alcohol"
+      },
+      {
+       "id": "Ethyl alcohol",
+       "title": "Ethyl alcohol"
+      },
+      {
+       "id": "Ethylene",
+       "title": "Ethylene"
+      },
+      {
+       "id": "Propylene",
+       "title": "Propylene"
+      },
+      {
+       "id": "BTX",
+       "title": "BTX"
+      },
+      {
+       "id": "Organic chemicals",
+       "title": "Organic chemicals"
+      },
+      {
+       "id": "Inorganic chemicals",
+       "title": "Inorganic chemicals"
+      },
+      {
+       "id": "Other",
+       "title": "Other"
+      },
+      {
+       "id": "Polyethylenes",
+       "title": "Polyethylenes"
+      },
+      {
+       "id": "Polypropylene",
+       "title": "Polypropylene"
+      },
+      {
+       "id": "Other polymers",
+       "title": "Other polymers"
+      },
+      {
+       "id": "Products",
+       "title": "Products"
+      },
+      {
+       "id": "_",
+       "title": "(other)",
+       "other": true
+      }
+     ]
+    }
+   ],
+   "frame_axes": [],
+   "link_style": [
+    {
+     "color": {
+      "by": {
+       "type": "material"
+      },
+      "palette": {
+       "Biomass": "#5acd73",
+       "Fossil feedstocks": "#c29a3b",
+       "Syngas / methyl alcohol": "#58b1b0",
+       "Ethyl alcohol": "#1b8f8e",
+       "Ethylene": "#9c59d3",
+       "Propylene": "#a689f1",
+       "BTX": "#cb3b73",
+       "Organic chemicals": "#ea7098",
+       "Inorganic chemicals": "#f99e9a",
+       "Polyethylenes": "#5273dd",
+       "Polypropylene": "#6e93ed",
+       "Other polymers": "#a5cafb",
+       "Products": "#58aaef",
+       "Other": "#AAAAAA",
+       "Waste": "#e1bfaf"
+      },
+      "default": "#cccccc"
+     }
+    }
+   ]
+  }
+ }
+}

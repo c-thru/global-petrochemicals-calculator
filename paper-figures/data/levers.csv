@@ -1,0 +1,75 @@
+lever_id,lever_label,lever_description,level_id,level_label,n_levels,enumerated,demand_side
+fertiliser_demand,Reduce demand (fertilisers),Fertiliser demand,1,BAU,3,True,True
+fertiliser_demand,Reduce demand (fertilisers),Fertiliser demand,2,Demand reduction,3,False,True
+fertiliser_demand,Reduce demand (fertilisers),Fertiliser demand,3,Demand reduction and fertiliser substitution,3,True,True
+fertiliser_use_phase,Emissions mitigation (fertilisers on fields),Fertiliser use-phase changes,1,BAU,2,True,False
+fertiliser_use_phase,Emissions mitigation (fertilisers on fields),Fertiliser use-phase changes,2,Nitrification inhibitor,2,True,False
+fertiliser_production,Emissions mitigation (fertiliser production),Fertiliser production changes,1,BAU,4,True,False
+fertiliser_production,Emissions mitigation (fertiliser production),Fertiliser production changes,2,Water electrolysis,4,False,False
+fertiliser_production,Emissions mitigation (fertiliser production),Fertiliser production changes,3,Electrical heating,4,False,False
+fertiliser_production,Emissions mitigation (fertiliser production),Fertiliser production changes,4,CCS,4,True,False
+product_demand,Reduce demand (polymers),Product demand reduction,1,BAU,4,True,True
+product_demand,Reduce demand (polymers),Product demand reduction,2,50%,4,False,True
+product_demand,Reduce demand (polymers),Product demand reduction,3,30%,4,False,True
+product_demand,Reduce demand (polymers),Product demand reduction,4,10%,4,True,True
+extra_demand,Reduce demand (other),Other primary chemical demand reduction,1,Reference,4,True,True
+extra_demand,Reduce demand (other),Other primary chemical demand reduction,2,50%,4,False,True
+extra_demand,Reduce demand (other),Other primary chemical demand reduction,3,30%,4,False,True
+extra_demand,Reduce demand (other),Other primary chemical demand reduction,4,10%,4,True,True
+recycling,Increase capacity: recycling,Polymer recycling,1,Baseline,4,True,True
+recycling,Increase capacity: recycling,Polymer recycling,2,Reference,4,False,True
+recycling,Increase capacity: recycling,Polymer recycling,3,Ambitious,4,False,True
+recycling,Increase capacity: recycling,Polymer recycling,4,Fully circular,4,True,True
+final_treatment,Final treatment route,Waste treatment,1,Baseline,4,True,True
+final_treatment,Final treatment route,Waste treatment,2,Reference,4,False,True
+final_treatment,Final treatment route,Waste treatment,3,Incineration,4,False,True
+final_treatment,Final treatment route,Waste treatment,4,Landfilling,4,True,True
+ethylene_methanol_capacity,Increase capacity: MTO,MTO (methanol-to-olefins),1,Baseline,4,True,False
+ethylene_methanol_capacity,Increase capacity: MTO,MTO (methanol-to-olefins),2,Reference,4,False,False
+ethylene_methanol_capacity,Increase capacity: MTO,MTO (methanol-to-olefins),3,3x greater growth,4,False,False
+ethylene_methanol_capacity,Increase capacity: MTO,MTO (methanol-to-olefins),4,6x greater growth,4,True,False
+xylenes_methyl_alcohol_capacity,Increase capacity: MTA,MTA (methanol-to-aromatics),1,Baseline,4,True,False
+xylenes_methyl_alcohol_capacity,Increase capacity: MTA,MTA (methanol-to-aromatics),2,Reference,4,False,False
+xylenes_methyl_alcohol_capacity,Increase capacity: MTA,MTA (methanol-to-aromatics),3,10x greater growth,4,False,False
+xylenes_methyl_alcohol_capacity,Increase capacity: MTA,MTA (methanol-to-aromatics),4,20x greater growth,4,True,False
+bioethanol_capacity,Increase capacity: bioethanol,Bio-ethanol capacity,1,Baseline,4,True,False
+bioethanol_capacity,Increase capacity: bioethanol,Bio-ethanol capacity,2,Reference,4,False,False
+bioethanol_capacity,Increase capacity: bioethanol,Bio-ethanol capacity,3,2x greater growth,4,False,False
+bioethanol_capacity,Increase capacity: bioethanol,Bio-ethanol capacity,4,4x greater growth,4,True,False
+biosyngas_capacity,Increase capacity: biosyngas,Bio-syngas capacity,1,Baseline,4,True,False
+biosyngas_capacity,Increase capacity: biosyngas,Bio-syngas capacity,2,50% of biomass growth,4,False,False
+biosyngas_capacity,Increase capacity: biosyngas,Bio-syngas capacity,3,100% of biomass growth,4,False,False
+biosyngas_capacity,Increase capacity: biosyngas,Bio-syngas capacity,4,200% of biomass growth,4,True,False
+frac_of_biomass_feedstock,Feedstock mix: biomass sources,Fraction of biomass feedstock,1,Baseline,2,True,False
+frac_of_biomass_feedstock,Feedstock mix: biomass sources,Fraction of biomass feedstock,4,Reference,2,True,False
+direct_process_emissions,Direct process emissions (constant),Direct process emissions (constant),1,Baseline,1,True,False
+electricity_requirements,Electricity required and drawn from the grid (constant),Electricity required and drawn from the grid (constant),1,Baseline,1,True,False
+natural_gas_requirements,Natural gas required and combusted on-site for power and/or steam generation (constant),Natural gas required and combusted on-site for power and/or steam generation (constant),1,Baseline,1,True,False
+electricity_emission_factor,Grid decarbonisation,Electricity decarbonisation,1,500 gCO2/kWh,4,True,False
+electricity_emission_factor,Grid decarbonisation,Electricity decarbonisation,2,300 gCO2/kWh,4,False,False
+electricity_emission_factor,Grid decarbonisation,Electricity decarbonisation,3,100 gCO2/kWh,4,False,False
+electricity_emission_factor,Grid decarbonisation,Electricity decarbonisation,4,7 gCO2/kWh,4,True,False
+natural_gas_emission_factor,Natural gas emissions factor (constant),Natural gas emissions factor (constant),1,Baseline,1,True,False
+feedstock_emission_factor,Feedstock emissions factor (constant),Feedstock emissions factor (constant),1,Baseline,1,True,False
+final_treatment_emission_factor,Final treatment emissions factor (constant),Final treatment emissions factor (constant),1,Baseline,1,True,False
+green_hydrogen_capacity,Increase capacity: green H2,"""Green"" hydrogen capacity",1,Baseline,4,True,False
+green_hydrogen_capacity,Increase capacity: green H2,"""Green"" hydrogen capacity",2,"""Fading momentum""",4,False,False
+green_hydrogen_capacity,Increase capacity: green H2,"""Green"" hydrogen capacity",3,"""Achieved commitments""",4,False,False
+green_hydrogen_capacity,Increase capacity: green H2,"""Green"" hydrogen capacity",4,Full hydrogen-isation,4,True,False
+blue_hydrogen_capacity,Increase capacity: blue H2,"""Blue"" hydrogen capacity",1,Baseline,3,True,False
+blue_hydrogen_capacity,Increase capacity: blue H2,"""Blue"" hydrogen capacity",2,"""Fading momentum""",3,False,False
+blue_hydrogen_capacity,Increase capacity: blue H2,"""Blue"" hydrogen capacity",3,"""Achieved commitments""",3,True,False
+olefins_paraffins_mix,Feedstock mix: ethane/naphtha,Paraffins source,1,Baseline,2,True,False
+olefins_paraffins_mix,Feedstock mix: ethane/naphtha,Paraffins source,2,Shift to naphtha,2,True,False
+ccs_incineration,Emissions mitigation (CCS incineration),CCS (incineration),1,Baseline,4,True,False
+ccs_incineration,Emissions mitigation (CCS incineration),CCS (incineration),2,25% abatement,4,False,False
+ccs_incineration,Emissions mitigation (CCS incineration),CCS (incineration),3,50% abatement,4,False,False
+ccs_incineration,Emissions mitigation (CCS incineration),CCS (incineration),4,75% abatement,4,True,False
+ccs_process_emissions,Emissions mitigation (CCS process emissions),CCS (process emissions),1,Baseline,4,True,False
+ccs_process_emissions,Emissions mitigation (CCS process emissions),CCS (process emissions),2,25% abatement,4,False,False
+ccs_process_emissions,Emissions mitigation (CCS process emissions),CCS (process emissions),3,50% abatement,4,False,False
+ccs_process_emissions,Emissions mitigation (CCS process emissions),CCS (process emissions),4,75% abatement,4,True,False
+ccs_utility_combustion,Emissions mitigation (CCS utility combustion),CCS (utility combustion),1,Baseline,4,True,False
+ccs_utility_combustion,Emissions mitigation (CCS utility combustion),CCS (utility combustion),2,25% abatement,4,False,False
+ccs_utility_combustion,Emissions mitigation (CCS utility combustion),CCS (utility combustion),3,50% abatement,4,False,False
+ccs_utility_combustion,Emissions mitigation (CCS utility combustion),CCS (utility combustion),4,75% abatement,4,True,False

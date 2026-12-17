@@ -6,7 +6,7 @@ execute:
   cache: true
 
 book:
-  title: "Supplementary Methods Part 1/2: Levers and parameters"
+  title: "Supplementary Methods 1: Levers and parameters"
   author:
   - Rick Lupton
   - Stephen Doliente
@@ -65,3 +65,9 @@ format:
     fig-height: 2
   pdf:
     documentclass: scrreport
+    papersize: a4
+    pdf-engine: lualatex
+    # The table of contents only settles on the third pass (Quarto stops after two)
+    latex-min-runs: 3
+    include-in-header:
+      - file: page-numbering.tex

@@ -1,0 +1,113 @@
+scenario,year,stage,emissions_GtCO2e
+baseline,2020,Feedstock,0.382406
+baseline,2020,Biomass,-0.00152501
+baseline,2020,Hydrogen production,0.00169829
+baseline,2020,Primary chemicals,0.737506
+baseline,2020,Downstream chemicals,0.608327
+baseline,2020,Fertiliser production,0.489201
+baseline,2020,Polymer end-of-life,0.279187
+baseline,2020,Fertiliser use,0.839696
+lowest_emissions,2020,Feedstock,0.382406
+lowest_emissions,2020,Biomass,-0.00152501
+lowest_emissions,2020,Hydrogen production,0.00169829
+lowest_emissions,2020,Primary chemicals,0.737506
+lowest_emissions,2020,Downstream chemicals,0.608327
+lowest_emissions,2020,Fertiliser production,0.489201
+lowest_emissions,2020,Polymer end-of-life,0.279187
+lowest_emissions,2020,Fertiliser use,0.839696
+baseline,2025,Feedstock,0.421252
+baseline,2025,Biomass,-0.00152501
+baseline,2025,Hydrogen production,0.00189744
+baseline,2025,Primary chemicals,0.791398
+baseline,2025,Downstream chemicals,0.667185
+baseline,2025,Fertiliser production,0.50821
+baseline,2025,Polymer end-of-life,0.317097
+baseline,2025,Fertiliser use,0.876442
+lowest_emissions,2025,Feedstock,0.263469
+lowest_emissions,2025,Biomass,-0.0889924
+lowest_emissions,2025,Hydrogen production,0.000803075
+lowest_emissions,2025,Primary chemicals,0.522525
+lowest_emissions,2025,Downstream chemicals,0.167259
+lowest_emissions,2025,Fertiliser production,0.421193
+lowest_emissions,2025,Polymer end-of-life,0.23844
+lowest_emissions,2025,Fertiliser use,0.709239
+baseline,2030,Feedstock,0.465601
+baseline,2030,Biomass,-0.00152501
+baseline,2030,Hydrogen production,0.00210177
+baseline,2030,Primary chemicals,0.853791
+baseline,2030,Downstream chemicals,0.740768
+baseline,2030,Fertiliser production,0.52725
+baseline,2030,Polymer end-of-life,0.352233
+baseline,2030,Fertiliser use,0.913188
+lowest_emissions,2030,Feedstock,0.27645
+lowest_emissions,2030,Biomass,-0.184724
+lowest_emissions,2030,Hydrogen production,0.000589328
+lowest_emissions,2030,Primary chemicals,0.513688
+lowest_emissions,2030,Downstream chemicals,0.148507
+lowest_emissions,2030,Fertiliser production,0.353301
+lowest_emissions,2030,Polymer end-of-life,0.120887
+lowest_emissions,2030,Fertiliser use,0.588222
+baseline,2035,Feedstock,0.505794
+baseline,2035,Biomass,-0.00152501
+baseline,2035,Hydrogen production,0.00227638
+baseline,2035,Primary chemicals,0.9124
+baseline,2035,Downstream chemicals,0.804648
+baseline,2035,Fertiliser production,0.546321
+baseline,2035,Polymer end-of-life,0.391522
+baseline,2035,Fertiliser use,0.949933
+lowest_emissions,2035,Feedstock,0.204782
+lowest_emissions,2035,Biomass,-0.244022
+lowest_emissions,2035,Hydrogen production,0.000306709
+lowest_emissions,2035,Primary chemicals,0.282347
+lowest_emissions,2035,Downstream chemicals,0.0952786
+lowest_emissions,2035,Fertiliser production,0.285526
+lowest_emissions,2035,Polymer end-of-life,0.0696975
+lowest_emissions,2035,Fertiliser use,0.476646
+baseline,2040,Feedstock,0.545021
+baseline,2040,Biomass,-0.00152501
+baseline,2040,Hydrogen production,0.00243307
+baseline,2040,Primary chemicals,0.968209
+baseline,2040,Downstream chemicals,0.861951
+baseline,2040,Fertiliser production,0.565423
+baseline,2040,Polymer end-of-life,0.434112
+baseline,2040,Fertiliser use,0.986679
+lowest_emissions,2040,Feedstock,0.173322
+lowest_emissions,2040,Biomass,-0.301322
+lowest_emissions,2040,Hydrogen production,0.000184029
+lowest_emissions,2040,Primary chemicals,0.198399
+lowest_emissions,2040,Downstream chemicals,0.0833922
+lowest_emissions,2040,Fertiliser production,0.217866
+lowest_emissions,2040,Polymer end-of-life,0.0451376
+lowest_emissions,2040,Fertiliser use,0.374511
+baseline,2045,Feedstock,0.558494
+baseline,2045,Biomass,-0.00152501
+baseline,2045,Hydrogen production,0.00251507
+baseline,2045,Primary chemicals,0.994622
+baseline,2045,Downstream chemicals,0.88561
+baseline,2045,Fertiliser production,0.584557
+baseline,2045,Polymer end-of-life,0.469291
+baseline,2045,Fertiliser use,1.02343
+lowest_emissions,2045,Feedstock,0.132188
+lowest_emissions,2045,Biomass,-0.362988
+lowest_emissions,2045,Hydrogen production,7.66727e-05
+lowest_emissions,2045,Primary chemicals,0.110763
+lowest_emissions,2045,Downstream chemicals,0.0590612
+lowest_emissions,2045,Fertiliser production,0.150323
+lowest_emissions,2045,Polymer end-of-life,0.0277254
+lowest_emissions,2045,Fertiliser use,0.281817
+baseline,2050,Feedstock,0.575889
+baseline,2050,Biomass,-0.00152501
+baseline,2050,Hydrogen production,0.00259289
+baseline,2050,Primary chemicals,1.02496
+baseline,2050,Downstream chemicals,0.914053
+baseline,2050,Fertiliser production,0.603721
+baseline,2050,Polymer end-of-life,0.494356
+baseline,2050,Fertiliser use,1.06017
+lowest_emissions,2050,Feedstock,0.0977671
+lowest_emissions,2050,Biomass,-0.42193
+lowest_emissions,2050,Hydrogen production,4.33918e-06
+lowest_emissions,2050,Primary chemicals,0.0516709
+lowest_emissions,2050,Downstream chemicals,0.0380835
+lowest_emissions,2050,Fertiliser production,0.0828966
+lowest_emissions,2050,Polymer end-of-life,0.0137312
+lowest_emissions,2050,Fertiliser use,0.198563

@@ -1,0 +1,4090 @@
+{
+ "format": "sankey-diagram/0.3-draft",
+ "nodes": [
+  {
+   "id": "PrimaryChemicals^Ethylene",
+   "title": "Ethylene",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "PrimaryChemicals",
+     "parts": {
+      "material": "Ethylene"
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^Propylene",
+   "title": "Propylene",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "PrimaryChemicals",
+     "parts": {
+      "material": "Propylene"
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^Butadiene",
+   "title": "Butadiene",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "PrimaryChemicals",
+     "parts": {
+      "material": "Butadiene"
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^Butylenes",
+   "title": "Butylenes",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "PrimaryChemicals",
+     "parts": {
+      "material": "Butylenes"
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^Ammonia",
+   "title": "Ammonia",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "PrimaryChemicals",
+     "parts": {
+      "material": "Ammonia"
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^Benzene",
+   "title": "Benzene",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "PrimaryChemicals",
+     "parts": {
+      "material": "Benzene"
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^Toluene",
+   "title": "Toluene",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "PrimaryChemicals",
+     "parts": {
+      "material": "Toluene"
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^Xylenes",
+   "title": "Xylenes",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "PrimaryChemicals",
+     "parts": {
+      "material": "Xylenes"
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^Hydrogen",
+   "title": "Hydrogen",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "PrimaryChemicals",
+     "parts": {
+      "material": "Hydrogen"
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^Methanol",
+   "title": "Methanol",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "PrimaryChemicals",
+     "parts": {
+      "material": "Methanol"
+     }
+    }
+   }
+  },
+  {
+   "id": "PrimaryChemicals^Natural gas",
+   "title": "Natural gas",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "PrimaryChemicals",
+     "parts": {
+      "material": "Natural gas"
+     }
+    }
+   }
+  },
+  {
+   "id": "InorganicChemicals^Nitric acid",
+   "title": "Nitric acid",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "InorganicChemicals",
+     "parts": {
+      "material": "Nitric acid"
+     }
+    }
+   }
+  },
+  {
+   "id": "InorganicChemicals^Inorganic acids",
+   "title": "Inorganic acids",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "InorganicChemicals",
+     "parts": {
+      "material": "Inorganic acids"
+     }
+    }
+   }
+  },
+  {
+   "id": "InorganicChemicals^Oxygen",
+   "title": "Oxygen",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "InorganicChemicals",
+     "parts": {
+      "material": "Oxygen"
+     }
+    }
+   }
+  },
+  {
+   "id": "InorganicChemicals^Chlorine",
+   "title": "Chlorine",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "InorganicChemicals",
+     "parts": {
+      "material": "Chlorine"
+     }
+    }
+   }
+  },
+  {
+   "id": "InorganicChemicals^Other",
+   "title": "Other",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "InorganicChemicals",
+     "parts": {
+      "material": "Other"
+     }
+    }
+   }
+  },
+  {
+   "id": "wpt1^*",
+   "title": "",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "wpt1",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis1^Hydrogen cyanide",
+   "title": "Hydrogen cyanide",
+   "data": {
+    "floweaver": {
+     "group": "OrganicChemicalsSynthesis1",
+     "parts": {
+      "process": "Hydrogen cyanide"
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis1^Acetic acid",
+   "title": "Acetic acid",
+   "data": {
+    "floweaver": {
+     "group": "OrganicChemicalsSynthesis1",
+     "parts": {
+      "process": "Acetic acid"
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis1^Propylene oxide",
+   "title": "Propylene oxide",
+   "data": {
+    "floweaver": {
+     "group": "OrganicChemicalsSynthesis1",
+     "parts": {
+      "process": "Propylene oxide"
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis1^Ethylene oxide",
+   "title": "Ethylene oxide",
+   "data": {
+    "floweaver": {
+     "group": "OrganicChemicalsSynthesis1",
+     "parts": {
+      "process": "Ethylene oxide"
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis1^Cyclohexane",
+   "title": "Cyclohexane",
+   "data": {
+    "floweaver": {
+     "group": "OrganicChemicalsSynthesis1",
+     "parts": {
+      "process": "Cyclohexane"
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis1^Other intermediates",
+   "title": "Other intermediates",
+   "data": {
+    "floweaver": {
+     "group": "OrganicChemicalsSynthesis1",
+     "parts": {
+      "process": "Other intermediates"
+     }
+    }
+   }
+  },
+  {
+   "id": "wpt2^*",
+   "title": "",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "wpt2",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Styrene",
+   "title": "Styrene",
+   "data": {
+    "floweaver": {
+     "group": "OrganicChemicalsSynthesis2",
+     "parts": {
+      "process": "Styrene"
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Vinyl chloride",
+   "title": "Vinyl chloride",
+   "data": {
+    "floweaver": {
+     "group": "OrganicChemicalsSynthesis2",
+     "parts": {
+      "process": "Vinyl chloride"
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Isophthalic acid",
+   "title": "Isophthalic acid",
+   "data": {
+    "floweaver": {
+     "group": "OrganicChemicalsSynthesis2",
+     "parts": {
+      "process": "Isophthalic acid"
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Toluene diisocyanate",
+   "title": "Toluene diisocyanate",
+   "data": {
+    "floweaver": {
+     "group": "OrganicChemicalsSynthesis2",
+     "parts": {
+      "process": "Toluene diisocyanate"
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Ethylene glycol",
+   "title": "Ethylene glycol",
+   "data": {
+    "floweaver": {
+     "group": "OrganicChemicalsSynthesis2",
+     "parts": {
+      "process": "Ethylene glycol"
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^TPA and plasticisers",
+   "title": "TPA and plasticisers",
+   "data": {
+    "floweaver": {
+     "group": "OrganicChemicalsSynthesis2",
+     "parts": {
+      "process": "TPA and plasticisers"
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Hexamethylenediamine",
+   "title": "Hexamethylenediamine",
+   "data": {
+    "floweaver": {
+     "group": "OrganicChemicalsSynthesis2",
+     "parts": {
+      "process": "Hexamethylenediamine"
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Adipic acid",
+   "title": "Adipic acid",
+   "data": {
+    "floweaver": {
+     "group": "OrganicChemicalsSynthesis2",
+     "parts": {
+      "process": "Adipic acid"
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Acrylonitrile",
+   "title": "Acrylonitrile",
+   "data": {
+    "floweaver": {
+     "group": "OrganicChemicalsSynthesis2",
+     "parts": {
+      "process": "Acrylonitrile"
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Polyols",
+   "title": "Polyols",
+   "data": {
+    "floweaver": {
+     "group": "OrganicChemicalsSynthesis2",
+     "parts": {
+      "process": "Polyols"
+     }
+    }
+   }
+  },
+  {
+   "id": "OtherInputs^*",
+   "title": "Other inputs",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "OtherInputs",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherOutputs^*",
+   "title": "",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "wpt_OtherOutputs",
+     "parts": {}
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^HDPE",
+   "title": "HDPE",
+   "data": {
+    "floweaver": {
+     "group": "Polymerisation",
+     "parts": {
+      "process": "HDPE"
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^LDPE",
+   "title": "LDPE",
+   "data": {
+    "floweaver": {
+     "group": "Polymerisation",
+     "parts": {
+      "process": "LDPE"
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^LLDPE",
+   "title": "LLDPE",
+   "data": {
+    "floweaver": {
+     "group": "Polymerisation",
+     "parts": {
+      "process": "LLDPE"
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^PP",
+   "title": "PP",
+   "data": {
+    "floweaver": {
+     "group": "Polymerisation",
+     "parts": {
+      "process": "PP"
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^PS",
+   "title": "PS",
+   "data": {
+    "floweaver": {
+     "group": "Polymerisation",
+     "parts": {
+      "process": "PS"
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^PVC",
+   "title": "PVC",
+   "data": {
+    "floweaver": {
+     "group": "Polymerisation",
+     "parts": {
+      "process": "PVC"
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^PET",
+   "title": "PET",
+   "data": {
+    "floweaver": {
+     "group": "Polymerisation",
+     "parts": {
+      "process": "PET"
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^PUR",
+   "title": "PUR",
+   "data": {
+    "floweaver": {
+     "group": "Polymerisation",
+     "parts": {
+      "process": "PUR"
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^Rubber",
+   "title": "Rubber",
+   "data": {
+    "floweaver": {
+     "group": "Polymerisation",
+     "parts": {
+      "process": "Rubber"
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^FibrePPA",
+   "title": "FibrePPA",
+   "data": {
+    "floweaver": {
+     "group": "Polymerisation",
+     "parts": {
+      "process": "FibrePPA"
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^Other",
+   "title": "Other",
+   "data": {
+    "floweaver": {
+     "group": "Polymerisation",
+     "parts": {
+      "process": "Other"
+     }
+    }
+   }
+  },
+  {
+   "id": "OtherOutputs^*",
+   "title": "Other outputs",
+   "kind": "waypoint",
+   "data": {
+    "floweaver": {
+     "group": "OtherOutputs",
+     "parts": {}
+    }
+   }
+  }
+ ],
+ "links": [
+  {
+   "id": "* -> PrimaryChemicals^Ammonia -> OrganicChemicalsSynthesis1^Hydrogen cyanide [Inorganic chemicals]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Hydrogen cyanide",
+   "value": 10927927.191,
+   "via": [
+    "PrimaryChemicals^Ammonia"
+   ],
+   "type": "Inorganic chemicals",
+   "title": "Inorganic chemicals",
+   "color": "#f99e9a",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Inorganic chemicals"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 10927927.191
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Natural gas -> OrganicChemicalsSynthesis1^Hydrogen cyanide [Fossil feedstocks]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Hydrogen cyanide",
+   "value": 10927927.191,
+   "via": [
+    "PrimaryChemicals^Natural gas"
+   ],
+   "type": "Fossil feedstocks",
+   "title": "Fossil feedstocks",
+   "color": "#c29a3b",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Fossil feedstocks"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 10927927.191
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis1^Hydrogen cyanide -> OrganicChemicalsSynthesis2^Hexamethylenediamine [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis1^Hydrogen cyanide",
+   "target": "OrganicChemicalsSynthesis2^Hexamethylenediamine",
+   "value": 16907671.0131,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "4"
+     ],
+     "sums": {
+      "value": 16907671.0131
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Methanol -> OrganicChemicalsSynthesis1^Acetic acid [Syngas \\/ methyl alcohol]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Acetic acid",
+   "value": 598813.348381,
+   "via": [
+    "PrimaryChemicals^Methanol"
+   ],
+   "type": "Syngas \\/ methyl alcohol",
+   "title": "Syngas / methyl alcohol",
+   "color": "#58b1b0",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Syngas / methyl alcohol"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 598813.348381
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Other -> OrganicChemicalsSynthesis1^Acetic acid [Other]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Acetic acid",
+   "value": 521189.395813,
+   "via": [
+    "InorganicChemicals^Other"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "2"
+     ],
+     "sums": {
+      "value": 521189.395813
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis1^Acetic acid -> OrganicChemicalsSynthesis2^Isophthalic acid [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis1^Acetic acid",
+   "target": "OrganicChemicalsSynthesis2^Isophthalic acid",
+   "value": 1108913.60811,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "4"
+     ],
+     "sums": {
+      "value": 1108913.60811
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis1^Acetic acid -> wpt_OtherOutputs^* -> OtherOutputs^* -> * [Other]",
+   "source": "OrganicChemicalsSynthesis1^Acetic acid",
+   "target": null,
+   "value": 22178.2721622,
+   "via": [
+    "wpt_OtherOutputs^*",
+    "OtherOutputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "10"
+     ],
+     "sums": {
+      "value": 22178.2721622
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Propylene -> OrganicChemicalsSynthesis1^Propylene oxide [Propylene]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Propylene oxide",
+   "value": 3842776.15614,
+   "via": [
+    "PrimaryChemicals^Propylene"
+   ],
+   "type": "Propylene",
+   "title": "Propylene",
+   "color": "#a689f1",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Propylene"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 3842776.15614
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Hydrogen -> OrganicChemicalsSynthesis1^Propylene oxide [_]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Propylene oxide",
+   "value": 312784.105733,
+   "via": [
+    "PrimaryChemicals^Hydrogen"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 312784.105733
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Oxygen -> OrganicChemicalsSynthesis1^Propylene oxide [Other]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Propylene oxide",
+   "value": 3574675.49409,
+   "via": [
+    "InorganicChemicals^Oxygen"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "2"
+     ],
+     "sums": {
+      "value": 3574675.49409
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis1^Propylene oxide -> OrganicChemicalsSynthesis2^Polyols [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis1^Propylene oxide",
+   "target": "OrganicChemicalsSynthesis2^Polyols",
+   "value": 4468344.36761,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "4"
+     ],
+     "sums": {
+      "value": 4468344.36761
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Ethylene -> OrganicChemicalsSynthesis1^Ethylene oxide [Ethylene]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Ethylene oxide",
+   "value": 397186.16601,
+   "via": [
+    "PrimaryChemicals^Ethylene"
+   ],
+   "type": "Ethylene",
+   "title": "Ethylene",
+   "color": "#9c59d3",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethylene"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 397186.16601
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Oxygen -> OrganicChemicalsSynthesis1^Ethylene oxide [Other]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Ethylene oxide",
+   "value": 417045.47431,
+   "via": [
+    "InorganicChemicals^Oxygen"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "2"
+     ],
+     "sums": {
+      "value": 417045.47431
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis1^Ethylene oxide -> OrganicChemicalsSynthesis2^Polyols [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis1^Ethylene oxide",
+   "target": "OrganicChemicalsSynthesis2^Polyols",
+   "value": 496482.707512,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "4"
+     ],
+     "sums": {
+      "value": 496482.707512
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Benzene -> OrganicChemicalsSynthesis1^Cyclohexane [BTX]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Cyclohexane",
+   "value": 2648868.45872,
+   "via": [
+    "PrimaryChemicals^Benzene"
+   ],
+   "type": "BTX",
+   "title": "BTX",
+   "color": "#cb3b73",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "BTX"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 2648868.45872
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Other -> OrganicChemicalsSynthesis1^Cyclohexane [Other]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Cyclohexane",
+   "value": 197256.16182,
+   "via": [
+    "InorganicChemicals^Other"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "2"
+     ],
+     "sums": {
+      "value": 197256.16182
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis1^Cyclohexane -> OrganicChemicalsSynthesis2^Adipic acid [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis1^Cyclohexane",
+   "target": "OrganicChemicalsSynthesis2^Adipic acid",
+   "value": 2817945.16885,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "4"
+     ],
+     "sums": {
+      "value": 2817945.16885
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis1^Cyclohexane -> wpt_OtherOutputs^* -> OtherOutputs^* -> * [Other]",
+   "source": "OrganicChemicalsSynthesis1^Cyclohexane",
+   "target": null,
+   "value": 28179.4516885,
+   "via": [
+    "wpt_OtherOutputs^*",
+    "OtherOutputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "10"
+     ],
+     "sums": {
+      "value": 28179.4516885
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Ethylene -> OrganicChemicalsSynthesis1^Other intermediates [Ethylene]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Other intermediates",
+   "value": 78617.1944315,
+   "via": [
+    "PrimaryChemicals^Ethylene"
+   ],
+   "type": "Ethylene",
+   "title": "Ethylene",
+   "color": "#9c59d3",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethylene"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 78617.1944315
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Propylene -> OrganicChemicalsSynthesis1^Other intermediates [Propylene]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Other intermediates",
+   "value": 78617.1944315,
+   "via": [
+    "PrimaryChemicals^Propylene"
+   ],
+   "type": "Propylene",
+   "title": "Propylene",
+   "color": "#a689f1",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Propylene"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 78617.1944315
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Butadiene -> OrganicChemicalsSynthesis1^Other intermediates [Organic chemicals]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Other intermediates",
+   "value": 78617.1944315,
+   "via": [
+    "PrimaryChemicals^Butadiene"
+   ],
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 78617.1944315
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Butylenes -> OrganicChemicalsSynthesis1^Other intermediates [Organic chemicals]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Other intermediates",
+   "value": 78617.1944315,
+   "via": [
+    "PrimaryChemicals^Butylenes"
+   ],
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 78617.1944315
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Benzene -> OrganicChemicalsSynthesis1^Other intermediates [BTX]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Other intermediates",
+   "value": 78617.1944315,
+   "via": [
+    "PrimaryChemicals^Benzene"
+   ],
+   "type": "BTX",
+   "title": "BTX",
+   "color": "#cb3b73",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "BTX"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 78617.1944315
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Toluene -> OrganicChemicalsSynthesis1^Other intermediates [BTX]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Other intermediates",
+   "value": 78617.1944315,
+   "via": [
+    "PrimaryChemicals^Toluene"
+   ],
+   "type": "BTX",
+   "title": "BTX",
+   "color": "#cb3b73",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "BTX"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 78617.1944315
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Xylenes -> OrganicChemicalsSynthesis1^Other intermediates [BTX]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis1^Other intermediates",
+   "value": 78617.1944315,
+   "via": [
+    "PrimaryChemicals^Xylenes"
+   ],
+   "type": "BTX",
+   "title": "BTX",
+   "color": "#cb3b73",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "BTX"
+     },
+     "bundles": [
+      "0"
+     ],
+     "sums": {
+      "value": 78617.1944315
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis1^Other intermediates -> OrganicChemicalsSynthesis2^Polyols [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis1^Other intermediates",
+   "target": "OrganicChemicalsSynthesis2^Polyols",
+   "value": 148944.812254,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "4"
+     ],
+     "sums": {
+      "value": 148944.812254
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis1^Other intermediates -> Polymerisation^PUR [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis1^Other intermediates",
+   "target": "Polymerisation^PUR",
+   "value": 75224.6526534,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "8"
+     ],
+     "sums": {
+      "value": 75224.6526534
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis1^Other intermediates -> Polymerisation^FibrePPA [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis1^Other intermediates",
+   "target": "Polymerisation^FibrePPA",
+   "value": 326151.06121,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "8"
+     ],
+     "sums": {
+      "value": 326151.06121
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Ethylene -> wpt1^* -> OrganicChemicalsSynthesis2^Styrene [Ethylene]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Styrene",
+   "value": 10154665.3783,
+   "via": [
+    "PrimaryChemicals^Ethylene",
+    "wpt1^*"
+   ],
+   "type": "Ethylene",
+   "title": "Ethylene",
+   "color": "#9c59d3",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethylene"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 10154665.3783
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Benzene -> wpt1^* -> OrganicChemicalsSynthesis2^Styrene [BTX]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Styrene",
+   "value": 28650663.0316,
+   "via": [
+    "PrimaryChemicals^Benzene",
+    "wpt1^*"
+   ],
+   "type": "BTX",
+   "title": "BTX",
+   "color": "#cb3b73",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "BTX"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 28650663.0316
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Styrene -> Polymerisation^PS [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis2^Styrene",
+   "target": "Polymerisation^PS",
+   "value": 10413460.1338,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "9"
+     ],
+     "sums": {
+      "value": 10413460.1338
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Styrene -> Polymerisation^Rubber [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis2^Styrene",
+   "target": "Polymerisation^Rubber",
+   "value": 4084825.64725,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "9"
+     ],
+     "sums": {
+      "value": 4084825.64725
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Styrene -> Polymerisation^Other [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis2^Styrene",
+   "target": "Polymerisation^Other",
+   "value": 21768376.2842,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "9"
+     ],
+     "sums": {
+      "value": 21768376.2842
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Styrene -> OtherOutputs^* -> * [Other]",
+   "source": "OrganicChemicalsSynthesis2^Styrene",
+   "target": null,
+   "value": 2538666.344565,
+   "via": [
+    "OtherOutputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "11"
+     ],
+     "sums": {
+      "value": 2538666.344565
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Ethylene -> wpt1^* -> OrganicChemicalsSynthesis2^Vinyl chloride [Ethylene]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Vinyl chloride",
+   "value": 20896592.1417,
+   "via": [
+    "PrimaryChemicals^Ethylene",
+    "wpt1^*"
+   ],
+   "type": "Ethylene",
+   "title": "Ethylene",
+   "color": "#9c59d3",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethylene"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 20896592.1417
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Inorganic acids -> OrganicChemicalsSynthesis2^Vinyl chloride [_]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Vinyl chloride",
+   "value": 27293508.1034,
+   "via": [
+    "InorganicChemicals^Inorganic acids"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 27293508.1034
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Oxygen -> OrganicChemicalsSynthesis2^Vinyl chloride [Other]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Vinyl chloride",
+   "value": 5970454.89762,
+   "via": [
+    "InorganicChemicals^Oxygen"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 5970454.89762
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Chlorine -> OrganicChemicalsSynthesis2^Vinyl chloride [_]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Vinyl chloride",
+   "value": 26440585.9752,
+   "via": [
+    "InorganicChemicals^Chlorine"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 26440585.9752
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Vinyl chloride -> Polymerisation^PVC [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis2^Vinyl chloride",
+   "target": "Polymerisation^PVC",
+   "value": 42646106.4116,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "9"
+     ],
+     "sums": {
+      "value": 42646106.4116
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Vinyl chloride -> OtherOutputs^* -> * [Other]",
+   "source": "OrganicChemicalsSynthesis2^Vinyl chloride",
+   "target": null,
+   "value": 11514448.73112,
+   "via": [
+    "OtherOutputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "11"
+     ],
+     "sums": {
+      "value": 11514448.73112
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Vinyl chloride -> OtherOutputs^* -> * [_]",
+   "source": "OrganicChemicalsSynthesis2^Vinyl chloride",
+   "target": null,
+   "value": 27719969.167516,
+   "via": [
+    "OtherOutputs^*"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "11"
+     ],
+     "sums": {
+      "value": 27719969.167516
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Xylenes -> wpt1^* -> OrganicChemicalsSynthesis2^Isophthalic acid [BTX]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Isophthalic acid",
+   "value": 7540612.53517,
+   "via": [
+    "PrimaryChemicals^Xylenes",
+    "wpt1^*"
+   ],
+   "type": "BTX",
+   "title": "BTX",
+   "color": "#cb3b73",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "BTX"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 7540612.53517
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Other -> OrganicChemicalsSynthesis2^Isophthalic acid [Other]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Isophthalic acid",
+   "value": 4657437.15407,
+   "via": [
+    "InorganicChemicals^Other"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 4657437.15407
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Isophthalic acid -> Polymerisation^FibrePPA [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis2^Isophthalic acid",
+   "target": "Polymerisation^FibrePPA",
+   "value": 11089136.0811,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "9"
+     ],
+     "sums": {
+      "value": 11089136.0811
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Toluene -> wpt1^* -> OrganicChemicalsSynthesis2^Toluene diisocyanate [BTX]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Toluene diisocyanate",
+   "value": 1613568.79941,
+   "via": [
+    "PrimaryChemicals^Toluene",
+    "wpt1^*"
+   ],
+   "type": "BTX",
+   "title": "BTX",
+   "color": "#cb3b73",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "BTX"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 1613568.79941
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Nitric acid -> OrganicChemicalsSynthesis2^Toluene diisocyanate [_]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Toluene diisocyanate",
+   "value": 2816410.99534,
+   "via": [
+    "InorganicChemicals^Nitric acid"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 2816410.99534
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Chlorine -> OrganicChemicalsSynthesis2^Toluene diisocyanate [_]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Toluene diisocyanate",
+   "value": 2669722.92267,
+   "via": [
+    "InorganicChemicals^Chlorine"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 2669722.92267
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Other -> OrganicChemicalsSynthesis2^Toluene diisocyanate [Other]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Toluene diisocyanate",
+   "value": 1378867.883134,
+   "via": [
+    "InorganicChemicals^Other"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 1378867.883134
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Toluene diisocyanate -> Polymerisation^PUR [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis2^Toluene diisocyanate",
+   "target": "Polymerisation^PUR",
+   "value": 2933761.45348,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "9"
+     ],
+     "sums": {
+      "value": 2933761.45348
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Toluene diisocyanate -> OtherOutputs^* -> * [Other]",
+   "source": "OrganicChemicalsSynthesis2^Toluene diisocyanate",
+   "target": null,
+   "value": 2464359.62092,
+   "via": [
+    "OtherOutputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "11"
+     ],
+     "sums": {
+      "value": 2464359.62092
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Ethylene -> wpt1^* -> OrganicChemicalsSynthesis2^Ethylene glycol [Ethylene]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Ethylene glycol",
+   "value": 6101453.3158,
+   "via": [
+    "PrimaryChemicals^Ethylene",
+    "wpt1^*"
+   ],
+   "type": "Ethylene",
+   "title": "Ethylene",
+   "color": "#9c59d3",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethylene"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 6101453.3158
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Oxygen -> OrganicChemicalsSynthesis2^Ethylene glycol [Other]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Ethylene glycol",
+   "value": 3457490.21229,
+   "via": [
+    "InorganicChemicals^Oxygen"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 3457490.21229
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Other -> OrganicChemicalsSynthesis2^Ethylene glycol [Other]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Ethylene glycol",
+   "value": 3965944.65527,
+   "via": [
+    "InorganicChemicals^Other"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 3965944.65527
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Ethylene glycol -> Polymerisation^PET [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis2^Ethylene glycol",
+   "target": "Polymerisation^PET",
+   "value": 10169088.8597,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "9"
+     ],
+     "sums": {
+      "value": 10169088.8597
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Ethylene glycol -> OtherOutputs^* -> * [Other]",
+   "source": "OrganicChemicalsSynthesis2^Ethylene glycol",
+   "target": null,
+   "value": 2542272.21492,
+   "via": [
+    "OtherOutputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "11"
+     ],
+     "sums": {
+      "value": 2542272.21492
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Ethylene glycol -> OtherOutputs^* -> * [_]",
+   "source": "OrganicChemicalsSynthesis2^Ethylene glycol",
+   "target": null,
+   "value": 813527.108774,
+   "via": [
+    "OtherOutputs^*"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "11"
+     ],
+     "sums": {
+      "value": 813527.108774
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Xylenes -> wpt1^* -> OrganicChemicalsSynthesis2^TPA and plasticisers [BTX]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^TPA and plasticisers",
+   "value": 36663872.1463,
+   "via": [
+    "PrimaryChemicals^Xylenes",
+    "wpt1^*"
+   ],
+   "type": "BTX",
+   "title": "BTX",
+   "color": "#cb3b73",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "BTX"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 36663872.1463
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Oxygen -> OrganicChemicalsSynthesis2^TPA and plasticisers [Other]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^TPA and plasticisers",
+   "value": 33380540.3123,
+   "via": [
+    "InorganicChemicals^Oxygen"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 33380540.3123
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^TPA and plasticisers -> Polymerisation^PET [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis2^TPA and plasticisers",
+   "target": "Polymerisation^PET",
+   "value": 26020903.8468,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "9"
+     ],
+     "sums": {
+      "value": 26020903.8468
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^TPA and plasticisers -> Polymerisation^FibrePPA [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis2^TPA and plasticisers",
+   "target": "Polymerisation^FibrePPA",
+   "value": 28701293.3864,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "9"
+     ],
+     "sums": {
+      "value": 28701293.3864
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^TPA and plasticisers -> OtherOutputs^* -> * [Other]",
+   "source": "OrganicChemicalsSynthesis2^TPA and plasticisers",
+   "target": null,
+   "value": 13680549.3083,
+   "via": [
+    "OtherOutputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "11"
+     ],
+     "sums": {
+      "value": 13680549.3083
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^TPA and plasticisers -> OtherOutputs^* -> * [_]",
+   "source": "OrganicChemicalsSynthesis2^TPA and plasticisers",
+   "target": null,
+   "value": 4377775.77866,
+   "via": [
+    "OtherOutputs^*"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "11"
+     ],
+     "sums": {
+      "value": 4377775.77866
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Butadiene -> wpt1^* -> OrganicChemicalsSynthesis2^Hexamethylenediamine [Organic chemicals]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Hexamethylenediamine",
+   "value": 16907671.0131,
+   "via": [
+    "PrimaryChemicals^Butadiene",
+    "wpt1^*"
+   ],
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 16907671.0131
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Other -> OrganicChemicalsSynthesis2^Hexamethylenediamine [Other]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Hexamethylenediamine",
+   "value": 7827625.46903,
+   "via": [
+    "InorganicChemicals^Other"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 7827625.46903
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Hexamethylenediamine -> Polymerisation^FibrePPA [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis2^Hexamethylenediamine",
+   "target": "Polymerisation^FibrePPA",
+   "value": 31310501.8761,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "9"
+     ],
+     "sums": {
+      "value": 31310501.8761
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Hexamethylenediamine -> OtherOutputs^* -> * [Other]",
+   "source": "OrganicChemicalsSynthesis2^Hexamethylenediamine",
+   "target": null,
+   "value": 626210.037522,
+   "via": [
+    "OtherOutputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "11"
+     ],
+     "sums": {
+      "value": 626210.037522
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Nitric acid -> OrganicChemicalsSynthesis2^Adipic acid [_]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Adipic acid",
+   "value": 2113458.87664,
+   "via": [
+    "InorganicChemicals^Nitric acid"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 2113458.87664
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Inorganic acids -> OrganicChemicalsSynthesis2^Adipic acid [_]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Adipic acid",
+   "value": 1565525.09381,
+   "via": [
+    "InorganicChemicals^Inorganic acids"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 1565525.09381
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Oxygen -> OrganicChemicalsSynthesis2^Adipic acid [Other]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Adipic acid",
+   "value": 1056729.43832,
+   "via": [
+    "InorganicChemicals^Oxygen"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 1056729.43832
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Other -> OrganicChemicalsSynthesis2^Adipic acid [Other]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Adipic acid",
+   "value": 587071.910177,
+   "via": [
+    "InorganicChemicals^Other"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 587071.910177
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Adipic acid -> Polymerisation^FibrePPA [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis2^Adipic acid",
+   "target": "Polymerisation^FibrePPA",
+   "value": 3913812.73451,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "9"
+     ],
+     "sums": {
+      "value": 3913812.73451
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Adipic acid -> OtherOutputs^* -> * [Other]",
+   "source": "OrganicChemicalsSynthesis2^Adipic acid",
+   "target": null,
+   "value": 4031227.11655,
+   "via": [
+    "OtherOutputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "11"
+     ],
+     "sums": {
+      "value": 4031227.11655
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Adipic acid -> OtherOutputs^* -> * [_]",
+   "source": "OrganicChemicalsSynthesis2^Adipic acid",
+   "target": null,
+   "value": 195690.636726,
+   "via": [
+    "OtherOutputs^*"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "11"
+     ],
+     "sums": {
+      "value": 195690.636726
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Propylene -> wpt1^* -> OrganicChemicalsSynthesis2^Acrylonitrile [Propylene]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Acrylonitrile",
+   "value": 10406811.4692,
+   "via": [
+    "PrimaryChemicals^Propylene",
+    "wpt1^*"
+   ],
+   "type": "Propylene",
+   "title": "Propylene",
+   "color": "#a689f1",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Propylene"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 10406811.4692
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Ammonia -> wpt1^* -> OrganicChemicalsSynthesis2^Acrylonitrile [Inorganic chemicals]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Acrylonitrile",
+   "value": 4200914.72151,
+   "via": [
+    "PrimaryChemicals^Ammonia",
+    "wpt1^*"
+   ],
+   "type": "Inorganic chemicals",
+   "title": "Inorganic chemicals",
+   "color": "#f99e9a",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Inorganic chemicals"
+     },
+     "bundles": [
+      "1"
+     ],
+     "sums": {
+      "value": 4200914.72151
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Inorganic acids -> OrganicChemicalsSynthesis2^Acrylonitrile [_]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Acrylonitrile",
+   "value": 954753.345799,
+   "via": [
+    "InorganicChemicals^Inorganic acids"
+   ],
+   "type": "_",
+   "title": "(other)",
+   "color": "#cccccc",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "_"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 954753.345799
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Acrylonitrile -> OrganicChemicalsSynthesis1^Hydrogen cyanide [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis2^Acrylonitrile",
+   "target": "OrganicChemicalsSynthesis1^Hydrogen cyanide",
+   "value": 95475.3345799,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "5"
+     ],
+     "sums": {
+      "value": 95475.3345799
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Acrylonitrile -> Polymerisation^Other [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis2^Acrylonitrile",
+   "target": "Polymerisation^Other",
+   "value": 9547533.45799,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "9"
+     ],
+     "sums": {
+      "value": 9547533.45799
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> InorganicChemicals^Other -> OrganicChemicalsSynthesis2^Polyols [Other]",
+   "source": null,
+   "target": "OrganicChemicalsSynthesis2^Polyols",
+   "value": 198593.083005,
+   "via": [
+    "InorganicChemicals^Other"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "3"
+     ],
+     "sums": {
+      "value": 198593.083005
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Polyols -> Polymerisation^PUR [Organic chemicals]",
+   "source": "OrganicChemicalsSynthesis2^Polyols",
+   "target": "Polymerisation^PUR",
+   "value": 4964827.07512,
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "9"
+     ],
+     "sums": {
+      "value": 4964827.07512
+     }
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2^Polyols -> OtherOutputs^* -> * [Other]",
+   "source": "OrganicChemicalsSynthesis2^Polyols",
+   "target": null,
+   "value": 49648.2707512,
+   "via": [
+    "OtherOutputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "11"
+     ],
+     "sums": {
+      "value": 49648.2707512
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Ethylene -> wpt1^* -> wpt2^* -> Polymerisation^HDPE [Ethylene]",
+   "source": null,
+   "target": "Polymerisation^HDPE",
+   "value": 45648475.6464,
+   "via": [
+    "PrimaryChemicals^Ethylene",
+    "wpt1^*",
+    "wpt2^*"
+   ],
+   "type": "Ethylene",
+   "title": "Ethylene",
+   "color": "#9c59d3",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethylene"
+     },
+     "bundles": [
+      "6"
+     ],
+     "sums": {
+      "value": 45648475.6464
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^HDPE -> * [Other]",
+   "source": "Polymerisation^HDPE",
+   "target": null,
+   "value": 1304242.16132,
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 1304242.16132
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^HDPE -> * [Polyethylenes]",
+   "source": "Polymerisation^HDPE",
+   "target": null,
+   "value": 43474738.7108,
+   "type": "Polyethylenes",
+   "title": "Polyethylenes",
+   "color": "#5273dd",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polyethylenes"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 43474738.7108
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Ethylene -> wpt1^* -> wpt2^* -> Polymerisation^LDPE [Ethylene]",
+   "source": null,
+   "target": "Polymerisation^LDPE",
+   "value": 16088391.7949,
+   "via": [
+    "PrimaryChemicals^Ethylene",
+    "wpt1^*",
+    "wpt2^*"
+   ],
+   "type": "Ethylene",
+   "title": "Ethylene",
+   "color": "#9c59d3",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethylene"
+     },
+     "bundles": [
+      "6"
+     ],
+     "sums": {
+      "value": 16088391.7949
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^LDPE -> * [Other]",
+   "source": "Polymerisation^LDPE",
+   "target": null,
+   "value": 468593.935775,
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 468593.935775
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^LDPE -> * [Polyethylenes]",
+   "source": "Polymerisation^LDPE",
+   "target": null,
+   "value": 15619797.8592,
+   "type": "Polyethylenes",
+   "title": "Polyethylenes",
+   "color": "#5273dd",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polyethylenes"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 15619797.8592
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Ethylene -> wpt1^* -> wpt2^* -> Polymerisation^LLDPE [Ethylene]",
+   "source": null,
+   "target": "Polymerisation^LLDPE",
+   "value": 38233565.9048,
+   "via": [
+    "PrimaryChemicals^Ethylene",
+    "wpt1^*",
+    "wpt2^*"
+   ],
+   "type": "Ethylene",
+   "title": "Ethylene",
+   "color": "#9c59d3",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Ethylene"
+     },
+     "bundles": [
+      "6"
+     ],
+     "sums": {
+      "value": 38233565.9048
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Butylenes -> wpt1^* -> wpt2^* -> Polymerisation^LLDPE [Organic chemicals]",
+   "source": null,
+   "target": "Polymerisation^LLDPE",
+   "value": 3153283.78596,
+   "via": [
+    "PrimaryChemicals^Butylenes",
+    "wpt1^*",
+    "wpt2^*"
+   ],
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "6"
+     ],
+     "sums": {
+      "value": 3153283.78596
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^LLDPE -> * [Polyethylenes]",
+   "source": "Polymerisation^LLDPE",
+   "target": null,
+   "value": 39416047.3246,
+   "type": "Polyethylenes",
+   "title": "Polyethylenes",
+   "color": "#5273dd",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polyethylenes"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 39416047.3246
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Propylene -> wpt1^* -> wpt2^* -> Polymerisation^PP [Propylene]",
+   "source": null,
+   "target": "Polymerisation^PP",
+   "value": 73499175.1489,
+   "via": [
+    "PrimaryChemicals^Propylene",
+    "wpt1^*",
+    "wpt2^*"
+   ],
+   "type": "Propylene",
+   "title": "Propylene",
+   "color": "#a689f1",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Propylene"
+     },
+     "bundles": [
+      "6"
+     ],
+     "sums": {
+      "value": 73499175.1489
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^PP -> * [Other]",
+   "source": "Polymerisation^PP",
+   "target": null,
+   "value": 1441160.29704,
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 1441160.29704
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^PP -> * [Polypropylene]",
+   "source": "Polymerisation^PP",
+   "target": null,
+   "value": 72058014.8519,
+   "type": "Polypropylene",
+   "title": "Polypropylene",
+   "color": "#6e93ed",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Polypropylene"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 72058014.8519
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^PS -> * [Other]",
+   "source": "Polymerisation^PS",
+   "target": null,
+   "value": 204185.49282,
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 204185.49282
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^PS -> * [Other polymers]",
+   "source": "Polymerisation^PS",
+   "target": null,
+   "value": 10209274.641,
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 10209274.641
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^PVC -> * [Other]",
+   "source": "Polymerisation^PVC",
+   "target": null,
+   "value": 1242119.60422,
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 1242119.60422
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^PVC -> * [Other polymers]",
+   "source": "Polymerisation^PVC",
+   "target": null,
+   "value": 41403986.8073,
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 41403986.8073
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^PET -> * [Other]",
+   "source": "Polymerisation^PET",
+   "target": null,
+   "value": 6280907.825088,
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 6280907.825088
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^PET -> * [Other polymers]",
+   "source": "Polymerisation^PET",
+   "target": null,
+   "value": 29909084.8814,
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 29909084.8814
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^PUR -> * [Other polymers]",
+   "source": "Polymerisation^PUR",
+   "target": null,
+   "value": 7522465.26534,
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 7522465.26534
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Butadiene -> wpt1^* -> wpt2^* -> Polymerisation^Rubber [Organic chemicals]",
+   "source": null,
+   "target": "Polymerisation^Rubber",
+   "value": 12581262.9935,
+   "via": [
+    "PrimaryChemicals^Butadiene",
+    "wpt1^*",
+    "wpt2^*"
+   ],
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "6"
+     ],
+     "sums": {
+      "value": 12581262.9935
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^Rubber -> * [Other]",
+   "source": "Polymerisation^Rubber",
+   "target": null,
+   "value": 326786.05178,
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 326786.05178
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^Rubber -> * [Other polymers]",
+   "source": "Polymerisation^Rubber",
+   "target": null,
+   "value": 16339302.589,
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 16339302.589
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> OtherInputs^* -> Polymerisation^FibrePPA [Other]",
+   "source": null,
+   "target": "Polymerisation^FibrePPA",
+   "value": 30136358.055784,
+   "via": [
+    "OtherInputs^*"
+   ],
+   "type": "Other",
+   "title": "Other",
+   "color": "#AAAAAA",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other"
+     },
+     "bundles": [
+      "7"
+     ],
+     "sums": {
+      "value": 30136358.055784
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^FibrePPA -> * [Other polymers]",
+   "source": "Polymerisation^FibrePPA",
+   "target": null,
+   "value": 65230212.2419,
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 65230212.2419
+     }
+    }
+   }
+  },
+  {
+   "id": "* -> PrimaryChemicals^Butadiene -> wpt1^* -> wpt2^* -> Polymerisation^Other [Organic chemicals]",
+   "source": null,
+   "target": "Polymerisation^Other",
+   "value": 7638026.76639,
+   "via": [
+    "PrimaryChemicals^Butadiene",
+    "wpt1^*",
+    "wpt2^*"
+   ],
+   "type": "Organic chemicals",
+   "title": "Organic chemicals",
+   "color": "#ea7098",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Organic chemicals"
+     },
+     "bundles": [
+      "6"
+     ],
+     "sums": {
+      "value": 7638026.76639
+     }
+    }
+   }
+  },
+  {
+   "id": "Polymerisation^Other -> * [Other polymers]",
+   "source": "Polymerisation^Other",
+   "target": null,
+   "value": 38190133.8319,
+   "type": "Other polymers",
+   "title": "Other polymers",
+   "color": "#a5cafb",
+   "data": {
+    "floweaver": {
+     "type": {
+      "material": "Other polymers"
+     },
+     "bundles": [
+      "Polymerisation -> *"
+     ],
+     "sums": {
+      "value": 38190133.8319
+     }
+    }
+   }
+  }
+ ],
+ "groups": [
+  {
+   "id": "PrimaryChemicals",
+   "nodes": [
+    "PrimaryChemicals^Ethylene",
+    "PrimaryChemicals^Propylene",
+    "PrimaryChemicals^Butadiene",
+    "PrimaryChemicals^Butylenes",
+    "PrimaryChemicals^Ammonia",
+    "PrimaryChemicals^Benzene",
+    "PrimaryChemicals^Toluene",
+    "PrimaryChemicals^Xylenes",
+    "PrimaryChemicals^Hydrogen",
+    "PrimaryChemicals^Methanol",
+    "PrimaryChemicals^Natural gas"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": [
+      {
+       "name": "material",
+       "order": "fixed",
+       "parts": [
+        {
+         "id": "Ethylene",
+         "title": "Ethylene"
+        },
+        {
+         "id": "Propylene",
+         "title": "Propylene"
+        },
+        {
+         "id": "Butadiene",
+         "title": "Butadiene"
+        },
+        {
+         "id": "Butylenes",
+         "title": "Butylenes"
+        },
+        {
+         "id": "Ammonia",
+         "title": "Ammonia"
+        },
+        {
+         "id": "Benzene",
+         "title": "Benzene"
+        },
+        {
+         "id": "Toluene",
+         "title": "Toluene"
+        },
+        {
+         "id": "Xylenes",
+         "title": "Xylenes"
+        },
+        {
+         "id": "Hydrogen",
+         "title": "Hydrogen"
+        },
+        {
+         "id": "Methanol",
+         "title": "Methanol"
+        },
+        {
+         "id": "Natural gas",
+         "title": "Natural gas"
+        },
+        {
+         "id": "_",
+         "title": "(other)",
+         "other": true
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "InorganicChemicals",
+   "nodes": [
+    "InorganicChemicals^Nitric acid",
+    "InorganicChemicals^Inorganic acids",
+    "InorganicChemicals^Oxygen",
+    "InorganicChemicals^Chlorine",
+    "InorganicChemicals^Other"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": [
+      {
+       "name": "material",
+       "order": "fixed",
+       "parts": [
+        {
+         "id": "Sodium hydroxide",
+         "title": "Sodium hydroxide"
+        },
+        {
+         "id": "Nitric acid",
+         "title": "Nitric acid"
+        },
+        {
+         "id": "Inorganic acids",
+         "title": "Inorganic acids"
+        },
+        {
+         "id": "Oxygen",
+         "title": "Oxygen"
+        },
+        {
+         "id": "Chlorine",
+         "title": "Chlorine"
+        },
+        {
+         "id": "Other",
+         "title": "Other"
+        },
+        {
+         "id": "_",
+         "title": "(other)",
+         "other": true
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis1",
+   "nodes": [
+    "OrganicChemicalsSynthesis1^Hydrogen cyanide",
+    "OrganicChemicalsSynthesis1^Acetic acid",
+    "OrganicChemicalsSynthesis1^Propylene oxide",
+    "OrganicChemicalsSynthesis1^Ethylene oxide",
+    "OrganicChemicalsSynthesis1^Cyclohexane",
+    "OrganicChemicalsSynthesis1^Other intermediates"
+   ],
+   "title": "",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": [
+      {
+       "name": "process",
+       "order": "fixed",
+       "parts": [
+        {
+         "id": "Hydrogen cyanide",
+         "title": "Hydrogen cyanide"
+        },
+        {
+         "id": "Acetic acid",
+         "title": "Acetic acid"
+        },
+        {
+         "id": "Propylene oxide",
+         "title": "Propylene oxide"
+        },
+        {
+         "id": "Ethylene oxide",
+         "title": "Ethylene oxide"
+        },
+        {
+         "id": "Cyclohexane",
+         "title": "Cyclohexane"
+        },
+        {
+         "id": "Other intermediates",
+         "title": "Other intermediates"
+        },
+        {
+         "id": "_",
+         "title": "(other)",
+         "other": true
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "OrganicChemicalsSynthesis2",
+   "nodes": [
+    "OrganicChemicalsSynthesis2^Styrene",
+    "OrganicChemicalsSynthesis2^Vinyl chloride",
+    "OrganicChemicalsSynthesis2^Isophthalic acid",
+    "OrganicChemicalsSynthesis2^Toluene diisocyanate",
+    "OrganicChemicalsSynthesis2^Ethylene glycol",
+    "OrganicChemicalsSynthesis2^TPA and plasticisers",
+    "OrganicChemicalsSynthesis2^Hexamethylenediamine",
+    "OrganicChemicalsSynthesis2^Adipic acid",
+    "OrganicChemicalsSynthesis2^Acrylonitrile",
+    "OrganicChemicalsSynthesis2^Polyols"
+   ],
+   "title": "",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": [
+      {
+       "name": "process",
+       "order": "fixed",
+       "parts": [
+        {
+         "id": "Styrene",
+         "title": "Styrene"
+        },
+        {
+         "id": "Vinyl chloride",
+         "title": "Vinyl chloride"
+        },
+        {
+         "id": "Isophthalic acid",
+         "title": "Isophthalic acid"
+        },
+        {
+         "id": "Toluene diisocyanate",
+         "title": "Toluene diisocyanate"
+        },
+        {
+         "id": "Ethylene glycol",
+         "title": "Ethylene glycol"
+        },
+        {
+         "id": "TPA and plasticisers",
+         "title": "TPA and plasticisers"
+        },
+        {
+         "id": "Hexamethylenediamine",
+         "title": "Hexamethylenediamine"
+        },
+        {
+         "id": "Adipic acid",
+         "title": "Adipic acid"
+        },
+        {
+         "id": "Acrylonitrile",
+         "title": "Acrylonitrile"
+        },
+        {
+         "id": "Polyols",
+         "title": "Polyols"
+        },
+        {
+         "id": "_",
+         "title": "(other)",
+         "other": true
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "Polymerisation",
+   "nodes": [
+    "Polymerisation^HDPE",
+    "Polymerisation^LDPE",
+    "Polymerisation^LLDPE",
+    "Polymerisation^PP",
+    "Polymerisation^PS",
+    "Polymerisation^PVC",
+    "Polymerisation^PET",
+    "Polymerisation^PUR",
+    "Polymerisation^Rubber",
+    "Polymerisation^FibrePPA",
+    "Polymerisation^Other"
+   ],
+   "title": "Polymerisation",
+   "classes": [
+    "process"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": [
+      {
+       "name": "process",
+       "order": "fixed",
+       "parts": [
+        {
+         "id": "HDPE",
+         "title": "HDPE"
+        },
+        {
+         "id": "LDPE",
+         "title": "LDPE"
+        },
+        {
+         "id": "LLDPE",
+         "title": "LLDPE"
+        },
+        {
+         "id": "PP",
+         "title": "PP"
+        },
+        {
+         "id": "PS",
+         "title": "PS"
+        },
+        {
+         "id": "PVC",
+         "title": "PVC"
+        },
+        {
+         "id": "PET",
+         "title": "PET"
+        },
+        {
+         "id": "PUR",
+         "title": "PUR"
+        },
+        {
+         "id": "Rubber",
+         "title": "Rubber"
+        },
+        {
+         "id": "FibrePPA",
+         "title": "FibrePPA"
+        },
+        {
+         "id": "Other",
+         "title": "Other"
+        },
+        {
+         "id": "_",
+         "title": "(other)",
+         "other": true
+        }
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "OtherInputs",
+   "nodes": [
+    "OtherInputs^*"
+   ],
+   "title": "Other inputs",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "OtherOutputs",
+   "nodes": [
+    "OtherOutputs^*"
+   ],
+   "title": "Other outputs",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt_OtherOutputs",
+   "nodes": [
+    "wpt_OtherOutputs^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt1",
+   "nodes": [
+    "wpt1^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  },
+  {
+   "id": "wpt2",
+   "nodes": [
+    "wpt2^*"
+   ],
+   "title": "",
+   "classes": [
+    "waypoint"
+   ],
+   "data": {
+    "floweaver": {
+     "axes": []
+    }
+   }
+  }
+ ],
+ "geometry": {
+  "layers": [
+   [
+    {
+     "node": "PrimaryChemicals^Ethylene",
+     "region": "band2"
+    },
+    {
+     "node": "PrimaryChemicals^Propylene",
+     "region": "band2"
+    },
+    {
+     "node": "PrimaryChemicals^Butadiene",
+     "region": "band2"
+    },
+    {
+     "node": "PrimaryChemicals^Butylenes",
+     "region": "band2"
+    },
+    {
+     "node": "PrimaryChemicals^Ammonia",
+     "region": "band2"
+    },
+    {
+     "node": "PrimaryChemicals^Benzene",
+     "region": "band2"
+    },
+    {
+     "node": "PrimaryChemicals^Toluene",
+     "region": "band2"
+    },
+    {
+     "node": "PrimaryChemicals^Xylenes",
+     "region": "band2"
+    },
+    {
+     "node": "PrimaryChemicals^Hydrogen",
+     "region": "band2"
+    },
+    {
+     "node": "PrimaryChemicals^Methanol",
+     "region": "band2"
+    },
+    {
+     "node": "PrimaryChemicals^Natural gas",
+     "region": "band2"
+    },
+    {
+     "node": "InorganicChemicals^Nitric acid",
+     "region": "band0"
+    },
+    {
+     "node": "InorganicChemicals^Inorganic acids",
+     "region": "band0"
+    },
+    {
+     "node": "InorganicChemicals^Oxygen",
+     "region": "band0"
+    },
+    {
+     "node": "InorganicChemicals^Chlorine",
+     "region": "band0"
+    },
+    {
+     "node": "InorganicChemicals^Other",
+     "region": "band0"
+    }
+   ],
+   [
+    {
+     "node": "wpt1^*",
+     "link_order": {
+      "in": [
+       [
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> OrganicChemicalsSynthesis2^Styrene [Ethylene]",
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> OrganicChemicalsSynthesis2^Vinyl chloride [Ethylene]",
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> OrganicChemicalsSynthesis2^Ethylene glycol [Ethylene]",
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> wpt2^* -> Polymerisation^HDPE [Ethylene]",
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> wpt2^* -> Polymerisation^LDPE [Ethylene]",
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> wpt2^* -> Polymerisation^LLDPE [Ethylene]"
+       ],
+       [
+        "* -> PrimaryChemicals^Propylene -> wpt1^* -> OrganicChemicalsSynthesis2^Acrylonitrile [Propylene]",
+        "* -> PrimaryChemicals^Propylene -> wpt1^* -> wpt2^* -> Polymerisation^PP [Propylene]"
+       ],
+       [
+        "* -> PrimaryChemicals^Benzene -> wpt1^* -> OrganicChemicalsSynthesis2^Styrene [BTX]",
+        "* -> PrimaryChemicals^Xylenes -> wpt1^* -> OrganicChemicalsSynthesis2^Isophthalic acid [BTX]",
+        "* -> PrimaryChemicals^Toluene -> wpt1^* -> OrganicChemicalsSynthesis2^Toluene diisocyanate [BTX]",
+        "* -> PrimaryChemicals^Xylenes -> wpt1^* -> OrganicChemicalsSynthesis2^TPA and plasticisers [BTX]"
+       ],
+       [
+        "* -> PrimaryChemicals^Butadiene -> wpt1^* -> OrganicChemicalsSynthesis2^Hexamethylenediamine [Organic chemicals]",
+        "* -> PrimaryChemicals^Butylenes -> wpt1^* -> wpt2^* -> Polymerisation^LLDPE [Organic chemicals]",
+        "* -> PrimaryChemicals^Butadiene -> wpt1^* -> wpt2^* -> Polymerisation^Rubber [Organic chemicals]",
+        "* -> PrimaryChemicals^Butadiene -> wpt1^* -> wpt2^* -> Polymerisation^Other [Organic chemicals]"
+       ],
+       "* -> PrimaryChemicals^Ammonia -> wpt1^* -> OrganicChemicalsSynthesis2^Acrylonitrile [Inorganic chemicals]"
+      ],
+      "out": [
+       [
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> OrganicChemicalsSynthesis2^Styrene [Ethylene]",
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> OrganicChemicalsSynthesis2^Vinyl chloride [Ethylene]",
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> OrganicChemicalsSynthesis2^Ethylene glycol [Ethylene]",
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> wpt2^* -> Polymerisation^HDPE [Ethylene]",
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> wpt2^* -> Polymerisation^LDPE [Ethylene]",
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> wpt2^* -> Polymerisation^LLDPE [Ethylene]"
+       ],
+       [
+        "* -> PrimaryChemicals^Propylene -> wpt1^* -> OrganicChemicalsSynthesis2^Acrylonitrile [Propylene]",
+        "* -> PrimaryChemicals^Propylene -> wpt1^* -> wpt2^* -> Polymerisation^PP [Propylene]"
+       ],
+       [
+        "* -> PrimaryChemicals^Benzene -> wpt1^* -> OrganicChemicalsSynthesis2^Styrene [BTX]",
+        "* -> PrimaryChemicals^Xylenes -> wpt1^* -> OrganicChemicalsSynthesis2^Isophthalic acid [BTX]",
+        "* -> PrimaryChemicals^Toluene -> wpt1^* -> OrganicChemicalsSynthesis2^Toluene diisocyanate [BTX]",
+        "* -> PrimaryChemicals^Xylenes -> wpt1^* -> OrganicChemicalsSynthesis2^TPA and plasticisers [BTX]"
+       ],
+       [
+        "* -> PrimaryChemicals^Butadiene -> wpt1^* -> OrganicChemicalsSynthesis2^Hexamethylenediamine [Organic chemicals]",
+        "* -> PrimaryChemicals^Butylenes -> wpt1^* -> wpt2^* -> Polymerisation^LLDPE [Organic chemicals]",
+        "* -> PrimaryChemicals^Butadiene -> wpt1^* -> wpt2^* -> Polymerisation^Rubber [Organic chemicals]",
+        "* -> PrimaryChemicals^Butadiene -> wpt1^* -> wpt2^* -> Polymerisation^Other [Organic chemicals]"
+       ],
+       "* -> PrimaryChemicals^Ammonia -> wpt1^* -> OrganicChemicalsSynthesis2^Acrylonitrile [Inorganic chemicals]"
+      ]
+     },
+     "region": "band2"
+    },
+    {
+     "node": "OrganicChemicalsSynthesis1^Hydrogen cyanide",
+     "region": "band1"
+    },
+    {
+     "node": "OrganicChemicalsSynthesis1^Acetic acid",
+     "region": "band1"
+    },
+    {
+     "node": "OrganicChemicalsSynthesis1^Propylene oxide",
+     "region": "band1"
+    },
+    {
+     "node": "OrganicChemicalsSynthesis1^Ethylene oxide",
+     "region": "band1"
+    },
+    {
+     "node": "OrganicChemicalsSynthesis1^Cyclohexane",
+     "region": "band1"
+    },
+    {
+     "node": "OrganicChemicalsSynthesis1^Other intermediates",
+     "region": "band1"
+    }
+   ],
+   [
+    {
+     "node": "wpt2^*",
+     "link_order": {
+      "in": [
+       [
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> wpt2^* -> Polymerisation^HDPE [Ethylene]",
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> wpt2^* -> Polymerisation^LDPE [Ethylene]",
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> wpt2^* -> Polymerisation^LLDPE [Ethylene]"
+       ],
+       "* -> PrimaryChemicals^Propylene -> wpt1^* -> wpt2^* -> Polymerisation^PP [Propylene]",
+       [
+        "* -> PrimaryChemicals^Butylenes -> wpt1^* -> wpt2^* -> Polymerisation^LLDPE [Organic chemicals]",
+        "* -> PrimaryChemicals^Butadiene -> wpt1^* -> wpt2^* -> Polymerisation^Rubber [Organic chemicals]",
+        "* -> PrimaryChemicals^Butadiene -> wpt1^* -> wpt2^* -> Polymerisation^Other [Organic chemicals]"
+       ]
+      ],
+      "out": [
+       [
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> wpt2^* -> Polymerisation^HDPE [Ethylene]",
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> wpt2^* -> Polymerisation^LDPE [Ethylene]",
+        "* -> PrimaryChemicals^Ethylene -> wpt1^* -> wpt2^* -> Polymerisation^LLDPE [Ethylene]"
+       ],
+       "* -> PrimaryChemicals^Propylene -> wpt1^* -> wpt2^* -> Polymerisation^PP [Propylene]",
+       [
+        "* -> PrimaryChemicals^Butylenes -> wpt1^* -> wpt2^* -> Polymerisation^LLDPE [Organic chemicals]",
+        "* -> PrimaryChemicals^Butadiene -> wpt1^* -> wpt2^* -> Polymerisation^Rubber [Organic chemicals]",
+        "* -> PrimaryChemicals^Butadiene -> wpt1^* -> wpt2^* -> Polymerisation^Other [Organic chemicals]"
+       ]
+      ]
+     },
+     "region": "band2"
+    },
+    {
+     "node": "OrganicChemicalsSynthesis2^Styrene",
+     "region": "band1"
+    },
+    {
+     "node": "OrganicChemicalsSynthesis2^Vinyl chloride",
+     "region": "band1"
+    },
+    {
+     "node": "OrganicChemicalsSynthesis2^Isophthalic acid",
+     "region": "band1"
+    },
+    {
+     "node": "OrganicChemicalsSynthesis2^Toluene diisocyanate",
+     "region": "band1"
+    },
+    {
+     "node": "OrganicChemicalsSynthesis2^Ethylene glycol",
+     "region": "band1"
+    },
+    {
+     "node": "OrganicChemicalsSynthesis2^TPA and plasticisers",
+     "region": "band1"
+    },
+    {
+     "node": "OrganicChemicalsSynthesis2^Hexamethylenediamine",
+     "region": "band1"
+    },
+    {
+     "node": "OrganicChemicalsSynthesis2^Adipic acid",
+     "region": "band1"
+    },
+    {
+     "node": "OrganicChemicalsSynthesis2^Acrylonitrile",
+     "region": "band1"
+    },
+    {
+     "node": "OrganicChemicalsSynthesis2^Polyols",
+     "region": "band1"
+    },
+    {
+     "node": "OtherInputs^*",
+     "region": "band0"
+    },
+    {
+     "node": "wpt_OtherOutputs^*",
+     "region": "band0"
+    }
+   ],
+   [
+    {
+     "node": "Polymerisation^HDPE",
+     "region": "band1"
+    },
+    {
+     "node": "Polymerisation^LDPE",
+     "region": "band1"
+    },
+    {
+     "node": "Polymerisation^LLDPE",
+     "region": "band1"
+    },
+    {
+     "node": "Polymerisation^PP",
+     "region": "band1"
+    },
+    {
+     "node": "Polymerisation^PS",
+     "region": "band1"
+    },
+    {
+     "node": "Polymerisation^PVC",
+     "region": "band1"
+    },
+    {
+     "node": "Polymerisation^PET",
+     "region": "band1"
+    },
+    {
+     "node": "Polymerisation^PUR",
+     "region": "band1"
+    },
+    {
+     "node": "Polymerisation^Rubber",
+     "region": "band1"
+    },
+    {
+     "node": "Polymerisation^FibrePPA",
+     "region": "band1"
+    },
+    {
+     "node": "Polymerisation^Other",
+     "region": "band1"
+    },
+    {
+     "node": "OtherOutputs^*",
+     "link_order": {
+      "in": [
+       [
+        "OrganicChemicalsSynthesis1^Acetic acid -> wpt_OtherOutputs^* -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis1^Cyclohexane -> wpt_OtherOutputs^* -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis2^Styrene -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis2^Vinyl chloride -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis2^Toluene diisocyanate -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis2^Ethylene glycol -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis2^TPA and plasticisers -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis2^Hexamethylenediamine -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis2^Adipic acid -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis2^Polyols -> OtherOutputs^* -> * [Other]"
+       ],
+       [
+        "OrganicChemicalsSynthesis2^Vinyl chloride -> OtherOutputs^* -> * [_]",
+        "OrganicChemicalsSynthesis2^Ethylene glycol -> OtherOutputs^* -> * [_]",
+        "OrganicChemicalsSynthesis2^TPA and plasticisers -> OtherOutputs^* -> * [_]",
+        "OrganicChemicalsSynthesis2^Adipic acid -> OtherOutputs^* -> * [_]"
+       ]
+      ],
+      "out": [
+       [
+        "OrganicChemicalsSynthesis1^Acetic acid -> wpt_OtherOutputs^* -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis1^Cyclohexane -> wpt_OtherOutputs^* -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis2^Styrene -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis2^Vinyl chloride -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis2^Toluene diisocyanate -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis2^Ethylene glycol -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis2^TPA and plasticisers -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis2^Hexamethylenediamine -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis2^Adipic acid -> OtherOutputs^* -> * [Other]",
+        "OrganicChemicalsSynthesis2^Polyols -> OtherOutputs^* -> * [Other]"
+       ],
+       [
+        "OrganicChemicalsSynthesis2^Vinyl chloride -> OtherOutputs^* -> * [_]",
+        "OrganicChemicalsSynthesis2^Ethylene glycol -> OtherOutputs^* -> * [_]",
+        "OrganicChemicalsSynthesis2^TPA and plasticisers -> OtherOutputs^* -> * [_]",
+        "OrganicChemicalsSynthesis2^Adipic acid -> OtherOutputs^* -> * [_]"
+       ]
+      ]
+     },
+     "region": "band0"
+    }
+   ]
+  ],
+  "regions": {
+   "band2": {
+    "layers": "all",
+    "data": {
+     "band": 2
+    }
+   },
+   "band1": {
+    "layers": "all",
+    "data": {
+     "band": 1
+    }
+   },
+   "band0": {
+    "layers": "all",
+    "data": {
+     "band": 0
+    }
+   }
+  }
+ },
+ "constraints": [
+  {
+   "type": "contiguous",
+   "priority": "required",
+   "group": "PrimaryChemicals"
+  },
+  {
+   "type": "contiguous",
+   "priority": "required",
+   "group": "InorganicChemicals"
+  },
+  {
+   "type": "contiguous",
+   "priority": "required",
+   "group": "OrganicChemicalsSynthesis1"
+  },
+  {
+   "type": "contiguous",
+   "priority": "required",
+   "group": "OrganicChemicalsSynthesis2"
+  },
+  {
+   "type": "contiguous",
+   "priority": "required",
+   "group": "Polymerisation"
+  }
+ ],
+ "data": {
+  "floweaver": {
+   "provenance": {
+    "definition": {
+     "sha256": "bfe83d6a7206c59c86e6d9f8a3f4f327e7d951997e62a1698b689ab5420bf0ae"
+    },
+    "plan": "floweaver-plan/3.0-draft"
+   },
+   "measures": {
+    "value": {
+     "sum": "value"
+    }
+   },
+   "link_width": "value",
+   "type_axes": [
+    {
+     "name": "material",
+     "parts": [
+      {
+       "id": "Biomass",
+       "title": "Biomass"
+      },
+      {
+       "id": "Fossil feedstocks",
+       "title": "Fossil feedstocks"
+      },
+      {
+       "id": "Syngas / methyl alcohol",
+       "title": "Syngas / methyl alcohol"
+      },
+      {
+       "id": "Ethyl alcohol",
+       "title": "Ethyl alcohol"
+      },
+      {
+       "id": "Ethylene",
+       "title": "Ethylene"
+      },
+      {
+       "id": "Propylene",
+       "title": "Propylene"
+      },
+      {
+       "id": "BTX",
+       "title": "BTX"
+      },
+      {
+       "id": "Organic chemicals",
+       "title": "Organic chemicals"
+      },
+      {
+       "id": "Inorganic chemicals",
+       "title": "Inorganic chemicals"
+      },
+      {
+       "id": "Other",
+       "title": "Other"
+      },
+      {
+       "id": "Polyethylenes",
+       "title": "Polyethylenes"
+      },
+      {
+       "id": "Polypropylene",
+       "title": "Polypropylene"
+      },
+      {
+       "id": "Other polymers",
+       "title": "Other polymers"
+      },
+      {
+       "id": "Products",
+       "title": "Products"
+      },
+      {
+       "id": "_",
+       "title": "(other)",
+       "other": true
+      }
+     ]
+    }
+   ],
+   "frame_axes": [],
+   "link_style": [
+    {
+     "color": {
+      "by": {
+       "type": "material"
+      },
+      "palette": {
+       "Biomass": "#5acd73",
+       "Fossil feedstocks": "#c29a3b",
+       "Syngas / methyl alcohol": "#58b1b0",
+       "Ethyl alcohol": "#1b8f8e",
+       "Ethylene": "#9c59d3",
+       "Propylene": "#a689f1",
+       "BTX": "#cb3b73",
+       "Organic chemicals": "#ea7098",
+       "Inorganic chemicals": "#f99e9a",
+       "Polyethylenes": "#5273dd",
+       "Polypropylene": "#6e93ed",
+       "Other polymers": "#a5cafb",
+       "Products": "#58aaef",
+       "Other": "#AAAAAA",
+       "Waste": "#e1bfaf"
+      },
+      "default": "#cccccc"
+     }
+    }
+   ]
+  }
+ }
+}

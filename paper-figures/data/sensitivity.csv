@@ -1,0 +1,58 @@
+output,units,lever_id,lever_label,from_level,to_level,one_at_a_time,n,min,q1,median,q3,max,mean,mean_abs,std
+GHG_total,GtCO2e,ccs_utility_combustion,Emissions mitigation (CCS utility combustion),1,4,-0.47204,262144,-0.57689,-0.475984,-0.300495,-0.139907,-0.0868396,-0.31342,0.31342,0.178362
+GHG_total,GtCO2e,ccs_process_emissions,Emissions mitigation (CCS process emissions),1,4,-0.696943,262144,-1.61554,-0.440826,-0.293458,-0.0866788,-0.0545997,-0.352636,0.352636,0.324982
+GHG_total,GtCO2e,ccs_incineration,Emissions mitigation (CCS incineration),1,4,-0.21843,262144,-0.21843,-0.0266671,-0.00215308,0,0,-0.0376093,0.0376093,0.071325
+GHG_total,GtCO2e,olefins_paraffins_mix,Feedstock mix: ethane/naphtha,1,2,-0.166095,262144,-0.169178,-0.0597639,-0.0131183,0,0,-0.0322454,0.0322454,0.0400469
+GHG_total,GtCO2e,blue_hydrogen_capacity,Increase capacity: blue H2,1,3,-0.312074,262144,-0.460213,-0.0949726,0,0,0.296506,-0.0595258,0.107558,0.173084
+GHG_total,GtCO2e,green_hydrogen_capacity,Increase capacity: green H2,1,4,-0.369518,262144,-1.85548,-0.389242,-0.0726738,0.0319733,0.266338,-0.22302,0.293889,0.409203
+GHG_total,GtCO2e,electricity_emission_factor,Grid decarbonisation,1,4,-0.29735,262144,-0.592252,-0.412841,-0.24022,-0.140539,-0.0644134,-0.278694,0.278694,0.147719
+GHG_total,GtCO2e,frac_of_biomass_feedstock,Feedstock mix: biomass sources,1,4,-0.000142881,262144,-0.177495,-0.0892142,-0.0211917,-0.000167383,-0.000135002,-0.0525893,0.0525893,0.0622082
+GHG_total,GtCO2e,biosyngas_capacity,Increase capacity: biosyngas,1,4,-0.647032,262144,-0.895653,-0.49024,-0.0937828,-0.0247708,-0.00871509,-0.256303,0.256303,0.297964
+GHG_total,GtCO2e,bioethanol_capacity,Increase capacity: bioethanol,1,4,0.0270823,262144,-0.580923,-0.148406,-0.0667716,-0.00890276,0.251626,-0.0901652,0.111934,0.128298
+GHG_total,GtCO2e,xylenes_methyl_alcohol_capacity,Increase capacity: MTA,1,4,0.291116,262144,-0.154737,-0.014813,-0.000128045,0.0894979,0.310537,0.0458838,0.0777919,0.116691
+GHG_total,GtCO2e,ethylene_methanol_capacity,Increase capacity: MTO,1,4,1.04641,262144,-0.296005,-0.0283536,0.0052349,0.264733,1.1953,0.15942,0.203827,0.324333
+GHG_total,GtCO2e,final_treatment,Final treatment route,1,4,-0.382558,262144,-0.393483,-0.127328,-0.0368455,-0.00997838,-0.00323563,-0.0960092,0.0960092,0.123395
+GHG_total,GtCO2e,recycling,Increase capacity: recycling,1,4,-0.700042,262144,-0.79141,-0.397314,-0.203609,-0.108201,0.0572175,-0.269224,0.269408,0.194238
+GHG_total,GtCO2e,extra_demand,Reduce demand (other),1,4,-0.42634,262144,-0.449459,-0.248336,-0.182289,-0.147808,0.0292836,-0.211508,0.21157,0.100561
+GHG_total,GtCO2e,product_demand,Reduce demand (polymers),1,4,-1.81001,262144,-2.49466,-1.24525,-0.976334,-0.732827,-0.0320995,-1.01548,1.01548,0.386078
+GHG_total,GtCO2e,fertiliser_production,Emissions mitigation (fertiliser production),1,4,-0.417362,262144,-0.417362,-0.417362,-0.381832,-0.346303,-0.346303,-0.381832,0.381832,0.0355297
+GHG_total,GtCO2e,fertiliser_use_phase,Emissions mitigation (fertilisers on fields),1,2,-0.487413,262144,-0.487413,-0.487413,-0.35247,-0.217527,-0.217527,-0.35247,0.35247,0.134943
+GHG_total,GtCO2e,fertiliser_demand,Reduce demand (fertilisers),1,3,-0.818603,262144,-0.818603,-0.765308,-0.64813,-0.530952,-0.477658,-0.64813,0.64813,0.139542
+fossil_feedstock,Mt,ccs_utility_combustion,Emissions mitigation (CCS utility combustion),1,4,0,262144,0,0,0,0,0,0,0,0
+fossil_feedstock,Mt,ccs_process_emissions,Emissions mitigation (CCS process emissions),1,4,0,262144,0,0,0,0,0,0,0,0
+fossil_feedstock,Mt,ccs_incineration,Emissions mitigation (CCS incineration),1,4,0,262144,0,0,0,0,0,0,0,0
+fossil_feedstock,Mt,olefins_paraffins_mix,Feedstock mix: ethane/naphtha,1,2,-112.634,262144,-124.071,-40.3724,-6.64312,0,0,-23.9283,23.9283,31.19
+fossil_feedstock,Mt,blue_hydrogen_capacity,Increase capacity: blue H2,1,3,-85.0119,262144,-97.8699,-91.9836,0,0,64.17,-27.848,34.2894,47.1288
+fossil_feedstock,Mt,green_hydrogen_capacity,Increase capacity: green H2,1,4,-85.0119,262144,-629.096,-262.762,-109.576,-28.1829,0,-159.13,159.13,160.681
+fossil_feedstock,Mt,electricity_emission_factor,Grid decarbonisation,1,4,0,262144,0,0,0,0,0,0,0,0
+fossil_feedstock,Mt,frac_of_biomass_feedstock,Feedstock mix: biomass sources,1,4,0.00423488,262144,-1.13687e-13,0,0.00423488,2.05851,6.02219,1.10973,1.10973,1.93886
+fossil_feedstock,Mt,biosyngas_capacity,Increase capacity: biosyngas,1,4,-102.815,262144,-213.974,-158.411,-18.7335,-5.58025,-2.60768,-73.5682,73.5682,85.3401
+fossil_feedstock,Mt,bioethanol_capacity,Increase capacity: bioethanol,1,4,-37.89,262144,-156.508,-58.1754,-16.246,6.92441,68.0961,-28.6065,41.1685,49.9149
+fossil_feedstock,Mt,xylenes_methyl_alcohol_capacity,Increase capacity: MTA,1,4,53.7015,262144,-35.7445,-32.5192,-25.878,68.0954,80.4951,3.54985,40.0429,44.6722
+fossil_feedstock,Mt,ethylene_methanol_capacity,Increase capacity: MTO,1,4,283.573,262144,-158.803,-62.2866,-23.8311,165.643,350.692,43.633,113.04,139.432
+fossil_feedstock,Mt,final_treatment,Final treatment route,1,4,0,262144,0,0,0,0,0,0,0,0
+fossil_feedstock,Mt,recycling,Increase capacity: recycling,1,4,-311.464,262144,-340.981,-302.566,-208.518,-82.5756,-68.1662,-196.219,196.219,108.584
+fossil_feedstock,Mt,extra_demand,Reduce demand (other),1,4,-278.058,262144,-323.732,-304.825,-243.825,-233.466,-119.327,-256.734,256.734,45.0715
+fossil_feedstock,Mt,product_demand,Reduce demand (polymers),1,4,-543.464,262144,-726.072,-538.776,-465.262,-303.538,-215.795,-434.057,434.057,134.637
+fossil_feedstock,Mt,fertiliser_production,Emissions mitigation (fertiliser production),1,4,0,262144,0,0,0,0,0,0,0,0
+fossil_feedstock,Mt,fertiliser_use_phase,Emissions mitigation (fertilisers on fields),1,2,0,262144,0,0,0,0,0,0,0,0
+fossil_feedstock,Mt,fertiliser_demand,Reduce demand (fertilisers),1,3,0,262144,0,0,0,0,0,0,0,0
+biomass_feedstock,Mt,ccs_utility_combustion,Emissions mitigation (CCS utility combustion),1,4,0,262144,0,0,0,0,0,0,0,0
+biomass_feedstock,Mt,ccs_process_emissions,Emissions mitigation (CCS process emissions),1,4,0,262144,0,0,0,0,0,0,0,0
+biomass_feedstock,Mt,ccs_incineration,Emissions mitigation (CCS incineration),1,4,0,262144,0,0,0,0,0,0,0,0
+biomass_feedstock,Mt,olefins_paraffins_mix,Feedstock mix: ethane/naphtha,1,2,0,262144,0,0,0,0,0,0,0,0
+biomass_feedstock,Mt,blue_hydrogen_capacity,Increase capacity: blue H2,1,3,0,262144,-345.108,0,0,0,2.27374e-13,-38.8884,38.8884,94.6734
+biomass_feedstock,Mt,green_hydrogen_capacity,Increase capacity: green H2,1,4,0,262144,-447.036,-334.034,0,0,1.77636e-15,-135.475,135.475,180.275
+biomass_feedstock,Mt,electricity_emission_factor,Grid decarbonisation,1,4,0,262144,0,0,0,0,0,0,0,0
+biomass_feedstock,Mt,frac_of_biomass_feedstock,Feedstock mix: biomass sources,1,4,-1.49013,262144,-1356.07,-782.753,-231.377,-1.49013,-1.47603,-470.757,470.757,553.098
+biomass_feedstock,Mt,biosyngas_capacity,Increase capacity: biosyngas,1,4,342.171,262144,8.67845,14.2553,62.3457,384.044,455.715,170.342,170.342,182.184
+biomass_feedstock,Mt,bioethanol_capacity,Increase capacity: bioethanol,1,4,2816.86,262144,230.49,682.36,1354.85,1817.07,2825.57,1483.22,1483.22,840.063
+biomass_feedstock,Mt,xylenes_methyl_alcohol_capacity,Increase capacity: MTA,1,4,0,262144,-2.27374e-13,0,0,8.88178e-16,221.155,21.6589,21.6589,58.9434
+biomass_feedstock,Mt,ethylene_methanol_capacity,Increase capacity: MTO,1,4,0,262144,-2.27374e-13,0,0,3.55271e-14,444.131,54.5471,54.5471,118.857
+biomass_feedstock,Mt,final_treatment,Final treatment route,1,4,0,262144,0,0,0,0,0,0,0,0
+biomass_feedstock,Mt,recycling,Increase capacity: recycling,1,4,1.77636e-15,262144,-359.449,-140.61,-2.90468,0,2.27374e-13,-56.8075,56.8075,97.1946
+biomass_feedstock,Mt,extra_demand,Reduce demand (other),1,4,0,262144,-179.9,0,0,0,2.27374e-13,-18.1136,18.1136,49.8567
+biomass_feedstock,Mt,product_demand,Reduce demand (polymers),1,4,1.77636e-15,262144,-2297.46,-1447.17,-526.548,-1.77636e-15,1.13687e-13,-678.146,678.146,727.34
+biomass_feedstock,Mt,fertiliser_production,Emissions mitigation (fertiliser production),1,4,0,262144,0,0,0,0,0,0,0,0
+biomass_feedstock,Mt,fertiliser_use_phase,Emissions mitigation (fertilisers on fields),1,2,0,262144,0,0,0,0,0,0,0,0
+biomass_feedstock,Mt,fertiliser_demand,Reduce demand (fertilisers),1,3,0,262144,0,0,0,0,0,0,0,0
